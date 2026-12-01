@@ -3,8 +3,8 @@
   "labeled_rows": 10179,
   "distinct_dates": 57,
   "distinct_tickers": 1306,
-  "label_positive_rate": 0.3139,
-  "fwd_ret_mean": -0.0703,
+  "label_positive_rate": 0.3141,
+  "fwd_ret_mean": -0.0674,
   "feature_missing_pct": {
     "ret_5d": 0.0,
     "ret_21d": 0.0,
