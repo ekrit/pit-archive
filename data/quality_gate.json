@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-01",
-  "n_tickers": 217,
-  "checked_at": "2026-12-01T06:42:05.074992+00:00",
+  "date": "2026-12-02",
+  "n_tickers": 218,
+  "checked_at": "2026-12-02T03:38:21.807124+00:00",
   "families": {
     "prices": {
       "alive_fraction": 1.0,
@@ -16,15 +16,15 @@
       "status": "OK"
     },
     "news": {
-      "alive_fraction": 0.963,
+      "alive_fraction": 0.904,
       "floor": 0.2,
-      "trailing_avg": 0.956,
+      "trailing_avg": 0.961,
       "status": "OK"
     },
     "stocktwits": {
-      "alive_fraction": 0.843,
+      "alive_fraction": 0.904,
       "floor": 0.2,
-      "trailing_avg": 0.868,
+      "trailing_avg": 0.861,
       "status": "OK"
     },
     "finra_short": {
@@ -34,9 +34,9 @@
       "status": "OK"
     },
     "wikipedia": {
-      "alive_fraction": 0.876,
+      "alive_fraction": 0.936,
       "floor": 0.1,
-      "trailing_avg": 0.796,
+      "trailing_avg": 0.804,
       "status": "OK"
     },
     "sec_filings": {
@@ -52,9 +52,9 @@
       "status": "EXPECTED-DOWN"
     },
     "estimates": {
-      "alive_fraction": 0.963,
+      "alive_fraction": 0.972,
       "floor": 0.15,
-      "trailing_avg": 0.858,
+      "trailing_avg": 0.901,
       "status": "OK"
     }
   },
