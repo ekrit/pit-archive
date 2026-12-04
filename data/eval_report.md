@@ -1,6 +1,6 @@
 # Signal Evaluation — what actually works
 
-_Generated: 2026-12-04T19:34:05.631766+00:00 · mode: from-store · horizon: 63d_
+_Generated: 2026-12-04T23:01:11.020956+00:00 · mode: from-store · horizon: 63d_
 
 > 20038 feature snapshots across 101 dates → 10967 labeled examples at 63d horizon (pos rate 0.3091, 1367 tickers).
 
