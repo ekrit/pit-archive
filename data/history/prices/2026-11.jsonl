@@ -53996,7 +53996,7 @@
 {"close":0.00279999990016222,"date":"2026-11-11","schema_version":2,"ticker":"PARAW"}
 {"close":22.06999969482422,"date":"2026-11-11","schema_version":2,"ticker":"PARK"}
 {"close":71.18000030517578,"date":"2026-11-11","schema_version":2,"ticker":"PARR"}
-{"close":4.0,"date":"2026-11-11","schema_version":2,"ticker":"PASG"}
+{"close":23.999998092651367,"date":"2026-11-11","schema_version":2,"ticker":"PASG"}
 {"close":1.3600000143051147,"date":"2026-11-11","schema_version":2,"ticker":"PASW"}
 {"close":13.140000343322754,"date":"2026-11-11","schema_version":2,"ticker":"PATH"}
 {"close":78.95709991455078,"date":"2026-11-11","schema_version":2,"ticker":"PATK"}
@@ -68041,7 +68041,7 @@
 {"close":0.006200000178068876,"date":"2026-11-13","schema_version":2,"ticker":"PARAW"}
 {"close":21.489999771118164,"date":"2026-11-13","schema_version":2,"ticker":"PARK"}
 {"close":73.0999984741211,"date":"2026-11-13","schema_version":2,"ticker":"PARR"}
-{"close":25.5,"date":"2026-11-13","schema_version":2,"ticker":"PASG"}
+{"close":25.499998092651367,"date":"2026-11-13","schema_version":2,"ticker":"PASG"}
 {"close":1.5299999713897705,"date":"2026-11-13","schema_version":2,"ticker":"PASW"}
 {"close":13.270000457763672,"date":"2026-11-13","schema_version":2,"ticker":"PATH"}
 {"close":80.16922760009766,"date":"2026-11-13","schema_version":2,"ticker":"PATK"}
@@ -75096,7 +75096,7 @@
 {"close":0.004399999976158142,"date":"2026-11-16","schema_version":2,"ticker":"PARAW"}
 {"close":19.719999313354492,"date":"2026-11-16","schema_version":2,"ticker":"PARK"}
 {"close":72.05000305175781,"date":"2026-11-16","schema_version":2,"ticker":"PARR"}
-{"close":24.780000686645508,"date":"2026-11-16","schema_version":2,"ticker":"PASG"}
+{"close":24.779998779296875,"date":"2026-11-16","schema_version":2,"ticker":"PASG"}
 {"close":1.4149999618530273,"date":"2026-11-16","schema_version":2,"ticker":"PASW"}
 {"close":13.140000343322754,"date":"2026-11-16","schema_version":2,"ticker":"PATH"}
 {"close":81.2223892211914,"date":"2026-11-16","schema_version":2,"ticker":"PATK"}
@@ -80970,7 +80970,7 @@
 {"close":0.14509999752044678,"date":"2026-11-17","schema_version":2,"ticker":"LCCCR"}
 {"close":10.899999618530273,"date":"2026-11-17","schema_version":2,"ticker":"LCCCU"}
 {"close":0.800000011920929,"date":"2026-11-17","schema_version":2,"ticker":"LCFY"}
-{"close":8.859999656677246,"date":"2026-11-17","schema_version":2,"ticker":"LCFYW"}
+{"close":9.0,"date":"2026-11-17","schema_version":2,"ticker":"LCFYW"}
 {"close":2.9100000858306885,"date":"2026-11-17","schema_version":2,"ticker":"LCID"}
 {"close":95.7925796508789,"date":"2026-11-17","schema_version":2,"ticker":"LCII"}
 {"close":27.082773208618164,"date":"2026-11-17","schema_version":2,"ticker":"LCLN"}
@@ -92648,7 +92648,7 @@
 {"close":114.67000579833984,"date":"2026-11-19","schema_version":2,"ticker":"CCEP"}
 {"close":9.069999694824219,"date":"2026-11-19","schema_version":2,"ticker":"CCG"}
 {"close":0.009999999776482582,"date":"2026-11-19","schema_version":2,"ticker":"CCGWW"}
-{"close":0.7400000095367432,"date":"2026-11-19","schema_version":2,"ticker":"CCHH"}
+{"close":2.2200000286102295,"date":"2026-11-19","schema_version":2,"ticker":"CCHH"}
 {"close":81.91999816894531,"date":"2026-11-19","schema_version":2,"ticker":"CCI"}
 {"close":25.020000457763672,"date":"2026-11-19","schema_version":2,"ticker":"CCID"}
 {"close":1.440000057220459,"date":"2026-11-19","schema_version":2,"ticker":"CCIF"}
@@ -98610,7 +98610,7 @@
 {"close":7.880000114440918,"date":"2026-11-20","schema_version":2,"ticker":"AEVA"}
 {"close":10.550000190734863,"date":"2026-11-20","schema_version":2,"ticker":"AEXA"}
 {"close":10.40999984741211,"date":"2026-11-20","schema_version":2,"ticker":"AEYE"}
-{"close":9.710000038146973,"date":"2026-11-20","schema_version":2,"ticker":"AFB"}
+{"close":9.64306926727295,"date":"2026-11-20","schema_version":2,"ticker":"AFB"}
 {"close":3.259999990463257,"date":"2026-11-20","schema_version":2,"ticker":"AFCG"}
 {"close":157.99000549316406,"date":"2026-11-20","schema_version":2,"ticker":"AFG"}
 {"close":18.790000915527344,"date":"2026-11-20","schema_version":2,"ticker":"AFGB"}
@@ -98630,7 +98630,7 @@
 {"close":100.93000030517578,"date":"2026-11-20","schema_version":2,"ticker":"AGCO"}
 {"close":10.100000381469727,"date":"2026-11-20","schema_version":2,"ticker":"AGD"}
 {"close":5.96999979019165,"date":"2026-11-20","schema_version":2,"ticker":"AGEN"}
-{"close":24.8700008392334,"date":"2026-11-20","schema_version":2,"ticker":"AGI"}
+{"close":24.8347110748291,"date":"2026-11-20","schema_version":2,"ticker":"AGI"}
 {"close":0.6399999856948853,"date":"2026-11-20","schema_version":2,"ticker":"AGIG"}
 {"close":27.600000381469727,"date":"2026-11-20","schema_version":2,"ticker":"AGIO"}
 {"close":90.23999786376953,"date":"2026-11-20","schema_version":2,"ticker":"AGL"}
@@ -99081,7 +99081,7 @@
 {"close":2.869999885559082,"date":"2026-11-20","schema_version":2,"ticker":"AVX"}
 {"close":0.5920000076293945,"date":"2026-11-20","schema_version":2,"ticker":"AVXL"}
 {"close":180.1762237548828,"date":"2026-11-20","schema_version":2,"ticker":"AVY"}
-{"close":9.4399995803833,"date":"2026-11-20","schema_version":2,"ticker":"AWF"}
+{"close":9.37427806854248,"date":"2026-11-20","schema_version":2,"ticker":"AWF"}
 {"close":166.32000732421875,"date":"2026-11-20","schema_version":2,"ticker":"AWI"}
 {"close":149.52999877929688,"date":"2026-11-20","schema_version":2,"ticker":"AWK"}
 {"close":9.8100004196167,"date":"2026-11-20","schema_version":2,"ticker":"AWP"}
@@ -99162,9 +99162,9 @@
 {"close":0.019999999552965164,"date":"2026-11-20","schema_version":2,"ticker":"BBCIW"}
 {"close":9.100000381469727,"date":"2026-11-20","schema_version":2,"ticker":"BBCP"}
 {"close":9.789999961853027,"date":"2026-11-20","schema_version":2,"ticker":"BBCQ"}
-{"close":2.2300000190734863,"date":"2026-11-20","schema_version":2,"ticker":"BBD"}
+{"close":2.227465867996216,"date":"2026-11-20","schema_version":2,"ticker":"BBD"}
 {"close":8.016439437866211,"date":"2026-11-20","schema_version":2,"ticker":"BBDC"}
-{"close":2.0899999141693115,"date":"2026-11-20","schema_version":2,"ticker":"BBDO"}
+{"close":2.0875117778778076,"date":"2026-11-20","schema_version":2,"ticker":"BBDO"}
 {"close":4.570000171661377,"date":"2026-11-20","schema_version":2,"ticker":"BBGI"}
 {"close":76.02999877929688,"date":"2026-11-20","schema_version":2,"ticker":"BBIO"}
 {"close":0.26899999380111694,"date":"2026-11-20","schema_version":2,"ticker":"BBLG"}
@@ -99559,7 +99559,7 @@
 {"close":6.400000095367432,"date":"2026-11-20","schema_version":2,"ticker":"BWG"}
 {"close":32.150001525878906,"date":"2026-11-20","schema_version":2,"ticker":"BWIN"}
 {"close":10.010000228881836,"date":"2026-11-20","schema_version":2,"ticker":"BWIV"}
-{"close":21.600000381469727,"date":"2026-11-20","schema_version":2,"ticker":"BWLP"}
+{"close":20.40814971923828,"date":"2026-11-20","schema_version":2,"ticker":"BWLP"}
 {"close":16.190000534057617,"date":"2026-11-20","schema_version":2,"ticker":"BWMX"}
 {"close":108.54000091552734,"date":"2026-11-20","schema_version":2,"ticker":"BWXT"}
 {"close":110.80000305175781,"date":"2026-11-20","schema_version":2,"ticker":"BX"}
@@ -99607,7 +99607,7 @@
 {"close":15.960000038146973,"date":"2026-11-20","schema_version":2,"ticker":"CALY"}
 {"close":3.7899999618530273,"date":"2026-11-20","schema_version":2,"ticker":"CAMP"}
 {"close":89.19999694824219,"date":"2026-11-20","schema_version":2,"ticker":"CAMT"}
-{"close":0.11800000071525574,"date":"2026-11-20","schema_version":2,"ticker":"CAN"}
+{"close":2.942500114440918,"date":"2026-11-20","schema_version":2,"ticker":"CAN"}
 {"close":1.440000057220459,"date":"2026-11-20","schema_version":2,"ticker":"CANF"}
 {"close":1.7999999523162842,"date":"2026-11-20","schema_version":2,"ticker":"CANG"}
 {"close":117.69999694824219,"date":"2026-11-20","schema_version":2,"ticker":"CAP.PA"}
@@ -99664,7 +99664,7 @@
 {"close":10.6899995803833,"date":"2026-11-20","schema_version":2,"ticker":"CCAQ"}
 {"close":10.65999984741211,"date":"2026-11-20","schema_version":2,"ticker":"CCAQU"}
 {"close":37.02000045776367,"date":"2026-11-20","schema_version":2,"ticker":"CCB"}
-{"close":49.22999954223633,"date":"2026-11-20","schema_version":2,"ticker":"CCBG"}
+{"close":48.95000076293945,"date":"2026-11-20","schema_version":2,"ticker":"CCBG"}
 {"close":7.659999847412109,"date":"2026-11-20","schema_version":2,"ticker":"CCC"}
 {"close":2.4800000190734863,"date":"2026-11-20","schema_version":2,"ticker":"CCCC"}
 {"close":9.850000381469727,"date":"2026-11-20","schema_version":2,"ticker":"CCCT"}
@@ -99675,7 +99675,7 @@
 {"close":115.52999877929688,"date":"2026-11-20","schema_version":2,"ticker":"CCEP"}
 {"close":8.90999984741211,"date":"2026-11-20","schema_version":2,"ticker":"CCG"}
 {"close":0.009999999776482582,"date":"2026-11-20","schema_version":2,"ticker":"CCGWW"}
-{"close":0.7250000238418579,"date":"2026-11-20","schema_version":2,"ticker":"CCHH"}
+{"close":2.175299882888794,"date":"2026-11-20","schema_version":2,"ticker":"CCHH"}
 {"close":82.4000015258789,"date":"2026-11-20","schema_version":2,"ticker":"CCI"}
 {"close":25.020000457763672,"date":"2026-11-20","schema_version":2,"ticker":"CCID"}
 {"close":1.409999966621399,"date":"2026-11-20","schema_version":2,"ticker":"CCIF"}
@@ -99765,7 +99765,7 @@
 {"close":2.200000047683716,"date":"2026-11-20","schema_version":2,"ticker":"CGTL"}
 {"close":0.5820000171661377,"date":"2026-11-20","schema_version":2,"ticker":"CGTX"}
 {"close":11.180000305175781,"date":"2026-11-20","schema_version":2,"ticker":"CHA"}
-{"close":9.901227951049805,"date":"2026-11-20","schema_version":2,"ticker":"CHAD"}
+{"close":9.896278381347656,"date":"2026-11-20","schema_version":2,"ticker":"CHAD"}
 {"close":2.4600000381469727,"date":"2026-11-20","schema_version":2,"ticker":"CHAI"}
 {"close":10.994999885559082,"date":"2026-11-20","schema_version":2,"ticker":"CHAR"}
 {"close":0.16050000488758087,"date":"2026-11-20","schema_version":2,"ticker":"CHARR"}
@@ -99812,7 +99812,7 @@
 {"close":19.5,"date":"2026-11-20","schema_version":2,"ticker":"CHWY"}
 {"close":9.829999923706055,"date":"2026-11-20","schema_version":2,"ticker":"CHY"}
 {"close":30.34000015258789,"date":"2026-11-20","schema_version":2,"ticker":"CHYM"}
-{"close":270.8999938964844,"date":"2026-11-20","schema_version":2,"ticker":"CI"}
+{"close":269.3324279785156,"date":"2026-11-20","schema_version":2,"ticker":"CI"}
 {"close":3.119999885559082,"date":"2026-11-20","schema_version":2,"ticker":"CIA"}
 {"close":81.55000305175781,"date":"2026-11-20","schema_version":2,"ticker":"CIB"}
 {"close":24.399999618530273,"date":"2026-11-20","schema_version":2,"ticker":"CICB"}
@@ -100034,7 +100034,7 @@
 {"close":0.03999999910593033,"date":"2026-11-20","schema_version":2,"ticker":"CRGOW"}
 {"close":10.569999694824219,"date":"2026-11-20","schema_version":2,"ticker":"CRGY"}
 {"close":88.05000305175781,"date":"2026-11-20","schema_version":2,"ticker":"CRH"}
-{"close":35.529998779296875,"date":"2026-11-20","schema_version":2,"ticker":"CRI"}
+{"close":35.28704071044922,"date":"2026-11-20","schema_version":2,"ticker":"CRI"}
 {"close":5.159999847412109,"date":"2026-11-20","schema_version":2,"ticker":"CRIS"}
 {"close":11.760000228881836,"date":"2026-11-20","schema_version":2,"ticker":"CRK"}
 {"close":314.32000732421875,"date":"2026-11-20","schema_version":2,"ticker":"CRL"}
@@ -100117,7 +100117,7 @@
 {"close":3.0999999046325684,"date":"2026-11-20","schema_version":2,"ticker":"CULP"}
 {"close":1.409999966621399,"date":"2026-11-20","schema_version":2,"ticker":"CUPR"}
 {"close":28.479999542236328,"date":"2026-11-20","schema_version":2,"ticker":"CURB"}
-{"close":2.5399999618530273,"date":"2026-11-20","schema_version":2,"ticker":"CURI"}
+{"close":2.463439702987671,"date":"2026-11-20","schema_version":2,"ticker":"CURI"}
 {"close":1.8899999856948853,"date":"2026-11-20","schema_version":2,"ticker":"CURR"}
 {"close":2.140000104904175,"date":"2026-11-20","schema_version":2,"ticker":"CURV"}
 {"close":4.409999847412109,"date":"2026-11-20","schema_version":2,"ticker":"CURX"}
@@ -100574,7 +100574,7 @@
 {"close":2.619999885559082,"date":"2026-11-20","schema_version":2,"ticker":"EP"}
 {"close":36.36000061035156,"date":"2026-11-20","schema_version":2,"ticker":"EPAC"}
 {"close":153.24000549316406,"date":"2026-11-20","schema_version":2,"ticker":"EPAM"}
-{"close":28.469999313354492,"date":"2026-11-20","schema_version":2,"ticker":"EPC"}
+{"close":28.321407318115234,"date":"2026-11-20","schema_version":2,"ticker":"EPC"}
 {"close":35.83000183105469,"date":"2026-11-20","schema_version":2,"ticker":"EPD"}
 {"close":3.190000057220459,"date":"2026-11-20","schema_version":2,"ticker":"EPM"}
 {"close":3.049999952316284,"date":"2026-11-20","schema_version":2,"ticker":"EPOW"}
@@ -100880,7 +100880,7 @@
 {"close":35.29999923706055,"date":"2026-11-20","schema_version":2,"ticker":"FNLC"}
 {"close":16.920000076293945,"date":"2026-11-20","schema_version":2,"ticker":"FNRN"}
 {"close":5.489999771118164,"date":"2026-11-20","schema_version":2,"ticker":"FNUC"}
-{"close":223.2100067138672,"date":"2026-11-20","schema_version":2,"ticker":"FNV"}
+{"close":222.8321990966797,"date":"2026-11-20","schema_version":2,"ticker":"FNV"}
 {"close":9.149999618530273,"date":"2026-11-20","schema_version":2,"ticker":"FNWB"}
 {"close":40.95000076293945,"date":"2026-11-20","schema_version":2,"ticker":"FNWD"}
 {"close":9.600000381469727,"date":"2026-11-20","schema_version":2,"ticker":"FOA"}
@@ -101226,7 +101226,7 @@
 {"close":46.939998626708984,"date":"2026-11-20","schema_version":2,"ticker":"GRDN"}
 {"close":3.1600000858306885,"date":"2026-11-20","schema_version":2,"ticker":"GRDX"}
 {"close":9.675210952758789,"date":"2026-11-20","schema_version":2,"ticker":"GRF"}
-{"close":8.149999618530273,"date":"2026-11-20","schema_version":2,"ticker":"GRFS"}
+{"close":7.9489264488220215,"date":"2026-11-20","schema_version":2,"ticker":"GRFS"}
 {"close":1.1200000047683716,"date":"2026-11-20","schema_version":2,"ticker":"GRI"}
 {"close":2.990000009536743,"date":"2026-11-20","schema_version":2,"ticker":"GRML"}
 {"close":0.28999999165534973,"date":"2026-11-20","schema_version":2,"ticker":"GRMLW"}
@@ -101350,7 +101350,7 @@
 {"close":2.875,"date":"2026-11-20","schema_version":2,"ticker":"HCTI"}
 {"close":0.7490000128746033,"date":"2026-11-20","schema_version":2,"ticker":"HCWB"}
 {"close":24.15999984741211,"date":"2026-11-20","schema_version":2,"ticker":"HCXY"}
-{"close":339.0400085449219,"date":"2026-11-20","schema_version":2,"ticker":"HD"}
+{"close":336.82305908203125,"date":"2026-11-20","schema_version":2,"ticker":"HD"}
 {"close":27.420000076293945,"date":"2026-11-20","schema_version":2,"ticker":"HDB"}
 {"close":846.0,"date":"2026-11-20","schema_version":2,"ticker":"HDFCBANK.NS"}
 {"close":10.699999809265137,"date":"2026-11-20","schema_version":2,"ticker":"HDL"}
@@ -101460,7 +101460,7 @@
 {"close":3.5999999046325684,"date":"2026-11-20","schema_version":2,"ticker":"HQWWW"}
 {"close":94.75,"date":"2026-11-20","schema_version":2,"ticker":"HQY"}
 {"close":19.360000610351562,"date":"2026-11-20","schema_version":2,"ticker":"HR"}
-{"close":46.0099983215332,"date":"2026-11-20","schema_version":2,"ticker":"HRB"}
+{"close":45.53513717651367,"date":"2026-11-20","schema_version":2,"ticker":"HRB"}
 {"close":133.5500030517578,"date":"2026-11-20","schema_version":2,"ticker":"HRI"}
 {"close":23.540000915527344,"date":"2026-11-20","schema_version":2,"ticker":"HRL"}
 {"close":32.59000015258789,"date":"2026-11-20","schema_version":2,"ticker":"HRMY"}
@@ -101641,7 +101641,7 @@
 {"close":6.960000038146973,"date":"2026-11-20","schema_version":2,"ticker":"IMMX"}
 {"close":15.6899995803833,"date":"2026-11-20","schema_version":2,"ticker":"IMNM"}
 {"close":0.5400000214576721,"date":"2026-11-20","schema_version":2,"ticker":"IMNN"}
-{"close":116.33000183105469,"date":"2026-11-20","schema_version":2,"ticker":"IMO"}
+{"close":115.7633285522461,"date":"2026-11-20","schema_version":2,"ticker":"IMO"}
 {"close":166.72000122070312,"date":"2026-11-20","schema_version":2,"ticker":"IMO.TO"}
 {"close":35.619998931884766,"date":"2026-11-20","schema_version":2,"ticker":"IMOS"}
 {"close":3.859999895095825,"date":"2026-11-20","schema_version":2,"ticker":"IMPP"}
@@ -101712,7 +101712,7 @@
 {"close":2.190000057220459,"date":"2026-11-20","schema_version":2,"ticker":"INVE"}
 {"close":26.229999542236328,"date":"2026-11-20","schema_version":2,"ticker":"INVH"}
 {"close":22.350000381469727,"date":"2026-11-20","schema_version":2,"ticker":"INVX"}
-{"close":0.0989999994635582,"date":"2026-11-20","schema_version":2,"ticker":"INVZ"}
+{"close":1.9759999513626099,"date":"2026-11-20","schema_version":2,"ticker":"INVZ"}
 {"close":54.2400016784668,"date":"2026-11-20","schema_version":2,"ticker":"IOND"}
 {"close":20.719999313354492,"date":"2026-11-20","schema_version":2,"ticker":"IONQ"}
 {"close":2.200000047683716,"date":"2026-11-20","schema_version":2,"ticker":"IONR"}
@@ -101805,7 +101805,7 @@
 {"close":1.8600000143051147,"date":"2026-11-20","schema_version":2,"ticker":"IXHL"}
 {"close":2.309999942779541,"date":"2026-11-20","schema_version":2,"ticker":"IZEA"}
 {"close":0.8799999952316284,"date":"2026-11-20","schema_version":2,"ticker":"IZM"}
-{"close":150.6199951171875,"date":"2026-11-20","schema_version":2,"ticker":"J"}
+{"close":150.26304626464844,"date":"2026-11-20","schema_version":2,"ticker":"J"}
 {"close":13.199999809265137,"date":"2026-11-20","schema_version":2,"ticker":"JACK"}
 {"close":10.869999885559082,"date":"2026-11-20","schema_version":2,"ticker":"JACS"}
 {"close":10.859999656677246,"date":"2026-11-20","schema_version":2,"ticker":"JACS-UN"}
@@ -101884,7 +101884,7 @@
 {"close":4.929999828338623,"date":"2026-11-20","schema_version":2,"ticker":"JVA"}
 {"close":1.5800000429153442,"date":"2026-11-20","schema_version":2,"ticker":"JWEL"}
 {"close":14.539999961853027,"date":"2026-11-20","schema_version":2,"ticker":"JXG"}
-{"close":127.12000274658203,"date":"2026-11-20","schema_version":2,"ticker":"JXN"}
+{"close":126.2547836303711,"date":"2026-11-20","schema_version":2,"ticker":"JXN"}
 {"close":1.0499999523162842,"date":"2026-11-20","schema_version":2,"ticker":"JYD"}
 {"close":6.190000057220459,"date":"2026-11-20","schema_version":2,"ticker":"JYNT"}
 {"close":1.4299999475479126,"date":"2026-11-20","schema_version":2,"ticker":"JZ"}
@@ -102137,7 +102137,7 @@
 {"close":18.707876205444336,"date":"2026-11-20","schema_version":2,"ticker":"LILAP"}
 {"close":19.3700008392334,"date":"2026-11-20","schema_version":2,"ticker":"LIME"}
 {"close":2.509999990463257,"date":"2026-11-20","schema_version":2,"ticker":"LIMN"}
-{"close":502.8299865722656,"date":"2026-11-20","schema_version":2,"ticker":"LIN"}
+{"close":501.29217529296875,"date":"2026-11-20","schema_version":2,"ticker":"LIN"}
 {"close":20.1200008392334,"date":"2026-11-20","schema_version":2,"ticker":"LINC"}
 {"close":30.260000228881836,"date":"2026-11-20","schema_version":2,"ticker":"LIND"}
 {"close":31.219999313354492,"date":"2026-11-20","schema_version":2,"ticker":"LINE"}
@@ -102267,7 +102267,7 @@
 {"close":13.619999885559082,"date":"2026-11-20","schema_version":2,"ticker":"LYTS"}
 {"close":174.9600067138672,"date":"2026-11-20","schema_version":2,"ticker":"LYV"}
 {"close":4.46999979019165,"date":"2026-11-20","schema_version":2,"ticker":"LZ"}
-{"close":29.739999771118164,"date":"2026-11-20","schema_version":2,"ticker":"LZB"}
+{"close":29.450220108032227,"date":"2026-11-20","schema_version":2,"ticker":"LZB"}
 {"close":3.880000114440918,"date":"2026-11-20","schema_version":2,"ticker":"LZM"}
 {"close":0.6610000133514404,"date":"2026-11-20","schema_version":2,"ticker":"LZMH"}
 {"close":23.170000076293945,"date":"2026-11-20","schema_version":2,"ticker":"M"}
@@ -102368,7 +102368,7 @@
 {"close":18.510000228881836,"date":"2026-11-20","schema_version":2,"ticker":"MDU"}
 {"close":13.59000015258789,"date":"2026-11-20","schema_version":2,"ticker":"MDWD"}
 {"close":3.049999952316284,"date":"2026-11-20","schema_version":2,"ticker":"MDXG"}
-{"close":0.10700000077486038,"date":"2026-11-20","schema_version":2,"ticker":"MDXH"}
+{"close":2.1480000019073486,"date":"2026-11-20","schema_version":2,"ticker":"MDXH"}
 {"close":11.649999618530273,"date":"2026-11-20","schema_version":2,"ticker":"MEC"}
 {"close":11.75,"date":"2026-11-20","schema_version":2,"ticker":"MED"}
 {"close":610.5399780273438,"date":"2026-11-20","schema_version":2,"ticker":"MEDP"}
@@ -102743,7 +102743,7 @@
 {"close":2.609999895095825,"date":"2026-11-20","schema_version":2,"ticker":"NEPH"}
 {"close":2.0,"date":"2026-11-20","schema_version":2,"ticker":"NERV"}
 {"close":85.55000305175781,"date":"2026-11-20","schema_version":2,"ticker":"NESN.SW"}
-{"close":17.780000686645508,"date":"2026-11-20","schema_version":2,"ticker":"NESR"}
+{"close":17.691762924194336,"date":"2026-11-20","schema_version":2,"ticker":"NESR"}
 {"close":274.9599914550781,"date":"2026-11-20","schema_version":2,"ticker":"NET"}
 {"close":697.469970703125,"date":"2026-11-20","schema_version":2,"ticker":"NEU"}
 {"close":2.3499999046325684,"date":"2026-11-20","schema_version":2,"ticker":"NEUP"}
@@ -102905,7 +102905,7 @@
 {"close":53.630001068115234,"date":"2026-11-20","schema_version":2,"ticker":"NTB"}
 {"close":1.7300000190734863,"date":"2026-11-20","schema_version":2,"ticker":"NTCL"}
 {"close":30.649999618530273,"date":"2026-11-20","schema_version":2,"ticker":"NTCT"}
-{"close":99.8499984741211,"date":"2026-11-20","schema_version":2,"ticker":"NTES"}
+{"close":99.29385375976562,"date":"2026-11-20","schema_version":2,"ticker":"NTES"}
 {"close":17.3799991607666,"date":"2026-11-20","schema_version":2,"ticker":"NTGR"}
 {"close":3.1500000953674316,"date":"2026-11-20","schema_version":2,"ticker":"NTHI"}
 {"close":7.380000114440918,"date":"2026-11-20","schema_version":2,"ticker":"NTIC"}
@@ -103238,7 +103238,7 @@
 {"close":0.006899999920278788,"date":"2026-11-20","schema_version":2,"ticker":"PARAW"}
 {"close":17.030000686645508,"date":"2026-11-20","schema_version":2,"ticker":"PARK"}
 {"close":63.529998779296875,"date":"2026-11-20","schema_version":2,"ticker":"PARR"}
-{"close":23.520000457763672,"date":"2026-11-20","schema_version":2,"ticker":"PASG"}
+{"close":23.51999855041504,"date":"2026-11-20","schema_version":2,"ticker":"PASG"}
 {"close":1.1299999952316284,"date":"2026-11-20","schema_version":2,"ticker":"PASW"}
 {"close":10.960000038146973,"date":"2026-11-20","schema_version":2,"ticker":"PATH"}
 {"close":80.05000305175781,"date":"2026-11-20","schema_version":2,"ticker":"PATK"}
@@ -103307,7 +103307,7 @@
 {"close":19.229999542236328,"date":"2026-11-20","schema_version":2,"ticker":"PDX"}
 {"close":2.369999885559082,"date":"2026-11-20","schema_version":2,"ticker":"PDYN"}
 {"close":21.030000686645508,"date":"2026-11-20","schema_version":2,"ticker":"PEB"}
-{"close":41.08000183105469,"date":"2026-11-20","schema_version":2,"ticker":"PEBK"}
+{"close":40.86335754394531,"date":"2026-11-20","schema_version":2,"ticker":"PEBK"}
 {"close":36.91999816894531,"date":"2026-11-20","schema_version":2,"ticker":"PEBO"}
 {"close":10.069999694824219,"date":"2026-11-20","schema_version":2,"ticker":"PECE"}
 {"close":0.4399999976158142,"date":"2026-11-20","schema_version":2,"ticker":"PECER"}
@@ -103382,7 +103382,7 @@
 {"close":16.270000457763672,"date":"2026-11-20","schema_version":2,"ticker":"PINE"}
 {"close":16.329999923706055,"date":"2026-11-20","schema_version":2,"ticker":"PINS"}
 {"close":60.015960693359375,"date":"2026-11-20","schema_version":2,"ticker":"PIPR"}
-{"close":140.74000549316406,"date":"2026-11-20","schema_version":2,"ticker":"PJT"}
+{"close":140.49449157714844,"date":"2026-11-20","schema_version":2,"ticker":"PJT"}
 {"close":15.699999809265137,"date":"2026-11-20","schema_version":2,"ticker":"PK"}
 {"close":31.040000915527344,"date":"2026-11-20","schema_version":2,"ticker":"PKBK"}
 {"close":22.43000030517578,"date":"2026-11-20","schema_version":2,"ticker":"PKE"}
@@ -103594,7 +103594,7 @@
 {"close":26.110000610351562,"date":"2026-11-20","schema_version":2,"ticker":"QBE.AX"}
 {"close":6.519999980926514,"date":"2026-11-20","schema_version":2,"ticker":"QBTS"}
 {"close":0.27799999713897705,"date":"2026-11-20","schema_version":2,"ticker":"QCLS"}
-{"close":149.94000244140625,"date":"2026-11-20","schema_version":2,"ticker":"QCOM"}
+{"close":149.11199951171875,"date":"2026-11-20","schema_version":2,"ticker":"QCOM"}
 {"close":96.79000091552734,"date":"2026-11-20","schema_version":2,"ticker":"QCRH"}
 {"close":8.319999694824219,"date":"2026-11-20","schema_version":2,"ticker":"QDEL"}
 {"close":12.100000381469727,"date":"2026-11-20","schema_version":2,"ticker":"QETA"}
@@ -103671,6 +103671,7 @@
 {"close":1.7250006198883057,"date":"2026-11-20","schema_version":2,"ticker":"RBNE"}
 {"close":106.7300033569336,"date":"2026-11-20","schema_version":2,"ticker":"RBRK"}
 {"close":0.6499999761581421,"date":"2026-11-20","schema_version":2,"ticker":"RC"}
+{"close":7.5,"date":"2026-11-20","schema_version":2,"ticker":"RC-PC"}
 {"close":1.7949999570846558,"date":"2026-11-20","schema_version":2,"ticker":"RCAT"}
 {"close":56.849998474121094,"date":"2026-11-20","schema_version":2,"ticker":"RCBC"}
 {"close":17.638816833496094,"date":"2026-11-20","schema_version":2,"ticker":"RCD"}
@@ -103801,7 +103802,7 @@
 {"close":1.399999976158142,"date":"2026-11-20","schema_version":2,"ticker":"RLX"}
 {"close":15.470000267028809,"date":"2026-11-20","schema_version":2,"ticker":"RLYB"}
 {"close":32.650001525878906,"date":"2026-11-20","schema_version":2,"ticker":"RM"}
-{"close":15.579999923706055,"date":"2026-11-20","schema_version":2,"ticker":"RMBI"}
+{"close":15.425742149353027,"date":"2026-11-20","schema_version":2,"ticker":"RMBI"}
 {"close":66.3499984741211,"date":"2026-11-20","schema_version":2,"ticker":"RMBS"}
 {"close":0.5,"date":"2026-11-20","schema_version":2,"ticker":"RMCF"}
 {"close":2.0299999713897705,"date":"2026-11-20","schema_version":2,"ticker":"RMCO"}
@@ -103921,7 +103922,7 @@
 {"close":20.280000686645508,"date":"2026-11-20","schema_version":2,"ticker":"RYN"}
 {"close":2.180000066757202,"date":"2026-11-20","schema_version":2,"ticker":"RYOJ"}
 {"close":112.36000061035156,"date":"2026-11-20","schema_version":2,"ticker":"RYTM"}
-{"close":26.229999542236328,"date":"2026-11-20","schema_version":2,"ticker":"RYZ"}
+{"close":26.05451011657715,"date":"2026-11-20","schema_version":2,"ticker":"RYZ"}
 {"close":1.6799999475479126,"date":"2026-11-20","schema_version":2,"ticker":"RZAI"}
 {"close":25.190000534057617,"date":"2026-11-20","schema_version":2,"ticker":"RZC"}
 {"close":3.9200000762939453,"date":"2026-11-20","schema_version":2,"ticker":"RZLT"}
@@ -103961,12 +103962,12 @@
 {"close":139.75999450683594,"date":"2026-11-20","schema_version":2,"ticker":"SANM"}
 {"close":198.92999267578125,"date":"2026-11-20","schema_version":2,"ticker":"SAP"}
 {"close":183.67999267578125,"date":"2026-11-20","schema_version":2,"ticker":"SAP.DE"}
-{"close":10.739999771118164,"date":"2026-11-20","schema_version":2,"ticker":"SAR"}
+{"close":10.488359451293945,"date":"2026-11-20","schema_version":2,"ticker":"SAR"}
 {"close":26.56999969482422,"date":"2026-11-20","schema_version":2,"ticker":"SARO"}
-{"close":84.64180755615234,"date":"2026-11-20","schema_version":2,"ticker":"SATA"}
+{"close":84.59503936767578,"date":"2026-11-20","schema_version":2,"ticker":"SATA"}
 {"close":2.4649999141693115,"date":"2026-11-20","schema_version":2,"ticker":"SATL"}
 {"close":0.016499999910593033,"date":"2026-11-20","schema_version":2,"ticker":"SATLW"}
-{"close":85.3393325805664,"date":"2026-11-20","schema_version":2,"ticker":"SATS"}
+{"close":85.28482055664062,"date":"2026-11-20","schema_version":2,"ticker":"SATS"}
 {"close":23.920000076293945,"date":"2026-11-20","schema_version":2,"ticker":"SAV"}
 {"close":24.43000030517578,"date":"2026-11-20","schema_version":2,"ticker":"SAX"}
 {"close":24.94499969482422,"date":"2026-11-20","schema_version":2,"ticker":"SAY"}
@@ -104216,7 +104217,7 @@
 {"close":4.550000190734863,"date":"2026-11-20","schema_version":2,"ticker":"SNAP"}
 {"close":4.650000095367432,"date":"2026-11-20","schema_version":2,"ticker":"SND"}
 {"close":31.469999313354492,"date":"2026-11-20","schema_version":2,"ticker":"SNDA"}
-{"close":80.14990234375,"date":"2026-11-20","schema_version":2,"ticker":"SNDK"}
+{"close":79.23999786376953,"date":"2026-11-20","schema_version":2,"ticker":"SNDK"}
 {"close":1.1699999570846558,"date":"2026-11-20","schema_version":2,"ticker":"SNDL"}
 {"close":27.739999771118164,"date":"2026-11-20","schema_version":2,"ticker":"SNDR"}
 {"close":8.720000267028809,"date":"2026-11-20","schema_version":2,"ticker":"SNDX"}
@@ -104384,7 +104385,7 @@
 {"close":8.449999809265137,"date":"2026-11-20","schema_version":2,"ticker":"STO.AX"}
 {"close":26.809999465942383,"date":"2026-11-20","schema_version":2,"ticker":"STOK"}
 {"close":50.137916564941406,"date":"2026-11-20","schema_version":2,"ticker":"STRA"}
-{"close":93.28445434570312,"date":"2026-11-20","schema_version":2,"ticker":"STRC"}
+{"close":93.24669647216797,"date":"2026-11-20","schema_version":2,"ticker":"STRC"}
 {"close":59.81999969482422,"date":"2026-11-20","schema_version":2,"ticker":"STRD"}
 {"close":94.0999984741211,"date":"2026-11-20","schema_version":2,"ticker":"STRF"}
 {"close":58.09000015258789,"date":"2026-11-20","schema_version":2,"ticker":"STRK"}
@@ -104404,7 +104405,7 @@
 {"close":457.010009765625,"date":"2026-11-20","schema_version":2,"ticker":"STX"}
 {"close":0.9399999976158142,"date":"2026-11-20","schema_version":2,"ticker":"STXS"}
 {"close":141.8699951171875,"date":"2026-11-20","schema_version":2,"ticker":"STZ"}
-{"close":63.81999969482422,"date":"2026-11-20","schema_version":2,"ticker":"SU"}
+{"close":63.38503646850586,"date":"2026-11-20","schema_version":2,"ticker":"SU"}
 {"close":226.5500030517578,"date":"2026-11-20","schema_version":2,"ticker":"SU.PA"}
 {"close":91.58000183105469,"date":"2026-11-20","schema_version":2,"ticker":"SU.TO"}
 {"close":1.059999942779541,"date":"2026-11-20","schema_version":2,"ticker":"SUGP"}
@@ -104912,7 +104913,7 @@
 {"close":14.397624969482422,"date":"2026-11-20","schema_version":2,"ticker":"UZF"}
 {"close":1.0149999856948853,"date":"2026-11-20","schema_version":2,"ticker":"UZX"}
 {"close":401.8699951171875,"date":"2026-11-20","schema_version":2,"ticker":"V"}
-{"close":49.3650016784668,"date":"2026-11-20","schema_version":2,"ticker":"VABK"}
+{"close":48.870914459228516,"date":"2026-11-20","schema_version":2,"ticker":"VABK"}
 {"close":106.93000030517578,"date":"2026-11-20","schema_version":2,"ticker":"VAC"}
 {"close":2.490000009536743,"date":"2026-11-20","schema_version":2,"ticker":"VAI"}
 {"close":70.80000305175781,"date":"2026-11-20","schema_version":2,"ticker":"VAL"}
@@ -105382,7 +105383,7 @@
 {"close":10.069999694824219,"date":"2026-11-20","schema_version":2,"ticker":"ZKP"}
 {"close":10.09000015258789,"date":"2026-11-20","schema_version":2,"ticker":"ZKPU"}
 {"close":21.030000686645508,"date":"2026-11-20","schema_version":2,"ticker":"ZLAB"}
-{"close":81.26000213623047,"date":"2026-11-20","schema_version":2,"ticker":"ZM"}
+{"close":81.03402709960938,"date":"2026-11-20","schema_version":2,"ticker":"ZM"}
 {"close":0.36000001430511475,"date":"2026-11-20","schema_version":2,"ticker":"ZNB"}
 {"close":1.3600000143051147,"date":"2026-11-20","schema_version":2,"ticker":"ZNTL"}
 {"close":3.380000114440918,"date":"2026-11-20","schema_version":2,"ticker":"ZOAR"}
@@ -105613,7 +105614,7 @@
 {"close":9.1899995803833,"date":"2026-11-23","schema_version":2,"ticker":"AEVA"}
 {"close":10.609999656677246,"date":"2026-11-23","schema_version":2,"ticker":"AEXA"}
 {"close":12.289999961853027,"date":"2026-11-23","schema_version":2,"ticker":"AEYE"}
-{"close":9.899999618530273,"date":"2026-11-23","schema_version":2,"ticker":"AFB"}
+{"close":9.831759452819824,"date":"2026-11-23","schema_version":2,"ticker":"AFB"}
 {"close":3.4600000381469727,"date":"2026-11-23","schema_version":2,"ticker":"AFCG"}
 {"close":158.7100067138672,"date":"2026-11-23","schema_version":2,"ticker":"AFG"}
 {"close":19.270000457763672,"date":"2026-11-23","schema_version":2,"ticker":"AFGB"}
@@ -105633,7 +105634,7 @@
 {"close":105.44000244140625,"date":"2026-11-23","schema_version":2,"ticker":"AGCO"}
 {"close":10.569999694824219,"date":"2026-11-23","schema_version":2,"ticker":"AGD"}
 {"close":5.940000057220459,"date":"2026-11-23","schema_version":2,"ticker":"AGEN"}
-{"close":26.260000228881836,"date":"2026-11-23","schema_version":2,"ticker":"AGI"}
+{"close":26.22273826599121,"date":"2026-11-23","schema_version":2,"ticker":"AGI"}
 {"close":0.6299999952316284,"date":"2026-11-23","schema_version":2,"ticker":"AGIG"}
 {"close":28.649999618530273,"date":"2026-11-23","schema_version":2,"ticker":"AGIO"}
 {"close":81.7300033569336,"date":"2026-11-23","schema_version":2,"ticker":"AGL"}
@@ -106009,7 +106010,7 @@
 {"close":37.959999084472656,"date":"2026-11-23","schema_version":2,"ticker":"ATAT"}
 {"close":0.05900000035762787,"date":"2026-11-23","schema_version":2,"ticker":"ATCH"}
 {"close":1.3700000047683716,"date":"2026-11-23","schema_version":2,"ticker":"ATCX"}
-{"close":83.58000183105469,"date":"2026-11-23","schema_version":2,"ticker":"ATD.TO"}
+{"close":83.34745025634766,"date":"2026-11-23","schema_version":2,"ticker":"ATD.TO"}
 {"close":6.889999866485596,"date":"2026-11-23","schema_version":2,"ticker":"ATEC"}
 {"close":32.040000915527344,"date":"2026-11-23","schema_version":2,"ticker":"ATEN"}
 {"close":1.2300000190734863,"date":"2026-11-23","schema_version":2,"ticker":"ATER"}
@@ -106090,7 +106091,7 @@
 {"close":0.6240000128746033,"date":"2026-11-23","schema_version":2,"ticker":"AVXL"}
 {"close":184.1348419189453,"date":"2026-11-23","schema_version":2,"ticker":"AVY"}
 {"close":4.190000057220459,"date":"2026-11-23","schema_version":2,"ticker":"AVZO"}
-{"close":9.460000038146973,"date":"2026-11-23","schema_version":2,"ticker":"AWF"}
+{"close":9.394139289855957,"date":"2026-11-23","schema_version":2,"ticker":"AWF"}
 {"close":170.89999389648438,"date":"2026-11-23","schema_version":2,"ticker":"AWI"}
 {"close":147.25999450683594,"date":"2026-11-23","schema_version":2,"ticker":"AWK"}
 {"close":9.920000076293945,"date":"2026-11-23","schema_version":2,"ticker":"AWP"}
@@ -106170,9 +106171,9 @@
 {"close":1.2699999809265137,"date":"2026-11-23","schema_version":2,"ticker":"BBBY"}
 {"close":1.2599999904632568,"date":"2026-11-23","schema_version":2,"ticker":"BBCI"}
 {"close":9.4399995803833,"date":"2026-11-23","schema_version":2,"ticker":"BBCP"}
-{"close":2.2899999618530273,"date":"2026-11-23","schema_version":2,"ticker":"BBD"}
+{"close":2.287397623062134,"date":"2026-11-23","schema_version":2,"ticker":"BBD"}
 {"close":8.152146339416504,"date":"2026-11-23","schema_version":2,"ticker":"BBDC"}
-{"close":2.1600000858306885,"date":"2026-11-23","schema_version":2,"ticker":"BBDO"}
+{"close":2.157428741455078,"date":"2026-11-23","schema_version":2,"ticker":"BBDO"}
 {"close":4.71999979019165,"date":"2026-11-23","schema_version":2,"ticker":"BBGI"}
 {"close":79.125,"date":"2026-11-23","schema_version":2,"ticker":"BBIO"}
 {"close":0.27000001072883606,"date":"2026-11-23","schema_version":2,"ticker":"BBLG"}
@@ -106398,7 +106399,7 @@
 {"close":2.7300000190734863,"date":"2026-11-23","schema_version":2,"ticker":"BMM"}
 {"close":2.6500000953674316,"date":"2026-11-23","schema_version":2,"ticker":"BMMX"}
 {"close":22.149999618530273,"date":"2026-11-23","schema_version":2,"ticker":"BMN"}
-{"close":94.8444595336914,"date":"2026-11-23","schema_version":2,"ticker":"BMNP"}
+{"close":94.84445190429688,"date":"2026-11-23","schema_version":2,"ticker":"BMNP"}
 {"close":14.420000076293945,"date":"2026-11-23","schema_version":2,"ticker":"BMNR"}
 {"close":160.50999450683594,"date":"2026-11-23","schema_version":2,"ticker":"BMO"}
 {"close":230.5,"date":"2026-11-23","schema_version":2,"ticker":"BMO.TO"}
@@ -106568,7 +106569,7 @@
 {"close":6.460000038146973,"date":"2026-11-23","schema_version":2,"ticker":"BWG"}
 {"close":32.13999938964844,"date":"2026-11-23","schema_version":2,"ticker":"BWIN"}
 {"close":10.010000228881836,"date":"2026-11-23","schema_version":2,"ticker":"BWIV"}
-{"close":22.219999313354492,"date":"2026-11-23","schema_version":2,"ticker":"BWLP"}
+{"close":20.993938446044922,"date":"2026-11-23","schema_version":2,"ticker":"BWLP"}
 {"close":16.239999771118164,"date":"2026-11-23","schema_version":2,"ticker":"BWMX"}
 {"close":115.83000183105469,"date":"2026-11-23","schema_version":2,"ticker":"BWXT"}
 {"close":115.86000061035156,"date":"2026-11-23","schema_version":2,"ticker":"BX"}
@@ -106618,7 +106619,7 @@
 {"close":16.639999389648438,"date":"2026-11-23","schema_version":2,"ticker":"CALY"}
 {"close":3.9100000858306885,"date":"2026-11-23","schema_version":2,"ticker":"CAMP"}
 {"close":100.0999984741211,"date":"2026-11-23","schema_version":2,"ticker":"CAMT"}
-{"close":0.13199999928474426,"date":"2026-11-23","schema_version":2,"ticker":"CAN"}
+{"close":3.2899999618530273,"date":"2026-11-23","schema_version":2,"ticker":"CAN"}
 {"close":1.5399999618530273,"date":"2026-11-23","schema_version":2,"ticker":"CANF"}
 {"close":1.6699999570846558,"date":"2026-11-23","schema_version":2,"ticker":"CANG"}
 {"close":117.19999694824219,"date":"2026-11-23","schema_version":2,"ticker":"CAP.PA"}
@@ -106676,7 +106677,7 @@
 {"close":10.600000381469727,"date":"2026-11-23","schema_version":2,"ticker":"CCAQU"}
 {"close":0.15000000596046448,"date":"2026-11-23","schema_version":2,"ticker":"CCAQW"}
 {"close":37.650001525878906,"date":"2026-11-23","schema_version":2,"ticker":"CCB"}
-{"close":50.060001373291016,"date":"2026-11-23","schema_version":2,"ticker":"CCBG"}
+{"close":49.7752799987793,"date":"2026-11-23","schema_version":2,"ticker":"CCBG"}
 {"close":7.71999979019165,"date":"2026-11-23","schema_version":2,"ticker":"CCC"}
 {"close":2.680000066757202,"date":"2026-11-23","schema_version":2,"ticker":"CCCC"}
 {"close":9.859999656677246,"date":"2026-11-23","schema_version":2,"ticker":"CCCT"}
@@ -106688,7 +106689,7 @@
 {"close":115.58999633789062,"date":"2026-11-23","schema_version":2,"ticker":"CCEP"}
 {"close":10.378999710083008,"date":"2026-11-23","schema_version":2,"ticker":"CCG"}
 {"close":0.009999999776482582,"date":"2026-11-23","schema_version":2,"ticker":"CCGWW"}
-{"close":0.6700000166893005,"date":"2026-11-23","schema_version":2,"ticker":"CCHH"}
+{"close":2.009999990463257,"date":"2026-11-23","schema_version":2,"ticker":"CCHH"}
 {"close":81.23999786376953,"date":"2026-11-23","schema_version":2,"ticker":"CCI"}
 {"close":25.200000762939453,"date":"2026-11-23","schema_version":2,"ticker":"CCID"}
 {"close":1.440000057220459,"date":"2026-11-23","schema_version":2,"ticker":"CCIF"}
@@ -106778,7 +106779,7 @@
 {"close":2.015000104904175,"date":"2026-11-23","schema_version":2,"ticker":"CGTL"}
 {"close":0.5590000152587891,"date":"2026-11-23","schema_version":2,"ticker":"CGTX"}
 {"close":11.0600004196167,"date":"2026-11-23","schema_version":2,"ticker":"CHA"}
-{"close":9.947076797485352,"date":"2026-11-23","schema_version":2,"ticker":"CHAD"}
+{"close":9.942102432250977,"date":"2026-11-23","schema_version":2,"ticker":"CHAD"}
 {"close":2.7200000286102295,"date":"2026-11-23","schema_version":2,"ticker":"CHAI"}
 {"close":10.994999885559082,"date":"2026-11-23","schema_version":2,"ticker":"CHAR"}
 {"close":0.1274999976158142,"date":"2026-11-23","schema_version":2,"ticker":"CHARR"}
@@ -106824,7 +106825,7 @@
 {"close":19.709999084472656,"date":"2026-11-23","schema_version":2,"ticker":"CHWY"}
 {"close":10.1899995803833,"date":"2026-11-23","schema_version":2,"ticker":"CHY"}
 {"close":31.969999313354492,"date":"2026-11-23","schema_version":2,"ticker":"CHYM"}
-{"close":270.4599914550781,"date":"2026-11-23","schema_version":2,"ticker":"CI"}
+{"close":268.89495849609375,"date":"2026-11-23","schema_version":2,"ticker":"CI"}
 {"close":3.180000066757202,"date":"2026-11-23","schema_version":2,"ticker":"CIA"}
 {"close":84.16000366210938,"date":"2026-11-23","schema_version":2,"ticker":"CIB"}
 {"close":24.520000457763672,"date":"2026-11-23","schema_version":2,"ticker":"CICB"}
@@ -107045,7 +107046,7 @@
 {"close":0.03500000014901161,"date":"2026-11-23","schema_version":2,"ticker":"CRGOW"}
 {"close":10.430000305175781,"date":"2026-11-23","schema_version":2,"ticker":"CRGY"}
 {"close":92.2699966430664,"date":"2026-11-23","schema_version":2,"ticker":"CRH"}
-{"close":35.52000045776367,"date":"2026-11-23","schema_version":2,"ticker":"CRI"}
+{"close":35.2771110534668,"date":"2026-11-23","schema_version":2,"ticker":"CRI"}
 {"close":4.800000190734863,"date":"2026-11-23","schema_version":2,"ticker":"CRIS"}
 {"close":11.40999984741211,"date":"2026-11-23","schema_version":2,"ticker":"CRK"}
 {"close":338.260009765625,"date":"2026-11-23","schema_version":2,"ticker":"CRL"}
@@ -107130,7 +107131,7 @@
 {"close":3.069999933242798,"date":"2026-11-23","schema_version":2,"ticker":"CULP"}
 {"close":1.4900000095367432,"date":"2026-11-23","schema_version":2,"ticker":"CUPR"}
 {"close":28.93000030517578,"date":"2026-11-23","schema_version":2,"ticker":"CURB"}
-{"close":2.509999990463257,"date":"2026-11-23","schema_version":2,"ticker":"CURI"}
+{"close":2.4343440532684326,"date":"2026-11-23","schema_version":2,"ticker":"CURI"}
 {"close":1.8600000143051147,"date":"2026-11-23","schema_version":2,"ticker":"CURR"}
 {"close":2.2200000286102295,"date":"2026-11-23","schema_version":2,"ticker":"CURV"}
 {"close":4.559999942779541,"date":"2026-11-23","schema_version":2,"ticker":"CURX"}
@@ -107593,7 +107594,7 @@
 {"close":2.559999942779541,"date":"2026-11-23","schema_version":2,"ticker":"EP"}
 {"close":38.459999084472656,"date":"2026-11-23","schema_version":2,"ticker":"EPAC"}
 {"close":157.72000122070312,"date":"2026-11-23","schema_version":2,"ticker":"EPAM"}
-{"close":28.6299991607666,"date":"2026-11-23","schema_version":2,"ticker":"EPC"}
+{"close":28.480573654174805,"date":"2026-11-23","schema_version":2,"ticker":"EPC"}
 {"close":35.650001525878906,"date":"2026-11-23","schema_version":2,"ticker":"EPD"}
 {"close":3.1500000953674316,"date":"2026-11-23","schema_version":2,"ticker":"EPM"}
 {"close":3.049999952316284,"date":"2026-11-23","schema_version":2,"ticker":"EPOW"}
@@ -107899,7 +107900,7 @@
 {"close":35.540000915527344,"date":"2026-11-23","schema_version":2,"ticker":"FNLC"}
 {"close":17.040000915527344,"date":"2026-11-23","schema_version":2,"ticker":"FNRN"}
 {"close":4.5,"date":"2026-11-23","schema_version":2,"ticker":"FNUC"}
-{"close":236.66000366210938,"date":"2026-11-23","schema_version":2,"ticker":"FNV"}
+{"close":236.25942993164062,"date":"2026-11-23","schema_version":2,"ticker":"FNV"}
 {"close":9.0600004196167,"date":"2026-11-23","schema_version":2,"ticker":"FNWB"}
 {"close":41.7400016784668,"date":"2026-11-23","schema_version":2,"ticker":"FNWD"}
 {"close":9.210000038146973,"date":"2026-11-23","schema_version":2,"ticker":"FOA"}
@@ -108249,7 +108250,7 @@
 {"close":47.529998779296875,"date":"2026-11-23","schema_version":2,"ticker":"GRDN"}
 {"close":4.005000114440918,"date":"2026-11-23","schema_version":2,"ticker":"GRDX"}
 {"close":9.780168533325195,"date":"2026-11-23","schema_version":2,"ticker":"GRF"}
-{"close":8.140000343322754,"date":"2026-11-23","schema_version":2,"ticker":"GRFS"}
+{"close":7.939173698425293,"date":"2026-11-23","schema_version":2,"ticker":"GRFS"}
 {"close":1.1200000047683716,"date":"2026-11-23","schema_version":2,"ticker":"GRI"}
 {"close":3.240000009536743,"date":"2026-11-23","schema_version":2,"ticker":"GRML"}
 {"close":0.27549999952316284,"date":"2026-11-23","schema_version":2,"ticker":"GRMLW"}
@@ -108381,7 +108382,7 @@
 {"close":2.869999885559082,"date":"2026-11-23","schema_version":2,"ticker":"HCTI"}
 {"close":0.625,"date":"2026-11-23","schema_version":2,"ticker":"HCWB"}
 {"close":24.200000762939453,"date":"2026-11-23","schema_version":2,"ticker":"HCXY"}
-{"close":346.05999755859375,"date":"2026-11-23","schema_version":2,"ticker":"HD"}
+{"close":343.7971496582031,"date":"2026-11-23","schema_version":2,"ticker":"HD"}
 {"close":27.1299991607666,"date":"2026-11-23","schema_version":2,"ticker":"HDB"}
 {"close":817.7999877929688,"date":"2026-11-23","schema_version":2,"ticker":"HDFCBANK.NS"}
 {"close":9.8100004196167,"date":"2026-11-23","schema_version":2,"ticker":"HDL"}
@@ -108490,7 +108491,7 @@
 {"close":3.309999942779541,"date":"2026-11-23","schema_version":2,"ticker":"HQWWW"}
 {"close":94.04000091552734,"date":"2026-11-23","schema_version":2,"ticker":"HQY"}
 {"close":19.760000228881836,"date":"2026-11-23","schema_version":2,"ticker":"HR"}
-{"close":45.97999954223633,"date":"2026-11-23","schema_version":2,"ticker":"HRB"}
+{"close":45.50544738769531,"date":"2026-11-23","schema_version":2,"ticker":"HRB"}
 {"close":140.4600067138672,"date":"2026-11-23","schema_version":2,"ticker":"HRI"}
 {"close":23.079999923706055,"date":"2026-11-23","schema_version":2,"ticker":"HRL"}
 {"close":34.04999923706055,"date":"2026-11-23","schema_version":2,"ticker":"HRMY"}
@@ -108676,8 +108677,8 @@
 {"close":7.320000171661377,"date":"2026-11-23","schema_version":2,"ticker":"IMMX"}
 {"close":16.290000915527344,"date":"2026-11-23","schema_version":2,"ticker":"IMNM"}
 {"close":0.5899999737739563,"date":"2026-11-23","schema_version":2,"ticker":"IMNN"}
-{"close":114.7300033569336,"date":"2026-11-23","schema_version":2,"ticker":"IMO"}
-{"close":164.97999572753906,"date":"2026-11-23","schema_version":2,"ticker":"IMO.TO"}
+{"close":114.17112731933594,"date":"2026-11-23","schema_version":2,"ticker":"IMO"}
+{"close":164.17633056640625,"date":"2026-11-23","schema_version":2,"ticker":"IMO.TO"}
 {"close":41.880001068115234,"date":"2026-11-23","schema_version":2,"ticker":"IMOS"}
 {"close":4.03000020980835,"date":"2026-11-23","schema_version":2,"ticker":"IMPP"}
 {"close":25.829999923706055,"date":"2026-11-23","schema_version":2,"ticker":"IMPPP"}
@@ -108746,7 +108747,7 @@
 {"close":2.0399999618530273,"date":"2026-11-23","schema_version":2,"ticker":"INVE"}
 {"close":26.649999618530273,"date":"2026-11-23","schema_version":2,"ticker":"INVH"}
 {"close":22.81999969482422,"date":"2026-11-23","schema_version":2,"ticker":"INVX"}
-{"close":0.10999999940395355,"date":"2026-11-23","schema_version":2,"ticker":"INVZ"}
+{"close":2.197999954223633,"date":"2026-11-23","schema_version":2,"ticker":"INVZ"}
 {"close":57.900001525878906,"date":"2026-11-23","schema_version":2,"ticker":"IOND"}
 {"close":23.34000015258789,"date":"2026-11-23","schema_version":2,"ticker":"IONQ"}
 {"close":2.319999933242798,"date":"2026-11-23","schema_version":2,"ticker":"IONR"}
@@ -108841,7 +108842,7 @@
 {"close":2.0299999713897705,"date":"2026-11-23","schema_version":2,"ticker":"IXHL"}
 {"close":2.569999933242798,"date":"2026-11-23","schema_version":2,"ticker":"IZEA"}
 {"close":0.984000027179718,"date":"2026-11-23","schema_version":2,"ticker":"IZM"}
-{"close":157.52999877929688,"date":"2026-11-23","schema_version":2,"ticker":"J"}
+{"close":157.15667724609375,"date":"2026-11-23","schema_version":2,"ticker":"J"}
 {"close":13.430000305175781,"date":"2026-11-23","schema_version":2,"ticker":"JACK"}
 {"close":10.869999885559082,"date":"2026-11-23","schema_version":2,"ticker":"JACS"}
 {"close":10.859999656677246,"date":"2026-11-23","schema_version":2,"ticker":"JACS-UN"}
@@ -108920,7 +108921,7 @@
 {"close":4.949999809265137,"date":"2026-11-23","schema_version":2,"ticker":"JVA"}
 {"close":1.7000000476837158,"date":"2026-11-23","schema_version":2,"ticker":"JWEL"}
 {"close":13.75,"date":"2026-11-23","schema_version":2,"ticker":"JXG"}
-{"close":130.5,"date":"2026-11-23","schema_version":2,"ticker":"JXN"}
+{"close":129.6117706298828,"date":"2026-11-23","schema_version":2,"ticker":"JXN"}
 {"close":1.350000023841858,"date":"2026-11-23","schema_version":2,"ticker":"JYD"}
 {"close":6.130000114440918,"date":"2026-11-23","schema_version":2,"ticker":"JYNT"}
 {"close":1.440000057220459,"date":"2026-11-23","schema_version":2,"ticker":"JZ"}
@@ -109180,7 +109181,7 @@
 {"close":19.690000534057617,"date":"2026-11-23","schema_version":2,"ticker":"LIME"}
 {"close":2.440000057220459,"date":"2026-11-23","schema_version":2,"ticker":"LIMN"}
 {"close":0.04729999974370003,"date":"2026-11-23","schema_version":2,"ticker":"LIMNW"}
-{"close":517.0,"date":"2026-11-23","schema_version":2,"ticker":"LIN"}
+{"close":515.4188232421875,"date":"2026-11-23","schema_version":2,"ticker":"LIN"}
 {"close":21.389999389648438,"date":"2026-11-23","schema_version":2,"ticker":"LINC"}
 {"close":32.56999969482422,"date":"2026-11-23","schema_version":2,"ticker":"LIND"}
 {"close":31.329999923706055,"date":"2026-11-23","schema_version":2,"ticker":"LINE"}
@@ -109316,7 +109317,7 @@
 {"close":14.229999542236328,"date":"2026-11-23","schema_version":2,"ticker":"LYTS"}
 {"close":180.8800048828125,"date":"2026-11-23","schema_version":2,"ticker":"LYV"}
 {"close":4.559999942779541,"date":"2026-11-23","schema_version":2,"ticker":"LZ"}
-{"close":30.09000015258789,"date":"2026-11-23","schema_version":2,"ticker":"LZB"}
+{"close":29.796810150146484,"date":"2026-11-23","schema_version":2,"ticker":"LZB"}
 {"close":4.059999942779541,"date":"2026-11-23","schema_version":2,"ticker":"LZM"}
 {"close":0.6830000281333923,"date":"2026-11-23","schema_version":2,"ticker":"LZMH"}
 {"close":23.030000686645508,"date":"2026-11-23","schema_version":2,"ticker":"M"}
@@ -109398,6 +109399,7 @@
 {"close":105.96951293945312,"date":"2026-11-23","schema_version":2,"ticker":"MCRI"}
 {"close":0.30000001192092896,"date":"2026-11-23","schema_version":2,"ticker":"MCRP"}
 {"close":26.02095603942871,"date":"2026-11-23","schema_version":2,"ticker":"MCS"}
+{"close":29.354999542236328,"date":"2026-11-23","schema_version":2,"ticker":"MCTA"}
 {"close":83.1500015258789,"date":"2026-11-23","schema_version":2,"ticker":"MCY"}
 {"close":30.350000381469727,"date":"2026-11-23","schema_version":2,"ticker":"MD"}
 {"close":26.969999313354492,"date":"2026-11-23","schema_version":2,"ticker":"MDA"}
@@ -109416,7 +109418,7 @@
 {"close":18.93000030517578,"date":"2026-11-23","schema_version":2,"ticker":"MDU"}
 {"close":13.800000190734863,"date":"2026-11-23","schema_version":2,"ticker":"MDWD"}
 {"close":3.0799999237060547,"date":"2026-11-23","schema_version":2,"ticker":"MDXG"}
-{"close":0.13600000739097595,"date":"2026-11-23","schema_version":2,"ticker":"MDXH"}
+{"close":2.7239999771118164,"date":"2026-11-23","schema_version":2,"ticker":"MDXH"}
 {"close":12.729999542236328,"date":"2026-11-23","schema_version":2,"ticker":"MEC"}
 {"close":11.670000076293945,"date":"2026-11-23","schema_version":2,"ticker":"MED"}
 {"close":634.5499877929688,"date":"2026-11-23","schema_version":2,"ticker":"MEDP"}
@@ -109798,7 +109800,7 @@
 {"close":2.7200000286102295,"date":"2026-11-23","schema_version":2,"ticker":"NEPH"}
 {"close":2.259999990463257,"date":"2026-11-23","schema_version":2,"ticker":"NERV"}
 {"close":84.87999725341797,"date":"2026-11-23","schema_version":2,"ticker":"NESN.SW"}
-{"close":18.729999542236328,"date":"2026-11-23","schema_version":2,"ticker":"NESR"}
+{"close":18.637046813964844,"date":"2026-11-23","schema_version":2,"ticker":"NESR"}
 {"close":291.1300048828125,"date":"2026-11-23","schema_version":2,"ticker":"NET"}
 {"close":715.0499877929688,"date":"2026-11-23","schema_version":2,"ticker":"NEU"}
 {"close":2.4000000953674316,"date":"2026-11-23","schema_version":2,"ticker":"NEUP"}
@@ -109961,7 +109963,7 @@
 {"close":54.459999084472656,"date":"2026-11-23","schema_version":2,"ticker":"NTB"}
 {"close":1.7350000143051147,"date":"2026-11-23","schema_version":2,"ticker":"NTCL"}
 {"close":32.13999938964844,"date":"2026-11-23","schema_version":2,"ticker":"NTCT"}
-{"close":103.19999694824219,"date":"2026-11-23","schema_version":2,"ticker":"NTES"}
+{"close":102.62519073486328,"date":"2026-11-23","schema_version":2,"ticker":"NTES"}
 {"close":19.209999084472656,"date":"2026-11-23","schema_version":2,"ticker":"NTGR"}
 {"close":3.299999952316284,"date":"2026-11-23","schema_version":2,"ticker":"NTHI"}
 {"close":7.25,"date":"2026-11-23","schema_version":2,"ticker":"NTIC"}
@@ -110042,7 +110044,7 @@
 {"close":14.760000228881836,"date":"2026-11-23","schema_version":2,"ticker":"NXRT"}
 {"close":200.82000732421875,"date":"2026-11-23","schema_version":2,"ticker":"NXST"}
 {"close":70.57499694824219,"date":"2026-11-23","schema_version":2,"ticker":"NXT"}
-{"close":16030.0,"date":"2026-11-23","schema_version":2,"ticker":"NXT.L"}
+{"close":16029.0126953125,"date":"2026-11-23","schema_version":2,"ticker":"NXT.L"}
 {"close":6.809999942779541,"date":"2026-11-23","schema_version":2,"ticker":"NXTC"}
 {"close":1.6799999475479126,"date":"2026-11-23","schema_version":2,"ticker":"NXTS"}
 {"close":3.555000066757202,"date":"2026-11-23","schema_version":2,"ticker":"NXTT"}
@@ -110298,7 +110300,7 @@
 {"close":0.009999999776482582,"date":"2026-11-23","schema_version":2,"ticker":"PARAW"}
 {"close":16.850000381469727,"date":"2026-11-23","schema_version":2,"ticker":"PARK"}
 {"close":63.40999984741211,"date":"2026-11-23","schema_version":2,"ticker":"PARR"}
-{"close":24.600000381469727,"date":"2026-11-23","schema_version":2,"ticker":"PASG"}
+{"close":24.599998474121094,"date":"2026-11-23","schema_version":2,"ticker":"PASG"}
 {"close":1.0449999570846558,"date":"2026-11-23","schema_version":2,"ticker":"PASW"}
 {"close":11.84000015258789,"date":"2026-11-23","schema_version":2,"ticker":"PATH"}
 {"close":83.41000366210938,"date":"2026-11-23","schema_version":2,"ticker":"PATK"}
@@ -110370,7 +110372,7 @@
 {"close":19.799999237060547,"date":"2026-11-23","schema_version":2,"ticker":"PDX"}
 {"close":2.569999933242798,"date":"2026-11-23","schema_version":2,"ticker":"PDYN"}
 {"close":21.40999984741211,"date":"2026-11-23","schema_version":2,"ticker":"PEB"}
-{"close":41.0,"date":"2026-11-23","schema_version":2,"ticker":"PEBK"}
+{"close":40.783775329589844,"date":"2026-11-23","schema_version":2,"ticker":"PEBK"}
 {"close":37.209999084472656,"date":"2026-11-23","schema_version":2,"ticker":"PEBO"}
 {"close":10.069999694824219,"date":"2026-11-23","schema_version":2,"ticker":"PECE"}
 {"close":10.399999618530273,"date":"2026-11-23","schema_version":2,"ticker":"PECEU"}
@@ -110445,7 +110447,7 @@
 {"close":16.510000228881836,"date":"2026-11-23","schema_version":2,"ticker":"PINE"}
 {"close":16.899999618530273,"date":"2026-11-23","schema_version":2,"ticker":"PINS"}
 {"close":61.86000061035156,"date":"2026-11-23","schema_version":2,"ticker":"PIPR"}
-{"close":143.85000610351562,"date":"2026-11-23","schema_version":2,"ticker":"PJT"}
+{"close":143.59906005859375,"date":"2026-11-23","schema_version":2,"ticker":"PJT"}
 {"close":16.170000076293945,"date":"2026-11-23","schema_version":2,"ticker":"PK"}
 {"close":31.420000076293945,"date":"2026-11-23","schema_version":2,"ticker":"PKBK"}
 {"close":23.579999923706055,"date":"2026-11-23","schema_version":2,"ticker":"PKE"}
@@ -110663,7 +110665,7 @@
 {"close":25.950000762939453,"date":"2026-11-23","schema_version":2,"ticker":"QBE.AX"}
 {"close":7.309999942779541,"date":"2026-11-23","schema_version":2,"ticker":"QBTS"}
 {"close":0.29100000858306885,"date":"2026-11-23","schema_version":2,"ticker":"QCLS"}
-{"close":165.3800048828125,"date":"2026-11-23","schema_version":2,"ticker":"QCOM"}
+{"close":164.4667510986328,"date":"2026-11-23","schema_version":2,"ticker":"QCOM"}
 {"close":98.48999786376953,"date":"2026-11-23","schema_version":2,"ticker":"QCRH"}
 {"close":8.670000076293945,"date":"2026-11-23","schema_version":2,"ticker":"QDEL"}
 {"close":12.100000381469727,"date":"2026-11-23","schema_version":2,"ticker":"QETA"}
@@ -110740,6 +110742,7 @@
 {"close":2.700000047683716,"date":"2026-11-23","schema_version":2,"ticker":"RBNE"}
 {"close":113.66999816894531,"date":"2026-11-23","schema_version":2,"ticker":"RBRK"}
 {"close":0.6600000262260437,"date":"2026-11-23","schema_version":2,"ticker":"RC"}
+{"close":7.179999828338623,"date":"2026-11-23","schema_version":2,"ticker":"RC-PC"}
 {"close":1.8899999856948853,"date":"2026-11-23","schema_version":2,"ticker":"RCAT"}
 {"close":57.099998474121094,"date":"2026-11-23","schema_version":2,"ticker":"RCBC"}
 {"close":17.900205612182617,"date":"2026-11-23","schema_version":2,"ticker":"RCD"}
@@ -110873,7 +110876,7 @@
 {"close":1.5499999523162842,"date":"2026-11-23","schema_version":2,"ticker":"RLX"}
 {"close":4.190000057220459,"date":"2026-11-23","schema_version":2,"ticker":"RLYB"}
 {"close":33.02000045776367,"date":"2026-11-23","schema_version":2,"ticker":"RM"}
-{"close":15.630000114440918,"date":"2026-11-23","schema_version":2,"ticker":"RMBI"}
+{"close":15.475247383117676,"date":"2026-11-23","schema_version":2,"ticker":"RMBI"}
 {"close":75.68000030517578,"date":"2026-11-23","schema_version":2,"ticker":"RMBS"}
 {"close":0.5400000214576721,"date":"2026-11-23","schema_version":2,"ticker":"RMCF"}
 {"close":2.0199999809265137,"date":"2026-11-23","schema_version":2,"ticker":"RMCO"}
@@ -110996,7 +110999,7 @@
 {"close":20.3799991607666,"date":"2026-11-23","schema_version":2,"ticker":"RYN"}
 {"close":2.130000114440918,"date":"2026-11-23","schema_version":2,"ticker":"RYOJ"}
 {"close":112.0,"date":"2026-11-23","schema_version":2,"ticker":"RYTM"}
-{"close":27.8700008392334,"date":"2026-11-23","schema_version":2,"ticker":"RYZ"}
+{"close":27.68354034423828,"date":"2026-11-23","schema_version":2,"ticker":"RYZ"}
 {"close":1.9900000095367432,"date":"2026-11-23","schema_version":2,"ticker":"RZAI"}
 {"close":25.290000915527344,"date":"2026-11-23","schema_version":2,"ticker":"RZC"}
 {"close":4.269999980926514,"date":"2026-11-23","schema_version":2,"ticker":"RZLT"}
@@ -111036,12 +111039,12 @@
 {"close":153.8800048828125,"date":"2026-11-23","schema_version":2,"ticker":"SANM"}
 {"close":203.39999389648438,"date":"2026-11-23","schema_version":2,"ticker":"SAP"}
 {"close":186.33999633789062,"date":"2026-11-23","schema_version":2,"ticker":"SAP.DE"}
-{"close":10.529999732971191,"date":"2026-11-23","schema_version":2,"ticker":"SAR"}
+{"close":10.283280372619629,"date":"2026-11-23","schema_version":2,"ticker":"SAR"}
 {"close":27.239999771118164,"date":"2026-11-23","schema_version":2,"ticker":"SARO"}
-{"close":89.43177032470703,"date":"2026-11-23","schema_version":2,"ticker":"SATA"}
+{"close":89.3823471069336,"date":"2026-11-23","schema_version":2,"ticker":"SATA"}
 {"close":2.640000104904175,"date":"2026-11-23","schema_version":2,"ticker":"SATL"}
 {"close":0.03280000016093254,"date":"2026-11-23","schema_version":2,"ticker":"SATLW"}
-{"close":89.92627716064453,"date":"2026-11-23","schema_version":2,"ticker":"SATS"}
+{"close":89.86882781982422,"date":"2026-11-23","schema_version":2,"ticker":"SATS"}
 {"close":23.899999618530273,"date":"2026-11-23","schema_version":2,"ticker":"SAV"}
 {"close":24.559999465942383,"date":"2026-11-23","schema_version":2,"ticker":"SAX"}
 {"close":25.0,"date":"2026-11-23","schema_version":2,"ticker":"SAY"}
@@ -111303,7 +111306,7 @@
 {"close":4.920000076293945,"date":"2026-11-23","schema_version":2,"ticker":"SNAP"}
 {"close":4.820000171661377,"date":"2026-11-23","schema_version":2,"ticker":"SND"}
 {"close":32.869998931884766,"date":"2026-11-23","schema_version":2,"ticker":"SNDA"}
-{"close":89.04000091552734,"date":"2026-11-23","schema_version":2,"ticker":"SNDK"}
+{"close":87.70999908447266,"date":"2026-11-23","schema_version":2,"ticker":"SNDK"}
 {"close":1.2300000190734863,"date":"2026-11-23","schema_version":2,"ticker":"SNDL"}
 {"close":28.209999084472656,"date":"2026-11-23","schema_version":2,"ticker":"SNDR"}
 {"close":9.085000038146973,"date":"2026-11-23","schema_version":2,"ticker":"SNDX"}
@@ -111473,7 +111476,7 @@
 {"close":8.449999809265137,"date":"2026-11-23","schema_version":2,"ticker":"STO.AX"}
 {"close":28.1299991607666,"date":"2026-11-23","schema_version":2,"ticker":"STOK"}
 {"close":50.82026672363281,"date":"2026-11-23","schema_version":2,"ticker":"STRA"}
-{"close":98.0000228881836,"date":"2026-11-23","schema_version":2,"ticker":"STRC"}
+{"close":97.9603500366211,"date":"2026-11-23","schema_version":2,"ticker":"STRC"}
 {"close":62.69499969482422,"date":"2026-11-23","schema_version":2,"ticker":"STRD"}
 {"close":97.04000091552734,"date":"2026-11-23","schema_version":2,"ticker":"STRF"}
 {"close":62.029998779296875,"date":"2026-11-23","schema_version":2,"ticker":"STRK"}
@@ -111493,9 +111496,9 @@
 {"close":520.0999755859375,"date":"2026-11-23","schema_version":2,"ticker":"STX"}
 {"close":0.8899999856948853,"date":"2026-11-23","schema_version":2,"ticker":"STXS"}
 {"close":137.82000732421875,"date":"2026-11-23","schema_version":2,"ticker":"STZ"}
-{"close":62.970001220703125,"date":"2026-11-23","schema_version":2,"ticker":"SU"}
+{"close":62.540828704833984,"date":"2026-11-23","schema_version":2,"ticker":"SU"}
 {"close":235.85000610351562,"date":"2026-11-23","schema_version":2,"ticker":"SU.PA"}
-{"close":90.4800033569336,"date":"2026-11-23","schema_version":2,"ticker":"SU.TO"}
+{"close":89.86449432373047,"date":"2026-11-23","schema_version":2,"ticker":"SU.TO"}
 {"close":1.1699999570846558,"date":"2026-11-23","schema_version":2,"ticker":"SUGP"}
 {"close":114.55999755859375,"date":"2026-11-23","schema_version":2,"ticker":"SUI"}
 {"close":0.6890000104904175,"date":"2026-11-23","schema_version":2,"ticker":"SUIG"}
@@ -112015,7 +112018,7 @@
 {"close":14.612515449523926,"date":"2026-11-23","schema_version":2,"ticker":"UZF"}
 {"close":1.0199999809265137,"date":"2026-11-23","schema_version":2,"ticker":"UZX"}
 {"close":409.3999938964844,"date":"2026-11-23","schema_version":2,"ticker":"V"}
-{"close":48.580101013183594,"date":"2026-11-23","schema_version":2,"ticker":"VABK"}
+{"close":48.46415328979492,"date":"2026-11-23","schema_version":2,"ticker":"VABK"}
 {"close":112.0,"date":"2026-11-23","schema_version":2,"ticker":"VAC"}
 {"close":2.369999885559082,"date":"2026-11-23","schema_version":2,"ticker":"VAI"}
 {"close":71.5999984741211,"date":"2026-11-23","schema_version":2,"ticker":"VAL"}
@@ -112497,7 +112500,7 @@
 {"close":10.09000015258789,"date":"2026-11-23","schema_version":2,"ticker":"ZKPU"}
 {"close":0.1551000028848648,"date":"2026-11-23","schema_version":2,"ticker":"ZKPW"}
 {"close":22.229999542236328,"date":"2026-11-23","schema_version":2,"ticker":"ZLAB"}
-{"close":86.02999877929688,"date":"2026-11-23","schema_version":2,"ticker":"ZM"}
+{"close":85.79076385498047,"date":"2026-11-23","schema_version":2,"ticker":"ZM"}
 {"close":0.3100000023841858,"date":"2026-11-23","schema_version":2,"ticker":"ZNB"}
 {"close":1.5099999904632568,"date":"2026-11-23","schema_version":2,"ticker":"ZNTL"}
 {"close":3.109999895095825,"date":"2026-11-23","schema_version":2,"ticker":"ZOAR"}
@@ -112748,7 +112751,7 @@
 {"close":8.260000228881836,"date":"2026-11-24","schema_version":2,"ticker":"AEVA"}
 {"close":10.600000381469727,"date":"2026-11-24","schema_version":2,"ticker":"AEXA"}
 {"close":12.729999542236328,"date":"2026-11-24","schema_version":2,"ticker":"AEYE"}
-{"close":10.0,"date":"2026-11-24","schema_version":2,"ticker":"AFB"}
+{"close":9.931070327758789,"date":"2026-11-24","schema_version":2,"ticker":"AFB"}
 {"close":3.5199999809265137,"date":"2026-11-24","schema_version":2,"ticker":"AFCG"}
 {"close":159.55999755859375,"date":"2026-11-24","schema_version":2,"ticker":"AFG"}
 {"close":19.280000686645508,"date":"2026-11-24","schema_version":2,"ticker":"AFGB"}
@@ -112768,7 +112771,7 @@
 {"close":102.51000213623047,"date":"2026-11-24","schema_version":2,"ticker":"AGCO"}
 {"close":10.550000190734863,"date":"2026-11-24","schema_version":2,"ticker":"AGD"}
 {"close":6.119999885559082,"date":"2026-11-24","schema_version":2,"ticker":"AGEN"}
-{"close":25.43000030517578,"date":"2026-11-24","schema_version":2,"ticker":"AGI"}
+{"close":25.393917083740234,"date":"2026-11-24","schema_version":2,"ticker":"AGI"}
 {"close":0.6299999952316284,"date":"2026-11-24","schema_version":2,"ticker":"AGIG"}
 {"close":31.059999465942383,"date":"2026-11-24","schema_version":2,"ticker":"AGIO"}
 {"close":85.5999984741211,"date":"2026-11-24","schema_version":2,"ticker":"AGL"}
@@ -113137,7 +113140,7 @@
 {"close":39.20000076293945,"date":"2026-11-24","schema_version":2,"ticker":"ATAT"}
 {"close":0.06400000303983688,"date":"2026-11-24","schema_version":2,"ticker":"ATCH"}
 {"close":1.2899999618530273,"date":"2026-11-24","schema_version":2,"ticker":"ATCX"}
-{"close":84.5,"date":"2026-11-24","schema_version":2,"ticker":"ATD.TO"}
+{"close":84.26488494873047,"date":"2026-11-24","schema_version":2,"ticker":"ATD.TO"}
 {"close":7.190000057220459,"date":"2026-11-24","schema_version":2,"ticker":"ATEC"}
 {"close":30.940000534057617,"date":"2026-11-24","schema_version":2,"ticker":"ATEN"}
 {"close":1.4700000286102295,"date":"2026-11-24","schema_version":2,"ticker":"ATER"}
@@ -113217,7 +113220,7 @@
 {"close":0.8109999895095825,"date":"2026-11-24","schema_version":2,"ticker":"AVXL"}
 {"close":186.6412811279297,"date":"2026-11-24","schema_version":2,"ticker":"AVY"}
 {"close":5.099999904632568,"date":"2026-11-24","schema_version":2,"ticker":"AVZO"}
-{"close":9.4399995803833,"date":"2026-11-24","schema_version":2,"ticker":"AWF"}
+{"close":9.37427806854248,"date":"2026-11-24","schema_version":2,"ticker":"AWF"}
 {"close":176.07000732421875,"date":"2026-11-24","schema_version":2,"ticker":"AWI"}
 {"close":150.39999389648438,"date":"2026-11-24","schema_version":2,"ticker":"AWK"}
 {"close":10.020000457763672,"date":"2026-11-24","schema_version":2,"ticker":"AWP"}
@@ -113294,9 +113297,9 @@
 {"close":1.2799999713897705,"date":"2026-11-24","schema_version":2,"ticker":"BBBY"}
 {"close":1.5299999713897705,"date":"2026-11-24","schema_version":2,"ticker":"BBCI"}
 {"close":9.319999694824219,"date":"2026-11-24","schema_version":2,"ticker":"BBCP"}
-{"close":2.2899999618530273,"date":"2026-11-24","schema_version":2,"ticker":"BBD"}
+{"close":2.287397623062134,"date":"2026-11-24","schema_version":2,"ticker":"BBD"}
 {"close":8.171533584594727,"date":"2026-11-24","schema_version":2,"ticker":"BBDC"}
-{"close":2.1500000953674316,"date":"2026-11-24","schema_version":2,"ticker":"BBDO"}
+{"close":2.1474406719207764,"date":"2026-11-24","schema_version":2,"ticker":"BBDO"}
 {"close":4.179999828338623,"date":"2026-11-24","schema_version":2,"ticker":"BBGI"}
 {"close":85.87000274658203,"date":"2026-11-24","schema_version":2,"ticker":"BBIO"}
 {"close":0.27000001072883606,"date":"2026-11-24","schema_version":2,"ticker":"BBLG"}
@@ -113683,7 +113686,7 @@
 {"close":6.460000038146973,"date":"2026-11-24","schema_version":2,"ticker":"BWG"}
 {"close":32.18000030517578,"date":"2026-11-24","schema_version":2,"ticker":"BWIN"}
 {"close":10.0,"date":"2026-11-24","schema_version":2,"ticker":"BWIV"}
-{"close":22.5,"date":"2026-11-24","schema_version":2,"ticker":"BWLP"}
+{"close":21.258487701416016,"date":"2026-11-24","schema_version":2,"ticker":"BWLP"}
 {"close":16.059999465942383,"date":"2026-11-24","schema_version":2,"ticker":"BWMX"}
 {"close":113.13999938964844,"date":"2026-11-24","schema_version":2,"ticker":"BWXT"}
 {"close":119.3499984741211,"date":"2026-11-24","schema_version":2,"ticker":"BX"}
@@ -113733,7 +113736,7 @@
 {"close":16.65999984741211,"date":"2026-11-24","schema_version":2,"ticker":"CALY"}
 {"close":4.300000190734863,"date":"2026-11-24","schema_version":2,"ticker":"CAMP"}
 {"close":94.58999633789062,"date":"2026-11-24","schema_version":2,"ticker":"CAMT"}
-{"close":0.12300000339746475,"date":"2026-11-24","schema_version":2,"ticker":"CAN"}
+{"close":3.067500114440918,"date":"2026-11-24","schema_version":2,"ticker":"CAN"}
 {"close":1.440000057220459,"date":"2026-11-24","schema_version":2,"ticker":"CANF"}
 {"close":1.2799999713897705,"date":"2026-11-24","schema_version":2,"ticker":"CANG"}
 {"close":119.94999694824219,"date":"2026-11-24","schema_version":2,"ticker":"CAP.PA"}
@@ -113790,7 +113793,7 @@
 {"close":10.600000381469727,"date":"2026-11-24","schema_version":2,"ticker":"CCAQU"}
 {"close":0.11010000109672546,"date":"2026-11-24","schema_version":2,"ticker":"CCAQW"}
 {"close":38.369998931884766,"date":"2026-11-24","schema_version":2,"ticker":"CCB"}
-{"close":50.15999984741211,"date":"2026-11-24","schema_version":2,"ticker":"CCBG"}
+{"close":49.87471008300781,"date":"2026-11-24","schema_version":2,"ticker":"CCBG"}
 {"close":7.75,"date":"2026-11-24","schema_version":2,"ticker":"CCC"}
 {"close":3.0999999046325684,"date":"2026-11-24","schema_version":2,"ticker":"CCCC"}
 {"close":9.859999656677246,"date":"2026-11-24","schema_version":2,"ticker":"CCCT"}
@@ -113801,7 +113804,7 @@
 {"close":117.31999969482422,"date":"2026-11-24","schema_version":2,"ticker":"CCEP"}
 {"close":11.0,"date":"2026-11-24","schema_version":2,"ticker":"CCG"}
 {"close":0.009999999776482582,"date":"2026-11-24","schema_version":2,"ticker":"CCGWW"}
-{"close":0.6949999928474426,"date":"2026-11-24","schema_version":2,"ticker":"CCHH"}
+{"close":2.0852999687194824,"date":"2026-11-24","schema_version":2,"ticker":"CCHH"}
 {"close":82.70999908447266,"date":"2026-11-24","schema_version":2,"ticker":"CCI"}
 {"close":25.184999465942383,"date":"2026-11-24","schema_version":2,"ticker":"CCID"}
 {"close":1.340000033378601,"date":"2026-11-24","schema_version":2,"ticker":"CCIF"}
@@ -113893,7 +113896,7 @@
 {"close":1.5700000524520874,"date":"2026-11-24","schema_version":2,"ticker":"CGTL"}
 {"close":0.6880000233650208,"date":"2026-11-24","schema_version":2,"ticker":"CGTX"}
 {"close":10.920000076293945,"date":"2026-11-24","schema_version":2,"ticker":"CHA"}
-{"close":9.963034629821777,"date":"2026-11-24","schema_version":2,"ticker":"CHAD"}
+{"close":9.958051681518555,"date":"2026-11-24","schema_version":2,"ticker":"CHAD"}
 {"close":2.7799999713897705,"date":"2026-11-24","schema_version":2,"ticker":"CHAI"}
 {"close":11.0,"date":"2026-11-24","schema_version":2,"ticker":"CHAR"}
 {"close":0.18000000715255737,"date":"2026-11-24","schema_version":2,"ticker":"CHARR"}
@@ -113938,7 +113941,7 @@
 {"close":19.520000457763672,"date":"2026-11-24","schema_version":2,"ticker":"CHWY"}
 {"close":10.25,"date":"2026-11-24","schema_version":2,"ticker":"CHY"}
 {"close":32.84000015258789,"date":"2026-11-24","schema_version":2,"ticker":"CHYM"}
-{"close":275.0,"date":"2026-11-24","schema_version":2,"ticker":"CI"}
+{"close":273.40869140625,"date":"2026-11-24","schema_version":2,"ticker":"CI"}
 {"close":3.140000104904175,"date":"2026-11-24","schema_version":2,"ticker":"CIA"}
 {"close":82.16999816894531,"date":"2026-11-24","schema_version":2,"ticker":"CIB"}
 {"close":24.530000686645508,"date":"2026-11-24","schema_version":2,"ticker":"CICB"}
@@ -114157,7 +114160,7 @@
 {"close":0.03500000014901161,"date":"2026-11-24","schema_version":2,"ticker":"CRGOW"}
 {"close":10.529999732971191,"date":"2026-11-24","schema_version":2,"ticker":"CRGY"}
 {"close":93.66000366210938,"date":"2026-11-24","schema_version":2,"ticker":"CRH"}
-{"close":37.040000915527344,"date":"2026-11-24","schema_version":2,"ticker":"CRI"}
+{"close":36.78671646118164,"date":"2026-11-24","schema_version":2,"ticker":"CRI"}
 {"close":4.079999923706055,"date":"2026-11-24","schema_version":2,"ticker":"CRIS"}
 {"close":12.079999923706055,"date":"2026-11-24","schema_version":2,"ticker":"CRK"}
 {"close":336.1300048828125,"date":"2026-11-24","schema_version":2,"ticker":"CRL"}
@@ -114239,7 +114242,7 @@
 {"close":3.130000114440918,"date":"2026-11-24","schema_version":2,"ticker":"CULP"}
 {"close":1.5,"date":"2026-11-24","schema_version":2,"ticker":"CUPR"}
 {"close":29.170000076293945,"date":"2026-11-24","schema_version":2,"ticker":"CURB"}
-{"close":2.549999952316284,"date":"2026-11-24","schema_version":2,"ticker":"CURI"}
+{"close":2.4731383323669434,"date":"2026-11-24","schema_version":2,"ticker":"CURI"}
 {"close":1.8799999952316284,"date":"2026-11-24","schema_version":2,"ticker":"CURR"}
 {"close":2.259999990463257,"date":"2026-11-24","schema_version":2,"ticker":"CURV"}
 {"close":4.559999942779541,"date":"2026-11-24","schema_version":2,"ticker":"CURX"}
@@ -114699,7 +114702,7 @@
 {"close":2.549999952316284,"date":"2026-11-24","schema_version":2,"ticker":"EP"}
 {"close":37.52000045776367,"date":"2026-11-24","schema_version":2,"ticker":"EPAC"}
 {"close":161.47999572753906,"date":"2026-11-24","schema_version":2,"ticker":"EPAM"}
-{"close":28.959999084472656,"date":"2026-11-24","schema_version":2,"ticker":"EPC"}
+{"close":28.80885124206543,"date":"2026-11-24","schema_version":2,"ticker":"EPC"}
 {"close":36.0,"date":"2026-11-24","schema_version":2,"ticker":"EPD"}
 {"close":3.2799999713897705,"date":"2026-11-24","schema_version":2,"ticker":"EPM"}
 {"close":3.1500000953674316,"date":"2026-11-24","schema_version":2,"ticker":"EPOW"}
@@ -115007,7 +115010,7 @@
 {"close":35.689998626708984,"date":"2026-11-24","schema_version":2,"ticker":"FNLC"}
 {"close":17.110000610351562,"date":"2026-11-24","schema_version":2,"ticker":"FNRN"}
 {"close":4.590000152587891,"date":"2026-11-24","schema_version":2,"ticker":"FNUC"}
-{"close":237.49000549316406,"date":"2026-11-24","schema_version":2,"ticker":"FNV"}
+{"close":237.08802795410156,"date":"2026-11-24","schema_version":2,"ticker":"FNV"}
 {"close":9.029999732971191,"date":"2026-11-24","schema_version":2,"ticker":"FNWB"}
 {"close":41.93000030517578,"date":"2026-11-24","schema_version":2,"ticker":"FNWD"}
 {"close":9.390000343322754,"date":"2026-11-24","schema_version":2,"ticker":"FOA"}
@@ -115355,7 +115358,7 @@
 {"close":50.619998931884766,"date":"2026-11-24","schema_version":2,"ticker":"GRDN"}
 {"close":3.549999952316284,"date":"2026-11-24","schema_version":2,"ticker":"GRDX"}
 {"close":9.780168533325195,"date":"2026-11-24","schema_version":2,"ticker":"GRF"}
-{"close":8.140000343322754,"date":"2026-11-24","schema_version":2,"ticker":"GRFS"}
+{"close":7.939173698425293,"date":"2026-11-24","schema_version":2,"ticker":"GRFS"}
 {"close":1.2400000095367432,"date":"2026-11-24","schema_version":2,"ticker":"GRI"}
 {"close":3.069999933242798,"date":"2026-11-24","schema_version":2,"ticker":"GRML"}
 {"close":0.2700999975204468,"date":"2026-11-24","schema_version":2,"ticker":"GRMLW"}
@@ -115481,7 +115484,7 @@
 {"close":2.8510000705718994,"date":"2026-11-24","schema_version":2,"ticker":"HCTI"}
 {"close":0.6200000047683716,"date":"2026-11-24","schema_version":2,"ticker":"HCWB"}
 {"close":24.469999313354492,"date":"2026-11-24","schema_version":2,"ticker":"HCXY"}
-{"close":353.69000244140625,"date":"2026-11-24","schema_version":2,"ticker":"HD"}
+{"close":351.37725830078125,"date":"2026-11-24","schema_version":2,"ticker":"HD"}
 {"close":27.559999465942383,"date":"2026-11-24","schema_version":2,"ticker":"HDB"}
 {"close":9.8100004196167,"date":"2026-11-24","schema_version":2,"ticker":"HDL"}
 {"close":0.24199999868869781,"date":"2026-11-24","schema_version":2,"ticker":"HDRN"}
@@ -115589,7 +115592,7 @@
 {"close":2.930000066757202,"date":"2026-11-24","schema_version":2,"ticker":"HQWWW"}
 {"close":95.58999633789062,"date":"2026-11-24","schema_version":2,"ticker":"HQY"}
 {"close":20.170000076293945,"date":"2026-11-24","schema_version":2,"ticker":"HR"}
-{"close":45.75,"date":"2026-11-24","schema_version":2,"ticker":"HRB"}
+{"close":45.2778205871582,"date":"2026-11-24","schema_version":2,"ticker":"HRB"}
 {"close":135.74000549316406,"date":"2026-11-24","schema_version":2,"ticker":"HRI"}
 {"close":23.270000457763672,"date":"2026-11-24","schema_version":2,"ticker":"HRL"}
 {"close":35.11000061035156,"date":"2026-11-24","schema_version":2,"ticker":"HRMY"}
@@ -115768,8 +115771,8 @@
 {"close":7.889999866485596,"date":"2026-11-24","schema_version":2,"ticker":"IMMX"}
 {"close":18.450000762939453,"date":"2026-11-24","schema_version":2,"ticker":"IMNM"}
 {"close":0.4699999988079071,"date":"2026-11-24","schema_version":2,"ticker":"IMNN"}
-{"close":115.94000244140625,"date":"2026-11-24","schema_version":2,"ticker":"IMO"}
-{"close":165.49000549316406,"date":"2026-11-24","schema_version":2,"ticker":"IMO.TO"}
+{"close":115.37522888183594,"date":"2026-11-24","schema_version":2,"ticker":"IMO"}
+{"close":164.68386840820312,"date":"2026-11-24","schema_version":2,"ticker":"IMO.TO"}
 {"close":39.790000915527344,"date":"2026-11-24","schema_version":2,"ticker":"IMOS"}
 {"close":3.9200000762939453,"date":"2026-11-24","schema_version":2,"ticker":"IMPP"}
 {"close":25.829999923706055,"date":"2026-11-24","schema_version":2,"ticker":"IMPPP"}
@@ -115837,7 +115840,7 @@
 {"close":2.0399999618530273,"date":"2026-11-24","schema_version":2,"ticker":"INVE"}
 {"close":27.239999771118164,"date":"2026-11-24","schema_version":2,"ticker":"INVH"}
 {"close":22.920000076293945,"date":"2026-11-24","schema_version":2,"ticker":"INVX"}
-{"close":0.11400000005960464,"date":"2026-11-24","schema_version":2,"ticker":"INVZ"}
+{"close":2.2839999198913574,"date":"2026-11-24","schema_version":2,"ticker":"INVZ"}
 {"close":52.65999984741211,"date":"2026-11-24","schema_version":2,"ticker":"IOND"}
 {"close":22.399999618530273,"date":"2026-11-24","schema_version":2,"ticker":"IONQ"}
 {"close":2.1700000762939453,"date":"2026-11-24","schema_version":2,"ticker":"IONR"}
@@ -115928,7 +115931,7 @@
 {"close":2.069999933242798,"date":"2026-11-24","schema_version":2,"ticker":"IXHL"}
 {"close":2.609999895095825,"date":"2026-11-24","schema_version":2,"ticker":"IZEA"}
 {"close":0.9860000014305115,"date":"2026-11-24","schema_version":2,"ticker":"IZM"}
-{"close":151.97999572753906,"date":"2026-11-24","schema_version":2,"ticker":"J"}
+{"close":151.6198272705078,"date":"2026-11-24","schema_version":2,"ticker":"J"}
 {"close":14.100000381469727,"date":"2026-11-24","schema_version":2,"ticker":"JACK"}
 {"close":10.869999885559082,"date":"2026-11-24","schema_version":2,"ticker":"JACS"}
 {"close":10.859999656677246,"date":"2026-11-24","schema_version":2,"ticker":"JACS-UN"}
@@ -116007,7 +116010,7 @@
 {"close":5.070000171661377,"date":"2026-11-24","schema_version":2,"ticker":"JVA"}
 {"close":1.6399999856948853,"date":"2026-11-24","schema_version":2,"ticker":"JWEL"}
 {"close":13.770000457763672,"date":"2026-11-24","schema_version":2,"ticker":"JXG"}
-{"close":130.27000427246094,"date":"2026-11-24","schema_version":2,"ticker":"JXN"}
+{"close":129.3833465576172,"date":"2026-11-24","schema_version":2,"ticker":"JXN"}
 {"close":1.4500000476837158,"date":"2026-11-24","schema_version":2,"ticker":"JYD"}
 {"close":6.320000171661377,"date":"2026-11-24","schema_version":2,"ticker":"JYNT"}
 {"close":1.0099999904632568,"date":"2026-11-24","schema_version":2,"ticker":"JZ"}
@@ -116266,7 +116269,7 @@
 {"close":19.790000915527344,"date":"2026-11-24","schema_version":2,"ticker":"LIME"}
 {"close":2.700000047683716,"date":"2026-11-24","schema_version":2,"ticker":"LIMN"}
 {"close":0.045499999076128006,"date":"2026-11-24","schema_version":2,"ticker":"LIMNW"}
-{"close":516.8300170898438,"date":"2026-11-24","schema_version":2,"ticker":"LIN"}
+{"close":515.2493896484375,"date":"2026-11-24","schema_version":2,"ticker":"LIN"}
 {"close":21.809999465942383,"date":"2026-11-24","schema_version":2,"ticker":"LINC"}
 {"close":32.84000015258789,"date":"2026-11-24","schema_version":2,"ticker":"LIND"}
 {"close":32.65999984741211,"date":"2026-11-24","schema_version":2,"ticker":"LINE"}
@@ -116398,7 +116401,7 @@
 {"close":14.0600004196167,"date":"2026-11-24","schema_version":2,"ticker":"LYTS"}
 {"close":183.6300048828125,"date":"2026-11-24","schema_version":2,"ticker":"LYV"}
 {"close":4.679999828338623,"date":"2026-11-24","schema_version":2,"ticker":"LZ"}
-{"close":30.3700008392334,"date":"2026-11-24","schema_version":2,"ticker":"LZB"}
+{"close":30.07408332824707,"date":"2026-11-24","schema_version":2,"ticker":"LZB"}
 {"close":3.990000009536743,"date":"2026-11-24","schema_version":2,"ticker":"LZM"}
 {"close":0.6510000228881836,"date":"2026-11-24","schema_version":2,"ticker":"LZMH"}
 {"close":24.479999542236328,"date":"2026-11-24","schema_version":2,"ticker":"M"}
@@ -116477,6 +116480,7 @@
 {"close":105.4609603881836,"date":"2026-11-24","schema_version":2,"ticker":"MCRI"}
 {"close":0.33000001311302185,"date":"2026-11-24","schema_version":2,"ticker":"MCRP"}
 {"close":26.299999237060547,"date":"2026-11-24","schema_version":2,"ticker":"MCS"}
+{"close":29.354999542236328,"date":"2026-11-24","schema_version":2,"ticker":"MCTA"}
 {"close":83.38999938964844,"date":"2026-11-24","schema_version":2,"ticker":"MCY"}
 {"close":30.639999389648438,"date":"2026-11-24","schema_version":2,"ticker":"MD"}
 {"close":26.799999237060547,"date":"2026-11-24","schema_version":2,"ticker":"MDA"}
@@ -116495,7 +116499,7 @@
 {"close":19.0,"date":"2026-11-24","schema_version":2,"ticker":"MDU"}
 {"close":13.890000343322754,"date":"2026-11-24","schema_version":2,"ticker":"MDWD"}
 {"close":3.119999885559082,"date":"2026-11-24","schema_version":2,"ticker":"MDXG"}
-{"close":0.13199999928474426,"date":"2026-11-24","schema_version":2,"ticker":"MDXH"}
+{"close":2.640000104904175,"date":"2026-11-24","schema_version":2,"ticker":"MDXH"}
 {"close":11.65999984741211,"date":"2026-11-24","schema_version":2,"ticker":"MEC"}
 {"close":11.619999885559082,"date":"2026-11-24","schema_version":2,"ticker":"MED"}
 {"close":631.4000244140625,"date":"2026-11-24","schema_version":2,"ticker":"MEDP"}
@@ -116873,7 +116877,7 @@
 {"close":2.680000066757202,"date":"2026-11-24","schema_version":2,"ticker":"NEPH"}
 {"close":2.5299999713897705,"date":"2026-11-24","schema_version":2,"ticker":"NERV"}
 {"close":86.27999877929688,"date":"2026-11-24","schema_version":2,"ticker":"NESN.SW"}
-{"close":18.3799991607666,"date":"2026-11-24","schema_version":2,"ticker":"NESR"}
+{"close":18.288782119750977,"date":"2026-11-24","schema_version":2,"ticker":"NESR"}
 {"close":287.2900085449219,"date":"2026-11-24","schema_version":2,"ticker":"NET"}
 {"close":701.1199951171875,"date":"2026-11-24","schema_version":2,"ticker":"NEU"}
 {"close":2.450000047683716,"date":"2026-11-24","schema_version":2,"ticker":"NEUP"}
@@ -117034,7 +117038,7 @@
 {"close":54.599998474121094,"date":"2026-11-24","schema_version":2,"ticker":"NTB"}
 {"close":1.7100000381469727,"date":"2026-11-24","schema_version":2,"ticker":"NTCL"}
 {"close":32.150001525878906,"date":"2026-11-24","schema_version":2,"ticker":"NTCT"}
-{"close":100.43000030517578,"date":"2026-11-24","schema_version":2,"ticker":"NTES"}
+{"close":99.87062072753906,"date":"2026-11-24","schema_version":2,"ticker":"NTES"}
 {"close":18.459999084472656,"date":"2026-11-24","schema_version":2,"ticker":"NTGR"}
 {"close":3.190000057220459,"date":"2026-11-24","schema_version":2,"ticker":"NTHI"}
 {"close":7.260000228881836,"date":"2026-11-24","schema_version":2,"ticker":"NTIC"}
@@ -117114,7 +117118,7 @@
 {"close":14.989999771118164,"date":"2026-11-24","schema_version":2,"ticker":"NXRT"}
 {"close":205.1300048828125,"date":"2026-11-24","schema_version":2,"ticker":"NXST"}
 {"close":65.76000213623047,"date":"2026-11-24","schema_version":2,"ticker":"NXT"}
-{"close":15700.0,"date":"2026-11-24","schema_version":2,"ticker":"NXT.L"}
+{"close":15699.033203125,"date":"2026-11-24","schema_version":2,"ticker":"NXT.L"}
 {"close":6.525000095367432,"date":"2026-11-24","schema_version":2,"ticker":"NXTC"}
 {"close":1.7000000476837158,"date":"2026-11-24","schema_version":2,"ticker":"NXTS"}
 {"close":3.3399999141693115,"date":"2026-11-24","schema_version":2,"ticker":"NXTT"}
@@ -117367,7 +117371,7 @@
 {"close":0.007199999876320362,"date":"2026-11-24","schema_version":2,"ticker":"PARAW"}
 {"close":17.700000762939453,"date":"2026-11-24","schema_version":2,"ticker":"PARK"}
 {"close":62.959999084472656,"date":"2026-11-24","schema_version":2,"ticker":"PARR"}
-{"close":22.290000915527344,"date":"2026-11-24","schema_version":2,"ticker":"PASG"}
+{"close":21.92999839782715,"date":"2026-11-24","schema_version":2,"ticker":"PASG"}
 {"close":0.8299999833106995,"date":"2026-11-24","schema_version":2,"ticker":"PASW"}
 {"close":11.979999542236328,"date":"2026-11-24","schema_version":2,"ticker":"PATH"}
 {"close":84.0199966430664,"date":"2026-11-24","schema_version":2,"ticker":"PATK"}
@@ -117437,7 +117441,7 @@
 {"close":19.989999771118164,"date":"2026-11-24","schema_version":2,"ticker":"PDX"}
 {"close":2.2699999809265137,"date":"2026-11-24","schema_version":2,"ticker":"PDYN"}
 {"close":21.139999389648438,"date":"2026-11-24","schema_version":2,"ticker":"PEB"}
-{"close":41.47999954223633,"date":"2026-11-24","schema_version":2,"ticker":"PEBK"}
+{"close":41.26124572753906,"date":"2026-11-24","schema_version":2,"ticker":"PEBK"}
 {"close":37.31999969482422,"date":"2026-11-24","schema_version":2,"ticker":"PEBO"}
 {"close":10.079999923706055,"date":"2026-11-24","schema_version":2,"ticker":"PECE"}
 {"close":10.399999618530273,"date":"2026-11-24","schema_version":2,"ticker":"PECEU"}
@@ -117511,7 +117515,7 @@
 {"close":16.829999923706055,"date":"2026-11-24","schema_version":2,"ticker":"PINE"}
 {"close":18.5,"date":"2026-11-24","schema_version":2,"ticker":"PINS"}
 {"close":62.0,"date":"2026-11-24","schema_version":2,"ticker":"PIPR"}
-{"close":143.69000244140625,"date":"2026-11-24","schema_version":2,"ticker":"PJT"}
+{"close":143.43934631347656,"date":"2026-11-24","schema_version":2,"ticker":"PJT"}
 {"close":16.020000457763672,"date":"2026-11-24","schema_version":2,"ticker":"PK"}
 {"close":31.469999313354492,"date":"2026-11-24","schema_version":2,"ticker":"PKBK"}
 {"close":23.229999542236328,"date":"2026-11-24","schema_version":2,"ticker":"PKE"}
@@ -117723,7 +117727,7 @@
 {"close":26.6299991607666,"date":"2026-11-24","schema_version":2,"ticker":"QBE.AX"}
 {"close":6.739999771118164,"date":"2026-11-24","schema_version":2,"ticker":"QBTS"}
 {"close":0.2770000100135803,"date":"2026-11-24","schema_version":2,"ticker":"QCLS"}
-{"close":164.9600067138672,"date":"2026-11-24","schema_version":2,"ticker":"QCOM"}
+{"close":164.049072265625,"date":"2026-11-24","schema_version":2,"ticker":"QCOM"}
 {"close":98.58000183105469,"date":"2026-11-24","schema_version":2,"ticker":"QCRH"}
 {"close":8.609999656677246,"date":"2026-11-24","schema_version":2,"ticker":"QDEL"}
 {"close":12.100000381469727,"date":"2026-11-24","schema_version":2,"ticker":"QETA"}
@@ -117799,6 +117803,7 @@
 {"close":3.180000066757202,"date":"2026-11-24","schema_version":2,"ticker":"RBNE"}
 {"close":110.62999725341797,"date":"2026-11-24","schema_version":2,"ticker":"RBRK"}
 {"close":0.6299999952316284,"date":"2026-11-24","schema_version":2,"ticker":"RC"}
+{"close":7.199999809265137,"date":"2026-11-24","schema_version":2,"ticker":"RC-PC"}
 {"close":1.725000023841858,"date":"2026-11-24","schema_version":2,"ticker":"RCAT"}
 {"close":57.099998474121094,"date":"2026-11-24","schema_version":2,"ticker":"RCBC"}
 {"close":17.44519805908203,"date":"2026-11-24","schema_version":2,"ticker":"RCD"}
@@ -117930,7 +117935,7 @@
 {"close":1.5700000524520874,"date":"2026-11-24","schema_version":2,"ticker":"RLX"}
 {"close":5.099999904632568,"date":"2026-11-24","schema_version":2,"ticker":"RLYB"}
 {"close":32.91999816894531,"date":"2026-11-24","schema_version":2,"ticker":"RM"}
-{"close":15.760000228881836,"date":"2026-11-24","schema_version":2,"ticker":"RMBI"}
+{"close":15.603960990905762,"date":"2026-11-24","schema_version":2,"ticker":"RMBI"}
 {"close":68.76000213623047,"date":"2026-11-24","schema_version":2,"ticker":"RMBS"}
 {"close":0.5400000214576721,"date":"2026-11-24","schema_version":2,"ticker":"RMCF"}
 {"close":2.015000104904175,"date":"2026-11-24","schema_version":2,"ticker":"RMCO"}
@@ -118052,7 +118057,7 @@
 {"close":20.920000076293945,"date":"2026-11-24","schema_version":2,"ticker":"RYN"}
 {"close":2.059999942779541,"date":"2026-11-24","schema_version":2,"ticker":"RYOJ"}
 {"close":119.12999725341797,"date":"2026-11-24","schema_version":2,"ticker":"RYTM"}
-{"close":27.15999984741211,"date":"2026-11-24","schema_version":2,"ticker":"RYZ"}
+{"close":26.978288650512695,"date":"2026-11-24","schema_version":2,"ticker":"RYZ"}
 {"close":1.6399999856948853,"date":"2026-11-24","schema_version":2,"ticker":"RZAI"}
 {"close":25.260000228881836,"date":"2026-11-24","schema_version":2,"ticker":"RZC"}
 {"close":4.489999771118164,"date":"2026-11-24","schema_version":2,"ticker":"RZLT"}
@@ -118092,11 +118097,11 @@
 {"close":138.27999877929688,"date":"2026-11-24","schema_version":2,"ticker":"SANM"}
 {"close":208.75,"date":"2026-11-24","schema_version":2,"ticker":"SAP"}
 {"close":190.0800018310547,"date":"2026-11-24","schema_version":2,"ticker":"SAP.DE"}
-{"close":10.449999809265137,"date":"2026-11-24","schema_version":2,"ticker":"SAR"}
+{"close":10.205154418945312,"date":"2026-11-24","schema_version":2,"ticker":"SAR"}
 {"close":27.040000915527344,"date":"2026-11-24","schema_version":2,"ticker":"SARO"}
-{"close":89.1894760131836,"date":"2026-11-24","schema_version":2,"ticker":"SATA"}
+{"close":89.14018249511719,"date":"2026-11-24","schema_version":2,"ticker":"SATA"}
 {"close":2.5,"date":"2026-11-24","schema_version":2,"ticker":"SATL"}
-{"close":88.08856201171875,"date":"2026-11-24","schema_version":2,"ticker":"SATS"}
+{"close":88.03228759765625,"date":"2026-11-24","schema_version":2,"ticker":"SATS"}
 {"close":23.93000030517578,"date":"2026-11-24","schema_version":2,"ticker":"SAV"}
 {"close":24.479999542236328,"date":"2026-11-24","schema_version":2,"ticker":"SAX"}
 {"close":25.049999237060547,"date":"2026-11-24","schema_version":2,"ticker":"SAY"}
@@ -118522,7 +118527,7 @@
 {"close":8.40999984741211,"date":"2026-11-24","schema_version":2,"ticker":"STO.AX"}
 {"close":32.84000015258789,"date":"2026-11-24","schema_version":2,"ticker":"STOK"}
 {"close":52.69920349121094,"date":"2026-11-24","schema_version":2,"ticker":"STRA"}
-{"close":97.51131439208984,"date":"2026-11-24","schema_version":2,"ticker":"STRC"}
+{"close":97.47184753417969,"date":"2026-11-24","schema_version":2,"ticker":"STRC"}
 {"close":60.75,"date":"2026-11-24","schema_version":2,"ticker":"STRD"}
 {"close":95.77999877929688,"date":"2026-11-24","schema_version":2,"ticker":"STRF"}
 {"close":60.720001220703125,"date":"2026-11-24","schema_version":2,"ticker":"STRK"}
@@ -118542,9 +118547,9 @@
 {"close":482.4800109863281,"date":"2026-11-24","schema_version":2,"ticker":"STX"}
 {"close":0.8799999952316284,"date":"2026-11-24","schema_version":2,"ticker":"STXS"}
 {"close":137.3300018310547,"date":"2026-11-24","schema_version":2,"ticker":"STZ"}
-{"close":63.83000183105469,"date":"2026-11-24","schema_version":2,"ticker":"SU"}
+{"close":63.39496994018555,"date":"2026-11-24","schema_version":2,"ticker":"SU"}
 {"close":226.10000610351562,"date":"2026-11-24","schema_version":2,"ticker":"SU.PA"}
-{"close":90.98999786376953,"date":"2026-11-24","schema_version":2,"ticker":"SU.TO"}
+{"close":90.37101745605469,"date":"2026-11-24","schema_version":2,"ticker":"SU.TO"}
 {"close":1.2000000476837158,"date":"2026-11-24","schema_version":2,"ticker":"SUGP"}
 {"close":117.62000274658203,"date":"2026-11-24","schema_version":2,"ticker":"SUI"}
 {"close":0.6489999890327454,"date":"2026-11-24","schema_version":2,"ticker":"SUIG"}
@@ -119048,7 +119053,7 @@
 {"close":14.505070686340332,"date":"2026-11-24","schema_version":2,"ticker":"UZF"}
 {"close":1.0299999713897705,"date":"2026-11-24","schema_version":2,"ticker":"UZX"}
 {"close":416.7799987792969,"date":"2026-11-24","schema_version":2,"ticker":"V"}
-{"close":48.810001373291016,"date":"2026-11-24","schema_version":2,"ticker":"VABK"}
+{"close":48.42447280883789,"date":"2026-11-24","schema_version":2,"ticker":"VABK"}
 {"close":109.45999908447266,"date":"2026-11-24","schema_version":2,"ticker":"VAC"}
 {"close":2.450000047683716,"date":"2026-11-24","schema_version":2,"ticker":"VAI"}
 {"close":73.58000183105469,"date":"2026-11-24","schema_version":2,"ticker":"VAL"}
@@ -119522,7 +119527,7 @@
 {"close":10.079999923706055,"date":"2026-11-24","schema_version":2,"ticker":"ZKP"}
 {"close":10.09000015258789,"date":"2026-11-24","schema_version":2,"ticker":"ZKPU"}
 {"close":22.8700008392334,"date":"2026-11-24","schema_version":2,"ticker":"ZLAB"}
-{"close":88.4000015258789,"date":"2026-11-24","schema_version":2,"ticker":"ZM"}
+{"close":88.1541748046875,"date":"2026-11-24","schema_version":2,"ticker":"ZM"}
 {"close":0.2800000011920929,"date":"2026-11-24","schema_version":2,"ticker":"ZNB"}
 {"close":1.6399999856948853,"date":"2026-11-24","schema_version":2,"ticker":"ZNTL"}
 {"close":3.1600000858306885,"date":"2026-11-24","schema_version":2,"ticker":"ZOAR"}
@@ -119775,7 +119780,7 @@
 {"close":8.399999618530273,"date":"2026-11-25","schema_version":2,"ticker":"AEVA"}
 {"close":10.600000381469727,"date":"2026-11-25","schema_version":2,"ticker":"AEXA"}
 {"close":12.359999656677246,"date":"2026-11-25","schema_version":2,"ticker":"AEYE"}
-{"close":10.050000190734863,"date":"2026-11-25","schema_version":2,"ticker":"AFB"}
+{"close":9.980725288391113,"date":"2026-11-25","schema_version":2,"ticker":"AFB"}
 {"close":3.569999933242798,"date":"2026-11-25","schema_version":2,"ticker":"AFCG"}
 {"close":160.75999450683594,"date":"2026-11-25","schema_version":2,"ticker":"AFG"}
 {"close":19.299999237060547,"date":"2026-11-25","schema_version":2,"ticker":"AFGB"}
@@ -119795,7 +119800,7 @@
 {"close":106.62000274658203,"date":"2026-11-25","schema_version":2,"ticker":"AGCO"}
 {"close":10.739999771118164,"date":"2026-11-25","schema_version":2,"ticker":"AGD"}
 {"close":5.96999979019165,"date":"2026-11-25","schema_version":2,"ticker":"AGEN"}
-{"close":26.280000686645508,"date":"2026-11-25","schema_version":2,"ticker":"AGI"}
+{"close":26.24271011352539,"date":"2026-11-25","schema_version":2,"ticker":"AGI"}
 {"close":0.6200000047683716,"date":"2026-11-25","schema_version":2,"ticker":"AGIG"}
 {"close":31.5,"date":"2026-11-25","schema_version":2,"ticker":"AGIO"}
 {"close":87.55000305175781,"date":"2026-11-25","schema_version":2,"ticker":"AGL"}
@@ -120165,7 +120170,7 @@
 {"close":39.849998474121094,"date":"2026-11-25","schema_version":2,"ticker":"ATAT"}
 {"close":0.061000000685453415,"date":"2026-11-25","schema_version":2,"ticker":"ATCH"}
 {"close":1.3600000143051147,"date":"2026-11-25","schema_version":2,"ticker":"ATCX"}
-{"close":85.30000305175781,"date":"2026-11-25","schema_version":2,"ticker":"ATD.TO"}
+{"close":85.06266021728516,"date":"2026-11-25","schema_version":2,"ticker":"ATD.TO"}
 {"close":7.239999771118164,"date":"2026-11-25","schema_version":2,"ticker":"ATEC"}
 {"close":31.100000381469727,"date":"2026-11-25","schema_version":2,"ticker":"ATEN"}
 {"close":1.1749999523162842,"date":"2026-11-25","schema_version":2,"ticker":"ATER"}
@@ -120245,7 +120250,7 @@
 {"close":0.8820000290870667,"date":"2026-11-25","schema_version":2,"ticker":"AVXL"}
 {"close":190.60983276367188,"date":"2026-11-25","schema_version":2,"ticker":"AVY"}
 {"close":5.190000057220459,"date":"2026-11-25","schema_version":2,"ticker":"AVZO"}
-{"close":9.449999809265137,"date":"2026-11-25","schema_version":2,"ticker":"AWF"}
+{"close":9.384208679199219,"date":"2026-11-25","schema_version":2,"ticker":"AWF"}
 {"close":184.8300018310547,"date":"2026-11-25","schema_version":2,"ticker":"AWI"}
 {"close":152.83999633789062,"date":"2026-11-25","schema_version":2,"ticker":"AWK"}
 {"close":10.3100004196167,"date":"2026-11-25","schema_version":2,"ticker":"AWP"}
@@ -120326,9 +120331,9 @@
 {"close":2.2100000381469727,"date":"2026-11-25","schema_version":2,"ticker":"BBCI"}
 {"close":0.042500000447034836,"date":"2026-11-25","schema_version":2,"ticker":"BBCIW"}
 {"close":9.369999885559082,"date":"2026-11-25","schema_version":2,"ticker":"BBCP"}
-{"close":2.430000066757202,"date":"2026-11-25","schema_version":2,"ticker":"BBD"}
+{"close":2.427238702774048,"date":"2026-11-25","schema_version":2,"ticker":"BBD"}
 {"close":8.258773803710938,"date":"2026-11-25","schema_version":2,"ticker":"BBDC"}
-{"close":2.2100000381469727,"date":"2026-11-25","schema_version":2,"ticker":"BBDO"}
+{"close":2.207369089126587,"date":"2026-11-25","schema_version":2,"ticker":"BBDO"}
 {"close":4.599999904632568,"date":"2026-11-25","schema_version":2,"ticker":"BBGI"}
 {"close":89.79000091552734,"date":"2026-11-25","schema_version":2,"ticker":"BBIO"}
 {"close":0.26899999380111694,"date":"2026-11-25","schema_version":2,"ticker":"BBLG"}
@@ -120717,7 +120722,7 @@
 {"close":6.46999979019165,"date":"2026-11-25","schema_version":2,"ticker":"BWG"}
 {"close":32.29999923706055,"date":"2026-11-25","schema_version":2,"ticker":"BWIN"}
 {"close":10.010000228881836,"date":"2026-11-25","schema_version":2,"ticker":"BWIV"}
-{"close":22.670000076293945,"date":"2026-11-25","schema_version":2,"ticker":"BWLP"}
+{"close":21.41910743713379,"date":"2026-11-25","schema_version":2,"ticker":"BWLP"}
 {"close":15.720000267028809,"date":"2026-11-25","schema_version":2,"ticker":"BWMX"}
 {"close":113.55000305175781,"date":"2026-11-25","schema_version":2,"ticker":"BWXT"}
 {"close":118.94999694824219,"date":"2026-11-25","schema_version":2,"ticker":"BX"}
@@ -120766,7 +120771,7 @@
 {"close":16.040000915527344,"date":"2026-11-25","schema_version":2,"ticker":"CALY"}
 {"close":3.9700000286102295,"date":"2026-11-25","schema_version":2,"ticker":"CAMP"}
 {"close":95.66999816894531,"date":"2026-11-25","schema_version":2,"ticker":"CAMT"}
-{"close":0.125,"date":"2026-11-25","schema_version":2,"ticker":"CAN"}
+{"close":3.117500066757202,"date":"2026-11-25","schema_version":2,"ticker":"CAN"}
 {"close":1.4500000476837158,"date":"2026-11-25","schema_version":2,"ticker":"CANF"}
 {"close":1.409999966621399,"date":"2026-11-25","schema_version":2,"ticker":"CANG"}
 {"close":120.0999984741211,"date":"2026-11-25","schema_version":2,"ticker":"CAP.PA"}
@@ -120823,7 +120828,7 @@
 {"close":10.670000076293945,"date":"2026-11-25","schema_version":2,"ticker":"CCAQ"}
 {"close":10.5600004196167,"date":"2026-11-25","schema_version":2,"ticker":"CCAQU"}
 {"close":39.0099983215332,"date":"2026-11-25","schema_version":2,"ticker":"CCB"}
-{"close":50.09000015258789,"date":"2026-11-25","schema_version":2,"ticker":"CCBG"}
+{"close":49.80510711669922,"date":"2026-11-25","schema_version":2,"ticker":"CCBG"}
 {"close":7.760000228881836,"date":"2026-11-25","schema_version":2,"ticker":"CCC"}
 {"close":3.259999990463257,"date":"2026-11-25","schema_version":2,"ticker":"CCCC"}
 {"close":9.859999656677246,"date":"2026-11-25","schema_version":2,"ticker":"CCCT"}
@@ -120834,7 +120839,7 @@
 {"close":117.98999786376953,"date":"2026-11-25","schema_version":2,"ticker":"CCEP"}
 {"close":10.420000076293945,"date":"2026-11-25","schema_version":2,"ticker":"CCG"}
 {"close":0.009999999776482582,"date":"2026-11-25","schema_version":2,"ticker":"CCGWW"}
-{"close":0.6700000166893005,"date":"2026-11-25","schema_version":2,"ticker":"CCHH"}
+{"close":2.009999990463257,"date":"2026-11-25","schema_version":2,"ticker":"CCHH"}
 {"close":83.62999725341797,"date":"2026-11-25","schema_version":2,"ticker":"CCI"}
 {"close":25.09000015258789,"date":"2026-11-25","schema_version":2,"ticker":"CCID"}
 {"close":1.2899999618530273,"date":"2026-11-25","schema_version":2,"ticker":"CCIF"}
@@ -120923,7 +120928,7 @@
 {"close":1.4950000047683716,"date":"2026-11-25","schema_version":2,"ticker":"CGTL"}
 {"close":0.9010000228881836,"date":"2026-11-25","schema_version":2,"ticker":"CGTX"}
 {"close":10.770000457763672,"date":"2026-11-25","schema_version":2,"ticker":"CHA"}
-{"close":9.969021797180176,"date":"2026-11-25","schema_version":2,"ticker":"CHAD"}
+{"close":9.964035987854004,"date":"2026-11-25","schema_version":2,"ticker":"CHAD"}
 {"close":1.9600000381469727,"date":"2026-11-25","schema_version":2,"ticker":"CHAI"}
 {"close":10.970000267028809,"date":"2026-11-25","schema_version":2,"ticker":"CHAR"}
 {"close":11.029999732971191,"date":"2026-11-25","schema_version":2,"ticker":"CHARU"}
@@ -120967,7 +120972,7 @@
 {"close":20.469999313354492,"date":"2026-11-25","schema_version":2,"ticker":"CHWY"}
 {"close":10.329999923706055,"date":"2026-11-25","schema_version":2,"ticker":"CHY"}
 {"close":33.029998779296875,"date":"2026-11-25","schema_version":2,"ticker":"CHYM"}
-{"close":271.4200134277344,"date":"2026-11-25","schema_version":2,"ticker":"CI"}
+{"close":269.84942626953125,"date":"2026-11-25","schema_version":2,"ticker":"CI"}
 {"close":3.119999885559082,"date":"2026-11-25","schema_version":2,"ticker":"CIA"}
 {"close":82.68000030517578,"date":"2026-11-25","schema_version":2,"ticker":"CIB"}
 {"close":24.729999542236328,"date":"2026-11-25","schema_version":2,"ticker":"CICB"}
@@ -121187,7 +121192,7 @@
 {"close":0.029200000688433647,"date":"2026-11-25","schema_version":2,"ticker":"CRGOW"}
 {"close":10.720000267028809,"date":"2026-11-25","schema_version":2,"ticker":"CRGY"}
 {"close":97.30000305175781,"date":"2026-11-25","schema_version":2,"ticker":"CRH"}
-{"close":37.040000915527344,"date":"2026-11-25","schema_version":2,"ticker":"CRI"}
+{"close":36.78671646118164,"date":"2026-11-25","schema_version":2,"ticker":"CRI"}
 {"close":4.199999809265137,"date":"2026-11-25","schema_version":2,"ticker":"CRIS"}
 {"close":12.75,"date":"2026-11-25","schema_version":2,"ticker":"CRK"}
 {"close":332.0799865722656,"date":"2026-11-25","schema_version":2,"ticker":"CRL"}
@@ -121271,7 +121276,7 @@
 {"close":3.119999885559082,"date":"2026-11-25","schema_version":2,"ticker":"CULP"}
 {"close":1.399999976158142,"date":"2026-11-25","schema_version":2,"ticker":"CUPR"}
 {"close":29.329999923706055,"date":"2026-11-25","schema_version":2,"ticker":"CURB"}
-{"close":2.5799999237060547,"date":"2026-11-25","schema_version":2,"ticker":"CURI"}
+{"close":2.5022339820861816,"date":"2026-11-25","schema_version":2,"ticker":"CURI"}
 {"close":2.4600000381469727,"date":"2026-11-25","schema_version":2,"ticker":"CURR"}
 {"close":2.240000009536743,"date":"2026-11-25","schema_version":2,"ticker":"CURV"}
 {"close":4.38700008392334,"date":"2026-11-25","schema_version":2,"ticker":"CURX"}
@@ -121732,7 +121737,7 @@
 {"close":3.1600000858306885,"date":"2026-11-25","schema_version":2,"ticker":"EP"}
 {"close":38.150001525878906,"date":"2026-11-25","schema_version":2,"ticker":"EPAC"}
 {"close":164.6300048828125,"date":"2026-11-25","schema_version":2,"ticker":"EPAM"}
-{"close":28.84000015258789,"date":"2026-11-25","schema_version":2,"ticker":"EPC"}
+{"close":28.689477920532227,"date":"2026-11-25","schema_version":2,"ticker":"EPC"}
 {"close":36.060001373291016,"date":"2026-11-25","schema_version":2,"ticker":"EPD"}
 {"close":3.2799999713897705,"date":"2026-11-25","schema_version":2,"ticker":"EPM"}
 {"close":3.25,"date":"2026-11-25","schema_version":2,"ticker":"EPOW"}
@@ -122037,7 +122042,7 @@
 {"close":35.70000076293945,"date":"2026-11-25","schema_version":2,"ticker":"FNLC"}
 {"close":17.110000610351562,"date":"2026-11-25","schema_version":2,"ticker":"FNRN"}
 {"close":5.28000020980835,"date":"2026-11-25","schema_version":2,"ticker":"FNUC"}
-{"close":244.75999450683594,"date":"2026-11-25","schema_version":2,"ticker":"FNV"}
+{"close":244.34571838378906,"date":"2026-11-25","schema_version":2,"ticker":"FNV"}
 {"close":9.109999656677246,"date":"2026-11-25","schema_version":2,"ticker":"FNWB"}
 {"close":41.86000061035156,"date":"2026-11-25","schema_version":2,"ticker":"FNWD"}
 {"close":9.760000228881836,"date":"2026-11-25","schema_version":2,"ticker":"FOA"}
@@ -122379,7 +122384,7 @@
 {"close":52.11000061035156,"date":"2026-11-25","schema_version":2,"ticker":"GRDN"}
 {"close":3.0899999141693115,"date":"2026-11-25","schema_version":2,"ticker":"GRDX"}
 {"close":10.199999809265137,"date":"2026-11-25","schema_version":2,"ticker":"GRF"}
-{"close":8.25,"date":"2026-11-25","schema_version":2,"ticker":"GRFS"}
+{"close":8.046459197998047,"date":"2026-11-25","schema_version":2,"ticker":"GRFS"}
 {"close":1.159999966621399,"date":"2026-11-25","schema_version":2,"ticker":"GRI"}
 {"close":3.0799999237060547,"date":"2026-11-25","schema_version":2,"ticker":"GRML"}
 {"close":0.2867000102996826,"date":"2026-11-25","schema_version":2,"ticker":"GRMLW"}
@@ -122505,7 +122510,7 @@
 {"close":0.4620000123977661,"date":"2026-11-25","schema_version":2,"ticker":"HCTI"}
 {"close":0.5809999704360962,"date":"2026-11-25","schema_version":2,"ticker":"HCWB"}
 {"close":24.209999084472656,"date":"2026-11-25","schema_version":2,"ticker":"HCXY"}
-{"close":361.260009765625,"date":"2026-11-25","schema_version":2,"ticker":"HD"}
+{"close":358.89776611328125,"date":"2026-11-25","schema_version":2,"ticker":"HD"}
 {"close":28.350000381469727,"date":"2026-11-25","schema_version":2,"ticker":"HDB"}
 {"close":846.2000122070312,"date":"2026-11-25","schema_version":2,"ticker":"HDFCBANK.NS"}
 {"close":10.489999771118164,"date":"2026-11-25","schema_version":2,"ticker":"HDL"}
@@ -122615,7 +122620,7 @@
 {"close":2.990000009536743,"date":"2026-11-25","schema_version":2,"ticker":"HQWWW"}
 {"close":97.87999725341797,"date":"2026-11-25","schema_version":2,"ticker":"HQY"}
 {"close":20.450000762939453,"date":"2026-11-25","schema_version":2,"ticker":"HR"}
-{"close":47.33000183105469,"date":"2026-11-25","schema_version":2,"ticker":"HRB"}
+{"close":46.841514587402344,"date":"2026-11-25","schema_version":2,"ticker":"HRB"}
 {"close":136.63999938964844,"date":"2026-11-25","schema_version":2,"ticker":"HRI"}
 {"close":23.09000015258789,"date":"2026-11-25","schema_version":2,"ticker":"HRL"}
 {"close":35.2599983215332,"date":"2026-11-25","schema_version":2,"ticker":"HRMY"}
@@ -122793,8 +122798,8 @@
 {"close":7.730000019073486,"date":"2026-11-25","schema_version":2,"ticker":"IMMX"}
 {"close":18.389999389648438,"date":"2026-11-25","schema_version":2,"ticker":"IMNM"}
 {"close":0.44999998807907104,"date":"2026-11-25","schema_version":2,"ticker":"IMNN"}
-{"close":116.75,"date":"2026-11-25","schema_version":2,"ticker":"IMO"}
-{"close":166.13999938964844,"date":"2026-11-25","schema_version":2,"ticker":"IMO.TO"}
+{"close":116.18128204345703,"date":"2026-11-25","schema_version":2,"ticker":"IMO"}
+{"close":165.3306884765625,"date":"2026-11-25","schema_version":2,"ticker":"IMO.TO"}
 {"close":39.4900016784668,"date":"2026-11-25","schema_version":2,"ticker":"IMOS"}
 {"close":3.930000066757202,"date":"2026-11-25","schema_version":2,"ticker":"IMPP"}
 {"close":26.520000457763672,"date":"2026-11-25","schema_version":2,"ticker":"IMPPP"}
@@ -122863,7 +122868,7 @@
 {"close":2.0299999713897705,"date":"2026-11-25","schema_version":2,"ticker":"INVE"}
 {"close":27.81999969482422,"date":"2026-11-25","schema_version":2,"ticker":"INVH"}
 {"close":23.440000534057617,"date":"2026-11-25","schema_version":2,"ticker":"INVX"}
-{"close":0.11599999666213989,"date":"2026-11-25","schema_version":2,"ticker":"INVZ"}
+{"close":2.319999933242798,"date":"2026-11-25","schema_version":2,"ticker":"INVZ"}
 {"close":54.70000076293945,"date":"2026-11-25","schema_version":2,"ticker":"IOND"}
 {"close":23.540000915527344,"date":"2026-11-25","schema_version":2,"ticker":"IONQ"}
 {"close":2.069999933242798,"date":"2026-11-25","schema_version":2,"ticker":"IONR"}
@@ -122953,7 +122958,7 @@
 {"close":2.1600000858306885,"date":"2026-11-25","schema_version":2,"ticker":"IXHL"}
 {"close":2.569999933242798,"date":"2026-11-25","schema_version":2,"ticker":"IZEA"}
 {"close":0.906000018119812,"date":"2026-11-25","schema_version":2,"ticker":"IZM"}
-{"close":145.49000549316406,"date":"2026-11-25","schema_version":2,"ticker":"J"}
+{"close":145.1452178955078,"date":"2026-11-25","schema_version":2,"ticker":"J"}
 {"close":14.770000457763672,"date":"2026-11-25","schema_version":2,"ticker":"JACK"}
 {"close":10.869999885559082,"date":"2026-11-25","schema_version":2,"ticker":"JACS"}
 {"close":10.859999656677246,"date":"2026-11-25","schema_version":2,"ticker":"JACS-UN"}
@@ -123032,7 +123037,7 @@
 {"close":5.03000020980835,"date":"2026-11-25","schema_version":2,"ticker":"JVA"}
 {"close":1.600000023841858,"date":"2026-11-25","schema_version":2,"ticker":"JWEL"}
 {"close":14.579999923706055,"date":"2026-11-25","schema_version":2,"ticker":"JXG"}
-{"close":128.9600067138672,"date":"2026-11-25","schema_version":2,"ticker":"JXN"}
+{"close":128.08226013183594,"date":"2026-11-25","schema_version":2,"ticker":"JXN"}
 {"close":1.340000033378601,"date":"2026-11-25","schema_version":2,"ticker":"JYD"}
 {"close":6.25,"date":"2026-11-25","schema_version":2,"ticker":"JYNT"}
 {"close":0.8360000252723694,"date":"2026-11-25","schema_version":2,"ticker":"JZ"}
@@ -123288,7 +123293,7 @@
 {"close":18.559999465942383,"date":"2026-11-25","schema_version":2,"ticker":"LIME"}
 {"close":2.809999942779541,"date":"2026-11-25","schema_version":2,"ticker":"LIMN"}
 {"close":0.03519999980926514,"date":"2026-11-25","schema_version":2,"ticker":"LIMNW"}
-{"close":524.6099853515625,"date":"2026-11-25","schema_version":2,"ticker":"LIN"}
+{"close":523.0055541992188,"date":"2026-11-25","schema_version":2,"ticker":"LIN"}
 {"close":21.709999084472656,"date":"2026-11-25","schema_version":2,"ticker":"LINC"}
 {"close":31.760000228881836,"date":"2026-11-25","schema_version":2,"ticker":"LIND"}
 {"close":32.564998626708984,"date":"2026-11-25","schema_version":2,"ticker":"LINE"}
@@ -123420,7 +123425,7 @@
 {"close":14.550000190734863,"date":"2026-11-25","schema_version":2,"ticker":"LYTS"}
 {"close":181.72999572753906,"date":"2026-11-25","schema_version":2,"ticker":"LYV"}
 {"close":4.739999771118164,"date":"2026-11-25","schema_version":2,"ticker":"LZ"}
-{"close":30.239999771118164,"date":"2026-11-25","schema_version":2,"ticker":"LZB"}
+{"close":29.945348739624023,"date":"2026-11-25","schema_version":2,"ticker":"LZB"}
 {"close":3.259999990463257,"date":"2026-11-25","schema_version":2,"ticker":"LZM"}
 {"close":0.6100000143051147,"date":"2026-11-25","schema_version":2,"ticker":"LZMH"}
 {"close":24.1200008392334,"date":"2026-11-25","schema_version":2,"ticker":"M"}
@@ -123499,6 +123504,7 @@
 {"close":104.5435562133789,"date":"2026-11-25","schema_version":2,"ticker":"MCRI"}
 {"close":0.33500000834465027,"date":"2026-11-25","schema_version":2,"ticker":"MCRP"}
 {"close":26.229999542236328,"date":"2026-11-25","schema_version":2,"ticker":"MCS"}
+{"close":29.354999542236328,"date":"2026-11-25","schema_version":2,"ticker":"MCTA"}
 {"close":82.48999786376953,"date":"2026-11-25","schema_version":2,"ticker":"MCY"}
 {"close":30.479999542236328,"date":"2026-11-25","schema_version":2,"ticker":"MD"}
 {"close":27.239999771118164,"date":"2026-11-25","schema_version":2,"ticker":"MDA"}
@@ -123517,7 +123523,7 @@
 {"close":19.139999389648438,"date":"2026-11-25","schema_version":2,"ticker":"MDU"}
 {"close":14.369999885559082,"date":"2026-11-25","schema_version":2,"ticker":"MDWD"}
 {"close":3.1500000953674316,"date":"2026-11-25","schema_version":2,"ticker":"MDXG"}
-{"close":0.1420000046491623,"date":"2026-11-25","schema_version":2,"ticker":"MDXH"}
+{"close":2.8380000591278076,"date":"2026-11-25","schema_version":2,"ticker":"MDXH"}
 {"close":11.859999656677246,"date":"2026-11-25","schema_version":2,"ticker":"MEC"}
 {"close":11.65999984741211,"date":"2026-11-25","schema_version":2,"ticker":"MED"}
 {"close":607.6300048828125,"date":"2026-11-25","schema_version":2,"ticker":"MEDP"}
@@ -123894,7 +123900,7 @@
 {"close":2.8299999237060547,"date":"2026-11-25","schema_version":2,"ticker":"NEPH"}
 {"close":2.4000000953674316,"date":"2026-11-25","schema_version":2,"ticker":"NERV"}
 {"close":87.1500015258789,"date":"2026-11-25","schema_version":2,"ticker":"NESN.SW"}
-{"close":19.0,"date":"2026-11-25","schema_version":2,"ticker":"NESR"}
+{"close":18.90570640563965,"date":"2026-11-25","schema_version":2,"ticker":"NESR"}
 {"close":283.29998779296875,"date":"2026-11-25","schema_version":2,"ticker":"NET"}
 {"close":722.7000122070312,"date":"2026-11-25","schema_version":2,"ticker":"NEU"}
 {"close":2.490000009536743,"date":"2026-11-25","schema_version":2,"ticker":"NEUP"}
@@ -124055,7 +124061,7 @@
 {"close":54.65999984741211,"date":"2026-11-25","schema_version":2,"ticker":"NTB"}
 {"close":1.8200000524520874,"date":"2026-11-25","schema_version":2,"ticker":"NTCL"}
 {"close":32.31999969482422,"date":"2026-11-25","schema_version":2,"ticker":"NTCT"}
-{"close":104.26000213623047,"date":"2026-11-25","schema_version":2,"ticker":"NTES"}
+{"close":103.67929077148438,"date":"2026-11-25","schema_version":2,"ticker":"NTES"}
 {"close":18.290000915527344,"date":"2026-11-25","schema_version":2,"ticker":"NTGR"}
 {"close":3.244999885559082,"date":"2026-11-25","schema_version":2,"ticker":"NTHI"}
 {"close":7.260000228881836,"date":"2026-11-25","schema_version":2,"ticker":"NTIC"}
@@ -124137,7 +124143,7 @@
 {"close":15.529999732971191,"date":"2026-11-25","schema_version":2,"ticker":"NXRT"}
 {"close":209.14999389648438,"date":"2026-11-25","schema_version":2,"ticker":"NXST"}
 {"close":68.98999786376953,"date":"2026-11-25","schema_version":2,"ticker":"NXT"}
-{"close":15765.0,"date":"2026-11-25","schema_version":2,"ticker":"NXT.L"}
+{"close":15764.029296875,"date":"2026-11-25","schema_version":2,"ticker":"NXT.L"}
 {"close":6.300000190734863,"date":"2026-11-25","schema_version":2,"ticker":"NXTC"}
 {"close":1.7799999713897705,"date":"2026-11-25","schema_version":2,"ticker":"NXTS"}
 {"close":3.609999895095825,"date":"2026-11-25","schema_version":2,"ticker":"NXTT"}
@@ -124462,7 +124468,7 @@
 {"close":20.079999923706055,"date":"2026-11-25","schema_version":2,"ticker":"PDX"}
 {"close":2.5,"date":"2026-11-25","schema_version":2,"ticker":"PDYN"}
 {"close":21.270000457763672,"date":"2026-11-25","schema_version":2,"ticker":"PEB"}
-{"close":41.66999816894531,"date":"2026-11-25","schema_version":2,"ticker":"PEBK"}
+{"close":41.45024108886719,"date":"2026-11-25","schema_version":2,"ticker":"PEBK"}
 {"close":37.31999969482422,"date":"2026-11-25","schema_version":2,"ticker":"PEBO"}
 {"close":10.069999694824219,"date":"2026-11-25","schema_version":2,"ticker":"PECE"}
 {"close":10.399999618530273,"date":"2026-11-25","schema_version":2,"ticker":"PECEU"}
@@ -124536,7 +124542,7 @@
 {"close":16.81999969482422,"date":"2026-11-25","schema_version":2,"ticker":"PINE"}
 {"close":19.709999084472656,"date":"2026-11-25","schema_version":2,"ticker":"PINS"}
 {"close":62.68000030517578,"date":"2026-11-25","schema_version":2,"ticker":"PIPR"}
-{"close":146.11000061035156,"date":"2026-11-25","schema_version":2,"ticker":"PJT"}
+{"close":145.85511779785156,"date":"2026-11-25","schema_version":2,"ticker":"PJT"}
 {"close":15.890000343322754,"date":"2026-11-25","schema_version":2,"ticker":"PK"}
 {"close":31.360000610351562,"date":"2026-11-25","schema_version":2,"ticker":"PKBK"}
 {"close":23.270000457763672,"date":"2026-11-25","schema_version":2,"ticker":"PKE"}
@@ -124752,7 +124758,7 @@
 {"close":26.889999389648438,"date":"2026-11-25","schema_version":2,"ticker":"QBE.AX"}
 {"close":7.0,"date":"2026-11-25","schema_version":2,"ticker":"QBTS"}
 {"close":0.26899999380111694,"date":"2026-11-25","schema_version":2,"ticker":"QCLS"}
-{"close":168.66000366210938,"date":"2026-11-25","schema_version":2,"ticker":"QCOM"}
+{"close":167.7286376953125,"date":"2026-11-25","schema_version":2,"ticker":"QCOM"}
 {"close":98.12000274658203,"date":"2026-11-25","schema_version":2,"ticker":"QCRH"}
 {"close":8.40999984741211,"date":"2026-11-25","schema_version":2,"ticker":"QDEL"}
 {"close":12.100000381469727,"date":"2026-11-25","schema_version":2,"ticker":"QETA"}
@@ -124828,6 +124834,7 @@
 {"close":2.2699999809265137,"date":"2026-11-25","schema_version":2,"ticker":"RBNE"}
 {"close":107.97000122070312,"date":"2026-11-25","schema_version":2,"ticker":"RBRK"}
 {"close":0.6100000143051147,"date":"2026-11-25","schema_version":2,"ticker":"RC"}
+{"close":6.46999979019165,"date":"2026-11-25","schema_version":2,"ticker":"RC-PC"}
 {"close":1.7599999904632568,"date":"2026-11-25","schema_version":2,"ticker":"RCAT"}
 {"close":56.720001220703125,"date":"2026-11-25","schema_version":2,"ticker":"RCBC"}
 {"close":17.40647315979004,"date":"2026-11-25","schema_version":2,"ticker":"RCD"}
@@ -124959,7 +124966,7 @@
 {"close":1.600000023841858,"date":"2026-11-25","schema_version":2,"ticker":"RLX"}
 {"close":5.190000057220459,"date":"2026-11-25","schema_version":2,"ticker":"RLYB"}
 {"close":32.70000076293945,"date":"2026-11-25","schema_version":2,"ticker":"RM"}
-{"close":15.59000015258789,"date":"2026-11-25","schema_version":2,"ticker":"RMBI"}
+{"close":15.435644149780273,"date":"2026-11-25","schema_version":2,"ticker":"RMBI"}
 {"close":68.86000061035156,"date":"2026-11-25","schema_version":2,"ticker":"RMBS"}
 {"close":0.5299999713897705,"date":"2026-11-25","schema_version":2,"ticker":"RMCF"}
 {"close":2.1500000953674316,"date":"2026-11-25","schema_version":2,"ticker":"RMCO"}
@@ -125083,7 +125090,7 @@
 {"close":21.15999984741211,"date":"2026-11-25","schema_version":2,"ticker":"RYN"}
 {"close":2.0,"date":"2026-11-25","schema_version":2,"ticker":"RYOJ"}
 {"close":119.36000061035156,"date":"2026-11-25","schema_version":2,"ticker":"RYTM"}
-{"close":27.639999389648438,"date":"2026-11-25","schema_version":2,"ticker":"RYZ"}
+{"close":27.455078125,"date":"2026-11-25","schema_version":2,"ticker":"RYZ"}
 {"close":1.5499999523162842,"date":"2026-11-25","schema_version":2,"ticker":"RZAI"}
 {"close":25.110000610351562,"date":"2026-11-25","schema_version":2,"ticker":"RZC"}
 {"close":4.579999923706055,"date":"2026-11-25","schema_version":2,"ticker":"RZLT"}
@@ -125123,12 +125130,12 @@
 {"close":138.57000732421875,"date":"2026-11-25","schema_version":2,"ticker":"SANM"}
 {"close":209.3699951171875,"date":"2026-11-25","schema_version":2,"ticker":"SAP"}
 {"close":189.82000732421875,"date":"2026-11-25","schema_version":2,"ticker":"SAP.DE"}
-{"close":10.859999656677246,"date":"2026-11-25","schema_version":2,"ticker":"SAR"}
+{"close":10.605547904968262,"date":"2026-11-25","schema_version":2,"ticker":"SAR"}
 {"close":27.610000610351562,"date":"2026-11-25","schema_version":2,"ticker":"SARO"}
-{"close":90.41368865966797,"date":"2026-11-25","schema_version":2,"ticker":"SATA"}
+{"close":90.36372375488281,"date":"2026-11-25","schema_version":2,"ticker":"SATA"}
 {"close":2.5250000953674316,"date":"2026-11-25","schema_version":2,"ticker":"SATL"}
 {"close":0.026100000366568565,"date":"2026-11-25","schema_version":2,"ticker":"SATLW"}
-{"close":88.26409912109375,"date":"2026-11-25","schema_version":2,"ticker":"SATS"}
+{"close":88.20771026611328,"date":"2026-11-25","schema_version":2,"ticker":"SATS"}
 {"close":23.899999618530273,"date":"2026-11-25","schema_version":2,"ticker":"SAV"}
 {"close":24.399999618530273,"date":"2026-11-25","schema_version":2,"ticker":"SAX"}
 {"close":25.040000915527344,"date":"2026-11-25","schema_version":2,"ticker":"SAY"}
@@ -125551,7 +125558,7 @@
 {"close":8.4399995803833,"date":"2026-11-25","schema_version":2,"ticker":"STO.AX"}
 {"close":35.40999984741211,"date":"2026-11-25","schema_version":2,"ticker":"STOK"}
 {"close":52.74864959716797,"date":"2026-11-25","schema_version":2,"ticker":"STRA"}
-{"close":97.84065246582031,"date":"2026-11-25","schema_version":2,"ticker":"STRC"}
+{"close":97.8010482788086,"date":"2026-11-25","schema_version":2,"ticker":"STRC"}
 {"close":62.11000061035156,"date":"2026-11-25","schema_version":2,"ticker":"STRD"}
 {"close":97.36000061035156,"date":"2026-11-25","schema_version":2,"ticker":"STRF"}
 {"close":60.88999938964844,"date":"2026-11-25","schema_version":2,"ticker":"STRK"}
@@ -125571,9 +125578,9 @@
 {"close":472.3299865722656,"date":"2026-11-25","schema_version":2,"ticker":"STX"}
 {"close":0.8899999856948853,"date":"2026-11-25","schema_version":2,"ticker":"STXS"}
 {"close":139.97000122070312,"date":"2026-11-25","schema_version":2,"ticker":"STZ"}
-{"close":64.41999816894531,"date":"2026-11-25","schema_version":2,"ticker":"SU"}
+{"close":63.9809455871582,"date":"2026-11-25","schema_version":2,"ticker":"SU"}
 {"close":216.64999389648438,"date":"2026-11-25","schema_version":2,"ticker":"SU.PA"}
-{"close":91.5999984741211,"date":"2026-11-25","schema_version":2,"ticker":"SU.TO"}
+{"close":90.97686767578125,"date":"2026-11-25","schema_version":2,"ticker":"SU.TO"}
 {"close":0.8259999752044678,"date":"2026-11-25","schema_version":2,"ticker":"SUGP"}
 {"close":118.33999633789062,"date":"2026-11-25","schema_version":2,"ticker":"SUI"}
 {"close":0.640999972820282,"date":"2026-11-25","schema_version":2,"ticker":"SUIG"}
@@ -126087,7 +126094,7 @@
 {"close":14.602747917175293,"date":"2026-11-25","schema_version":2,"ticker":"UZF"}
 {"close":1.0199999809265137,"date":"2026-11-25","schema_version":2,"ticker":"UZX"}
 {"close":424.3900146484375,"date":"2026-11-25","schema_version":2,"ticker":"V"}
-{"close":48.599998474121094,"date":"2026-11-25","schema_version":2,"ticker":"VABK"}
+{"close":48.216129302978516,"date":"2026-11-25","schema_version":2,"ticker":"VABK"}
 {"close":106.7300033569336,"date":"2026-11-25","schema_version":2,"ticker":"VAC"}
 {"close":2.4100000858306885,"date":"2026-11-25","schema_version":2,"ticker":"VAI"}
 {"close":76.5999984741211,"date":"2026-11-25","schema_version":2,"ticker":"VAL"}
@@ -126567,7 +126574,7 @@
 {"close":10.100000381469727,"date":"2026-11-25","schema_version":2,"ticker":"ZKP"}
 {"close":10.300000190734863,"date":"2026-11-25","schema_version":2,"ticker":"ZKPU"}
 {"close":23.06999969482422,"date":"2026-11-25","schema_version":2,"ticker":"ZLAB"}
-{"close":88.55999755859375,"date":"2026-11-25","schema_version":2,"ticker":"ZM"}
+{"close":88.31372833251953,"date":"2026-11-25","schema_version":2,"ticker":"ZM"}
 {"close":0.28999999165534973,"date":"2026-11-25","schema_version":2,"ticker":"ZNB"}
 {"close":1.649999976158142,"date":"2026-11-25","schema_version":2,"ticker":"ZNTL"}
 {"close":2.8499999046325684,"date":"2026-11-25","schema_version":2,"ticker":"ZOAR"}
@@ -126669,7 +126676,7 @@
 {"close":2543.0,"date":"2026-11-26","schema_version":2,"ticker":"ASIANPAINT.NS"}
 {"close":606.5999755859375,"date":"2026-11-26","schema_version":2,"ticker":"ASM.AS"}
 {"close":1168.199951171875,"date":"2026-11-26","schema_version":2,"ticker":"ASML.AS"}
-{"close":86.94000244140625,"date":"2026-11-26","schema_version":2,"ticker":"ATD.TO"}
+{"close":86.6980972290039,"date":"2026-11-26","schema_version":2,"ticker":"ATD.TO"}
 {"close":746.0,"date":"2026-11-26","schema_version":2,"ticker":"AV.L"}
 {"close":1408.0,"date":"2026-11-26","schema_version":2,"ticker":"AXISBANK.NS"}
 {"close":14010.0,"date":"2026-11-26","schema_version":2,"ticker":"AZN.L"}
@@ -126738,7 +126745,7 @@
 {"close":42.35499954223633,"date":"2026-11-26","schema_version":2,"ticker":"IFX.DE"}
 {"close":2780.0,"date":"2026-11-26","schema_version":2,"ticker":"III.L"}
 {"close":3432.0,"date":"2026-11-26","schema_version":2,"ticker":"IMB.L"}
-{"close":169.3000030517578,"date":"2026-11-26","schema_version":2,"ticker":"IMO.TO"}
+{"close":168.4752960205078,"date":"2026-11-26","schema_version":2,"ticker":"IMO.TO"}
 {"close":1183.0,"date":"2026-11-26","schema_version":2,"ticker":"INFY.NS"}
 {"close":26.834999084472656,"date":"2026-11-26","schema_version":2,"ticker":"INGA.AS"}
 {"close":307.0,"date":"2026-11-26","schema_version":2,"ticker":"ITC.NS"}
@@ -126765,7 +126772,7 @@
 {"close":128.24000549316406,"date":"2026-11-26","schema_version":2,"ticker":"NOVN.SW"}
 {"close":320.25,"date":"2026-11-26","schema_version":2,"ticker":"NTPC.NS"}
 {"close":95.41999816894531,"date":"2026-11-26","schema_version":2,"ticker":"NTR.TO"}
-{"close":15950.0,"date":"2026-11-26","schema_version":2,"ticker":"NXT.L"}
+{"close":15949.017578125,"date":"2026-11-26","schema_version":2,"ticker":"NXT.L"}
 {"close":445.1499938964844,"date":"2026-11-26","schema_version":2,"ticker":"OR.PA"}
 {"close":15.133044242858887,"date":"2026-11-26","schema_version":2,"ticker":"ORA.PA"}
 {"close":0.1500999927520752,"date":"2026-11-26","schema_version":2,"ticker":"PCGC"}
@@ -126803,7 +126810,7 @@
 {"close":1885.0,"date":"2026-11-26","schema_version":2,"ticker":"STAN.L"}
 {"close":8.569999694824219,"date":"2026-11-26","schema_version":2,"ticker":"STO.AX"}
 {"close":219.0500030517578,"date":"2026-11-26","schema_version":2,"ticker":"SU.PA"}
-{"close":93.72000122070312,"date":"2026-11-26","schema_version":2,"ticker":"SU.TO"}
+{"close":93.08245086669922,"date":"2026-11-26","schema_version":2,"ticker":"SU.TO"}
 {"close":1915.699951171875,"date":"2026-11-26","schema_version":2,"ticker":"SUNPHARMA.NS"}
 {"close":163.5399932861328,"date":"2026-11-26","schema_version":2,"ticker":"TATASTEEL.NS"}
 {"close":15.199999809265137,"date":"2026-11-26","schema_version":2,"ticker":"TCL.AX"}
@@ -127060,7 +127067,7 @@
 {"close":8.979999542236328,"date":"2026-11-27","schema_version":2,"ticker":"AEVA"}
 {"close":10.640000343322754,"date":"2026-11-27","schema_version":2,"ticker":"AEXA"}
 {"close":12.59000015258789,"date":"2026-11-27","schema_version":2,"ticker":"AEYE"}
-{"close":9.989999771118164,"date":"2026-11-27","schema_version":2,"ticker":"AFB"}
+{"close":9.921138763427734,"date":"2026-11-27","schema_version":2,"ticker":"AFB"}
 {"close":3.5,"date":"2026-11-27","schema_version":2,"ticker":"AFCG"}
 {"close":161.19000244140625,"date":"2026-11-27","schema_version":2,"ticker":"AFG"}
 {"close":19.260000228881836,"date":"2026-11-27","schema_version":2,"ticker":"AFGB"}
@@ -127079,7 +127086,7 @@
 {"close":109.33999633789062,"date":"2026-11-27","schema_version":2,"ticker":"AGCO"}
 {"close":10.9399995803833,"date":"2026-11-27","schema_version":2,"ticker":"AGD"}
 {"close":6.110000133514404,"date":"2026-11-27","schema_version":2,"ticker":"AGEN"}
-{"close":27.860000610351562,"date":"2026-11-27","schema_version":2,"ticker":"AGI"}
+{"close":27.82046890258789,"date":"2026-11-27","schema_version":2,"ticker":"AGI"}
 {"close":0.5899999737739563,"date":"2026-11-27","schema_version":2,"ticker":"AGIG"}
 {"close":32.09000015258789,"date":"2026-11-27","schema_version":2,"ticker":"AGIO"}
 {"close":85.75,"date":"2026-11-27","schema_version":2,"ticker":"AGL"}
@@ -127447,7 +127454,7 @@
 {"close":40.91999816894531,"date":"2026-11-27","schema_version":2,"ticker":"ATAT"}
 {"close":0.05299999937415123,"date":"2026-11-27","schema_version":2,"ticker":"ATCH"}
 {"close":1.3600000143051147,"date":"2026-11-27","schema_version":2,"ticker":"ATCX"}
-{"close":85.4800033569336,"date":"2026-11-27","schema_version":2,"ticker":"ATD.TO"}
+{"close":85.2421646118164,"date":"2026-11-27","schema_version":2,"ticker":"ATD.TO"}
 {"close":7.269999980926514,"date":"2026-11-27","schema_version":2,"ticker":"ATEC"}
 {"close":32.380001068115234,"date":"2026-11-27","schema_version":2,"ticker":"ATEN"}
 {"close":1.2200000286102295,"date":"2026-11-27","schema_version":2,"ticker":"ATER"}
@@ -127527,7 +127534,7 @@
 {"close":0.8930000066757202,"date":"2026-11-27","schema_version":2,"ticker":"AVXL"}
 {"close":191.22650146484375,"date":"2026-11-27","schema_version":2,"ticker":"AVY"}
 {"close":5.385000228881836,"date":"2026-11-27","schema_version":2,"ticker":"AVZO"}
-{"close":9.539999961853027,"date":"2026-11-27","schema_version":2,"ticker":"AWF"}
+{"close":9.47358226776123,"date":"2026-11-27","schema_version":2,"ticker":"AWF"}
 {"close":185.67999267578125,"date":"2026-11-27","schema_version":2,"ticker":"AWI"}
 {"close":153.75999450683594,"date":"2026-11-27","schema_version":2,"ticker":"AWK"}
 {"close":10.520000457763672,"date":"2026-11-27","schema_version":2,"ticker":"AWP"}
@@ -127606,9 +127613,9 @@
 {"close":3.0399999618530273,"date":"2026-11-27","schema_version":2,"ticker":"BBCI"}
 {"close":0.05990000069141388,"date":"2026-11-27","schema_version":2,"ticker":"BBCIW"}
 {"close":9.5,"date":"2026-11-27","schema_version":2,"ticker":"BBCP"}
-{"close":2.799999952316284,"date":"2026-11-27","schema_version":2,"ticker":"BBD"}
+{"close":2.796818256378174,"date":"2026-11-27","schema_version":2,"ticker":"BBD"}
 {"close":8.326627731323242,"date":"2026-11-27","schema_version":2,"ticker":"BBDC"}
-{"close":2.5999999046325684,"date":"2026-11-27","schema_version":2,"ticker":"BBDO"}
+{"close":2.596904754638672,"date":"2026-11-27","schema_version":2,"ticker":"BBDO"}
 {"close":4.579999923706055,"date":"2026-11-27","schema_version":2,"ticker":"BBGI"}
 {"close":91.12000274658203,"date":"2026-11-27","schema_version":2,"ticker":"BBIO"}
 {"close":0.2590000033378601,"date":"2026-11-27","schema_version":2,"ticker":"BBLG"}
@@ -127993,7 +128000,7 @@
 {"close":6.489999771118164,"date":"2026-11-27","schema_version":2,"ticker":"BWG"}
 {"close":32.34000015258789,"date":"2026-11-27","schema_version":2,"ticker":"BWIN"}
 {"close":10.050000190734863,"date":"2026-11-27","schema_version":2,"ticker":"BWIV"}
-{"close":22.75,"date":"2026-11-27","schema_version":2,"ticker":"BWLP"}
+{"close":21.494693756103516,"date":"2026-11-27","schema_version":2,"ticker":"BWLP"}
 {"close":15.970000267028809,"date":"2026-11-27","schema_version":2,"ticker":"BWMX"}
 {"close":116.56999969482422,"date":"2026-11-27","schema_version":2,"ticker":"BWXT"}
 {"close":121.95999908447266,"date":"2026-11-27","schema_version":2,"ticker":"BX"}
@@ -128043,7 +128050,7 @@
 {"close":16.209999084472656,"date":"2026-11-27","schema_version":2,"ticker":"CALY"}
 {"close":4.110000133514404,"date":"2026-11-27","schema_version":2,"ticker":"CAMP"}
 {"close":99.18000030517578,"date":"2026-11-27","schema_version":2,"ticker":"CAMT"}
-{"close":0.1289999932050705,"date":"2026-11-27","schema_version":2,"ticker":"CAN"}
+{"close":3.2300000190734863,"date":"2026-11-27","schema_version":2,"ticker":"CAN"}
 {"close":1.5099999904632568,"date":"2026-11-27","schema_version":2,"ticker":"CANF"}
 {"close":1.4299999475479126,"date":"2026-11-27","schema_version":2,"ticker":"CANG"}
 {"close":121.75,"date":"2026-11-27","schema_version":2,"ticker":"CAP.PA"}
@@ -128100,7 +128107,7 @@
 {"close":10.670000076293945,"date":"2026-11-27","schema_version":2,"ticker":"CCAQ"}
 {"close":10.5600004196167,"date":"2026-11-27","schema_version":2,"ticker":"CCAQU"}
 {"close":39.4900016784668,"date":"2026-11-27","schema_version":2,"ticker":"CCB"}
-{"close":50.380001068115234,"date":"2026-11-27","schema_version":2,"ticker":"CCBG"}
+{"close":50.09346008300781,"date":"2026-11-27","schema_version":2,"ticker":"CCBG"}
 {"close":7.739999771118164,"date":"2026-11-27","schema_version":2,"ticker":"CCC"}
 {"close":3.5399999618530273,"date":"2026-11-27","schema_version":2,"ticker":"CCCC"}
 {"close":9.850000381469727,"date":"2026-11-27","schema_version":2,"ticker":"CCCT"}
@@ -128111,7 +128118,7 @@
 {"close":118.05999755859375,"date":"2026-11-27","schema_version":2,"ticker":"CCEP"}
 {"close":11.199999809265137,"date":"2026-11-27","schema_version":2,"ticker":"CCG"}
 {"close":0.009999999776482582,"date":"2026-11-27","schema_version":2,"ticker":"CCGWW"}
-{"close":0.6700000166893005,"date":"2026-11-27","schema_version":2,"ticker":"CCHH"}
+{"close":2.009999990463257,"date":"2026-11-27","schema_version":2,"ticker":"CCHH"}
 {"close":84.19999694824219,"date":"2026-11-27","schema_version":2,"ticker":"CCI"}
 {"close":25.020000457763672,"date":"2026-11-27","schema_version":2,"ticker":"CCID"}
 {"close":1.340000033378601,"date":"2026-11-27","schema_version":2,"ticker":"CCIF"}
@@ -128201,7 +128208,7 @@
 {"close":1.4900000095367432,"date":"2026-11-27","schema_version":2,"ticker":"CGTL"}
 {"close":0.8029999732971191,"date":"2026-11-27","schema_version":2,"ticker":"CGTX"}
 {"close":10.720000267028809,"date":"2026-11-27","schema_version":2,"ticker":"CHA"}
-{"close":9.975011825561523,"date":"2026-11-27","schema_version":2,"ticker":"CHAD"}
+{"close":9.970024108886719,"date":"2026-11-27","schema_version":2,"ticker":"CHAD"}
 {"close":1.840000033378601,"date":"2026-11-27","schema_version":2,"ticker":"CHAI"}
 {"close":10.970000267028809,"date":"2026-11-27","schema_version":2,"ticker":"CHAR"}
 {"close":11.029999732971191,"date":"2026-11-27","schema_version":2,"ticker":"CHARU"}
@@ -128245,7 +128252,7 @@
 {"close":20.3700008392334,"date":"2026-11-27","schema_version":2,"ticker":"CHWY"}
 {"close":10.430000305175781,"date":"2026-11-27","schema_version":2,"ticker":"CHY"}
 {"close":33.650001525878906,"date":"2026-11-27","schema_version":2,"ticker":"CHYM"}
-{"close":272.1199951171875,"date":"2026-11-27","schema_version":2,"ticker":"CI"}
+{"close":270.54534912109375,"date":"2026-11-27","schema_version":2,"ticker":"CI"}
 {"close":3.180000066757202,"date":"2026-11-27","schema_version":2,"ticker":"CIA"}
 {"close":84.69000244140625,"date":"2026-11-27","schema_version":2,"ticker":"CIB"}
 {"close":24.649999618530273,"date":"2026-11-27","schema_version":2,"ticker":"CICB"}
@@ -128464,7 +128471,7 @@
 {"close":0.5440000295639038,"date":"2026-11-27","schema_version":2,"ticker":"CRGO"}
 {"close":10.789999961853027,"date":"2026-11-27","schema_version":2,"ticker":"CRGY"}
 {"close":98.11000061035156,"date":"2026-11-27","schema_version":2,"ticker":"CRH"}
-{"close":36.90999984741211,"date":"2026-11-27","schema_version":2,"ticker":"CRI"}
+{"close":36.65760803222656,"date":"2026-11-27","schema_version":2,"ticker":"CRI"}
 {"close":4.199999809265137,"date":"2026-11-27","schema_version":2,"ticker":"CRIS"}
 {"close":12.9399995803833,"date":"2026-11-27","schema_version":2,"ticker":"CRK"}
 {"close":337.3900146484375,"date":"2026-11-27","schema_version":2,"ticker":"CRL"}
@@ -128546,7 +128553,7 @@
 {"close":3.25,"date":"2026-11-27","schema_version":2,"ticker":"CULP"}
 {"close":1.5,"date":"2026-11-27","schema_version":2,"ticker":"CUPR"}
 {"close":29.43000030517578,"date":"2026-11-27","schema_version":2,"ticker":"CURB"}
-{"close":2.6600000858306885,"date":"2026-11-27","schema_version":2,"ticker":"CURI"}
+{"close":2.5798227787017822,"date":"2026-11-27","schema_version":2,"ticker":"CURI"}
 {"close":2.2300000190734863,"date":"2026-11-27","schema_version":2,"ticker":"CURR"}
 {"close":2.2699999809265137,"date":"2026-11-27","schema_version":2,"ticker":"CURV"}
 {"close":4.050000190734863,"date":"2026-11-27","schema_version":2,"ticker":"CURX"}
@@ -129002,7 +129009,7 @@
 {"close":3.1600000858306885,"date":"2026-11-27","schema_version":2,"ticker":"EP"}
 {"close":39.31999969482422,"date":"2026-11-27","schema_version":2,"ticker":"EPAC"}
 {"close":163.8300018310547,"date":"2026-11-27","schema_version":2,"ticker":"EPAM"}
-{"close":28.670000076293945,"date":"2026-11-27","schema_version":2,"ticker":"EPC"}
+{"close":28.52036476135254,"date":"2026-11-27","schema_version":2,"ticker":"EPC"}
 {"close":36.279998779296875,"date":"2026-11-27","schema_version":2,"ticker":"EPD"}
 {"close":3.3499999046325684,"date":"2026-11-27","schema_version":2,"ticker":"EPM"}
 {"close":3.1700000762939453,"date":"2026-11-27","schema_version":2,"ticker":"EPOW"}
@@ -129304,7 +129311,7 @@
 {"close":36.369998931884766,"date":"2026-11-27","schema_version":2,"ticker":"FNLC"}
 {"close":17.139999389648438,"date":"2026-11-27","schema_version":2,"ticker":"FNRN"}
 {"close":4.900000095367432,"date":"2026-11-27","schema_version":2,"ticker":"FNUC"}
-{"close":259.54998779296875,"date":"2026-11-27","schema_version":2,"ticker":"FNV"}
+{"close":259.1106872558594,"date":"2026-11-27","schema_version":2,"ticker":"FNV"}
 {"close":9.0600004196167,"date":"2026-11-27","schema_version":2,"ticker":"FNWB"}
 {"close":41.709999084472656,"date":"2026-11-27","schema_version":2,"ticker":"FNWD"}
 {"close":9.90999984741211,"date":"2026-11-27","schema_version":2,"ticker":"FOA"}
@@ -129648,7 +129655,7 @@
 {"close":52.81999969482422,"date":"2026-11-27","schema_version":2,"ticker":"GRDN"}
 {"close":3.2699999809265137,"date":"2026-11-27","schema_version":2,"ticker":"GRDX"}
 {"close":9.9399995803833,"date":"2026-11-27","schema_version":2,"ticker":"GRF"}
-{"close":8.520000457763672,"date":"2026-11-27","schema_version":2,"ticker":"GRFS"}
+{"close":8.309799194335938,"date":"2026-11-27","schema_version":2,"ticker":"GRFS"}
 {"close":1.2000000476837158,"date":"2026-11-27","schema_version":2,"ticker":"GRI"}
 {"close":3.0,"date":"2026-11-27","schema_version":2,"ticker":"GRML"}
 {"close":0.2741999924182892,"date":"2026-11-27","schema_version":2,"ticker":"GRMLW"}
@@ -129773,7 +129780,7 @@
 {"close":0.3499999940395355,"date":"2026-11-27","schema_version":2,"ticker":"HCTI"}
 {"close":0.6259999871253967,"date":"2026-11-27","schema_version":2,"ticker":"HCWB"}
 {"close":24.3700008392334,"date":"2026-11-27","schema_version":2,"ticker":"HCXY"}
-{"close":362.1499938964844,"date":"2026-11-27","schema_version":2,"ticker":"HD"}
+{"close":359.7819519042969,"date":"2026-11-27","schema_version":2,"ticker":"HD"}
 {"close":28.530000686645508,"date":"2026-11-27","schema_version":2,"ticker":"HDB"}
 {"close":857.25,"date":"2026-11-27","schema_version":2,"ticker":"HDFCBANK.NS"}
 {"close":9.729999542236328,"date":"2026-11-27","schema_version":2,"ticker":"HDL"}
@@ -129883,7 +129890,7 @@
 {"close":3.4100000858306885,"date":"2026-11-27","schema_version":2,"ticker":"HQWWW"}
 {"close":96.79000091552734,"date":"2026-11-27","schema_version":2,"ticker":"HQY"}
 {"close":20.579999923706055,"date":"2026-11-27","schema_version":2,"ticker":"HR"}
-{"close":47.150001525878906,"date":"2026-11-27","schema_version":2,"ticker":"HRB"}
+{"close":46.66337203979492,"date":"2026-11-27","schema_version":2,"ticker":"HRB"}
 {"close":144.9600067138672,"date":"2026-11-27","schema_version":2,"ticker":"HRI"}
 {"close":22.719999313354492,"date":"2026-11-27","schema_version":2,"ticker":"HRL"}
 {"close":35.5,"date":"2026-11-27","schema_version":2,"ticker":"HRMY"}
@@ -130061,8 +130068,8 @@
 {"close":7.849999904632568,"date":"2026-11-27","schema_version":2,"ticker":"IMMX"}
 {"close":18.8799991607666,"date":"2026-11-27","schema_version":2,"ticker":"IMNM"}
 {"close":0.4300000071525574,"date":"2026-11-27","schema_version":2,"ticker":"IMNN"}
-{"close":118.0,"date":"2026-11-27","schema_version":2,"ticker":"IMO"}
-{"close":170.3000030517578,"date":"2026-11-27","schema_version":2,"ticker":"IMO.TO"}
+{"close":117.4251937866211,"date":"2026-11-27","schema_version":2,"ticker":"IMO"}
+{"close":169.47042846679688,"date":"2026-11-27","schema_version":2,"ticker":"IMO.TO"}
 {"close":41.58000183105469,"date":"2026-11-27","schema_version":2,"ticker":"IMOS"}
 {"close":4.0,"date":"2026-11-27","schema_version":2,"ticker":"IMPP"}
 {"close":24.899999618530273,"date":"2026-11-27","schema_version":2,"ticker":"IMPPP"}
@@ -130131,7 +130138,7 @@
 {"close":2.0799999237060547,"date":"2026-11-27","schema_version":2,"ticker":"INVE"}
 {"close":27.850000381469727,"date":"2026-11-27","schema_version":2,"ticker":"INVH"}
 {"close":24.31999969482422,"date":"2026-11-27","schema_version":2,"ticker":"INVX"}
-{"close":0.13500000536441803,"date":"2026-11-27","schema_version":2,"ticker":"INVZ"}
+{"close":2.696000099182129,"date":"2026-11-27","schema_version":2,"ticker":"INVZ"}
 {"close":55.060001373291016,"date":"2026-11-27","schema_version":2,"ticker":"IOND"}
 {"close":24.969999313354492,"date":"2026-11-27","schema_version":2,"ticker":"IONQ"}
 {"close":2.2750000953674316,"date":"2026-11-27","schema_version":2,"ticker":"IONR"}
@@ -130220,7 +130227,7 @@
 {"close":2.549999952316284,"date":"2026-11-27","schema_version":2,"ticker":"IXHL"}
 {"close":2.5299999713897705,"date":"2026-11-27","schema_version":2,"ticker":"IZEA"}
 {"close":0.8009999990463257,"date":"2026-11-27","schema_version":2,"ticker":"IZM"}
-{"close":146.57000732421875,"date":"2026-11-27","schema_version":2,"ticker":"J"}
+{"close":146.22265625,"date":"2026-11-27","schema_version":2,"ticker":"J"}
 {"close":14.510000228881836,"date":"2026-11-27","schema_version":2,"ticker":"JACK"}
 {"close":10.869999885559082,"date":"2026-11-27","schema_version":2,"ticker":"JACS"}
 {"close":10.859999656677246,"date":"2026-11-27","schema_version":2,"ticker":"JACS-UN"}
@@ -130299,7 +130306,7 @@
 {"close":4.949999809265137,"date":"2026-11-27","schema_version":2,"ticker":"JVA"}
 {"close":1.5509999990463257,"date":"2026-11-27","schema_version":2,"ticker":"JWEL"}
 {"close":14.59000015258789,"date":"2026-11-27","schema_version":2,"ticker":"JXG"}
-{"close":131.2100067138672,"date":"2026-11-27","schema_version":2,"ticker":"JXN"}
+{"close":130.31695556640625,"date":"2026-11-27","schema_version":2,"ticker":"JXN"}
 {"close":1.2999999523162842,"date":"2026-11-27","schema_version":2,"ticker":"JYD"}
 {"close":6.400000095367432,"date":"2026-11-27","schema_version":2,"ticker":"JYNT"}
 {"close":0.8159999847412109,"date":"2026-11-27","schema_version":2,"ticker":"JZ"}
@@ -130554,7 +130561,7 @@
 {"close":18.73699951171875,"date":"2026-11-27","schema_version":2,"ticker":"LILAP"}
 {"close":19.139999389648438,"date":"2026-11-27","schema_version":2,"ticker":"LIME"}
 {"close":3.180000066757202,"date":"2026-11-27","schema_version":2,"ticker":"LIMN"}
-{"close":532.6099853515625,"date":"2026-11-27","schema_version":2,"ticker":"LIN"}
+{"close":530.9810791015625,"date":"2026-11-27","schema_version":2,"ticker":"LIN"}
 {"close":22.0,"date":"2026-11-27","schema_version":2,"ticker":"LINC"}
 {"close":32.4900016784668,"date":"2026-11-27","schema_version":2,"ticker":"LIND"}
 {"close":32.70000076293945,"date":"2026-11-27","schema_version":2,"ticker":"LINE"}
@@ -130683,7 +130690,7 @@
 {"close":15.039999961853027,"date":"2026-11-27","schema_version":2,"ticker":"LYTS"}
 {"close":182.38999938964844,"date":"2026-11-27","schema_version":2,"ticker":"LYV"}
 {"close":4.800000190734863,"date":"2026-11-27","schema_version":2,"ticker":"LZ"}
-{"close":30.31999969482422,"date":"2026-11-27","schema_version":2,"ticker":"LZB"}
+{"close":30.024568557739258,"date":"2026-11-27","schema_version":2,"ticker":"LZB"}
 {"close":3.609999895095825,"date":"2026-11-27","schema_version":2,"ticker":"LZM"}
 {"close":0.7300000190734863,"date":"2026-11-27","schema_version":2,"ticker":"LZMH"}
 {"close":24.420000076293945,"date":"2026-11-27","schema_version":2,"ticker":"M"}
@@ -130763,6 +130770,7 @@
 {"close":107.14617919921875,"date":"2026-11-27","schema_version":2,"ticker":"MCRI"}
 {"close":0.32199999690055847,"date":"2026-11-27","schema_version":2,"ticker":"MCRP"}
 {"close":26.3700008392334,"date":"2026-11-27","schema_version":2,"ticker":"MCS"}
+{"close":29.354999542236328,"date":"2026-11-27","schema_version":2,"ticker":"MCTA"}
 {"close":82.48999786376953,"date":"2026-11-27","schema_version":2,"ticker":"MCY"}
 {"close":30.639999389648438,"date":"2026-11-27","schema_version":2,"ticker":"MD"}
 {"close":29.149999618530273,"date":"2026-11-27","schema_version":2,"ticker":"MDA"}
@@ -130781,7 +130789,7 @@
 {"close":19.290000915527344,"date":"2026-11-27","schema_version":2,"ticker":"MDU"}
 {"close":13.479999542236328,"date":"2026-11-27","schema_version":2,"ticker":"MDWD"}
 {"close":3.1600000858306885,"date":"2026-11-27","schema_version":2,"ticker":"MDXG"}
-{"close":0.14399999380111694,"date":"2026-11-27","schema_version":2,"ticker":"MDXH"}
+{"close":2.880000114440918,"date":"2026-11-27","schema_version":2,"ticker":"MDXH"}
 {"close":12.550000190734863,"date":"2026-11-27","schema_version":2,"ticker":"MEC"}
 {"close":11.640000343322754,"date":"2026-11-27","schema_version":2,"ticker":"MED"}
 {"close":603.97998046875,"date":"2026-11-27","schema_version":2,"ticker":"MEDP"}
@@ -131153,7 +131161,7 @@
 {"close":3.25,"date":"2026-11-27","schema_version":2,"ticker":"NEPH"}
 {"close":2.440000057220459,"date":"2026-11-27","schema_version":2,"ticker":"NERV"}
 {"close":87.33999633789062,"date":"2026-11-27","schema_version":2,"ticker":"NESN.SW"}
-{"close":19.670000076293945,"date":"2026-11-27","schema_version":2,"ticker":"NESR"}
+{"close":19.5723819732666,"date":"2026-11-27","schema_version":2,"ticker":"NESR"}
 {"close":296.7900085449219,"date":"2026-11-27","schema_version":2,"ticker":"NET"}
 {"close":734.760009765625,"date":"2026-11-27","schema_version":2,"ticker":"NEU"}
 {"close":2.5299999713897705,"date":"2026-11-27","schema_version":2,"ticker":"NEUP"}
@@ -131313,7 +131321,7 @@
 {"close":54.880001068115234,"date":"2026-11-27","schema_version":2,"ticker":"NTB"}
 {"close":1.7549999952316284,"date":"2026-11-27","schema_version":2,"ticker":"NTCL"}
 {"close":33.29999923706055,"date":"2026-11-27","schema_version":2,"ticker":"NTCT"}
-{"close":106.8499984741211,"date":"2026-11-27","schema_version":2,"ticker":"NTES"}
+{"close":106.2548599243164,"date":"2026-11-27","schema_version":2,"ticker":"NTES"}
 {"close":19.040000915527344,"date":"2026-11-27","schema_version":2,"ticker":"NTGR"}
 {"close":3.0299999713897705,"date":"2026-11-27","schema_version":2,"ticker":"NTHI"}
 {"close":7.159999847412109,"date":"2026-11-27","schema_version":2,"ticker":"NTIC"}
@@ -131394,7 +131402,7 @@
 {"close":15.600000381469727,"date":"2026-11-27","schema_version":2,"ticker":"NXRT"}
 {"close":211.6699981689453,"date":"2026-11-27","schema_version":2,"ticker":"NXST"}
 {"close":74.18000030517578,"date":"2026-11-27","schema_version":2,"ticker":"NXT"}
-{"close":15865.0,"date":"2026-11-27","schema_version":2,"ticker":"NXT.L"}
+{"close":15864.0234375,"date":"2026-11-27","schema_version":2,"ticker":"NXT.L"}
 {"close":6.605000019073486,"date":"2026-11-27","schema_version":2,"ticker":"NXTC"}
 {"close":1.9299999475479126,"date":"2026-11-27","schema_version":2,"ticker":"NXTS"}
 {"close":4.309999942779541,"date":"2026-11-27","schema_version":2,"ticker":"NXTT"}
@@ -131715,7 +131723,7 @@
 {"close":20.350000381469727,"date":"2026-11-27","schema_version":2,"ticker":"PDX"}
 {"close":2.609999895095825,"date":"2026-11-27","schema_version":2,"ticker":"PDYN"}
 {"close":21.389999389648438,"date":"2026-11-27","schema_version":2,"ticker":"PEB"}
-{"close":41.41999816894531,"date":"2026-11-27","schema_version":2,"ticker":"PEBK"}
+{"close":41.20155715942383,"date":"2026-11-27","schema_version":2,"ticker":"PEBK"}
 {"close":37.599998474121094,"date":"2026-11-27","schema_version":2,"ticker":"PEBO"}
 {"close":10.069999694824219,"date":"2026-11-27","schema_version":2,"ticker":"PECE"}
 {"close":10.399999618530273,"date":"2026-11-27","schema_version":2,"ticker":"PECEU"}
@@ -131789,7 +131797,7 @@
 {"close":16.899999618530273,"date":"2026-11-27","schema_version":2,"ticker":"PINE"}
 {"close":20.31999969482422,"date":"2026-11-27","schema_version":2,"ticker":"PINS"}
 {"close":62.97999954223633,"date":"2026-11-27","schema_version":2,"ticker":"PIPR"}
-{"close":148.38999938964844,"date":"2026-11-27","schema_version":2,"ticker":"PJT"}
+{"close":148.13113403320312,"date":"2026-11-27","schema_version":2,"ticker":"PJT"}
 {"close":15.970000267028809,"date":"2026-11-27","schema_version":2,"ticker":"PK"}
 {"close":31.579999923706055,"date":"2026-11-27","schema_version":2,"ticker":"PKBK"}
 {"close":23.93000030517578,"date":"2026-11-27","schema_version":2,"ticker":"PKE"}
@@ -132002,7 +132010,7 @@
 {"close":26.639999389648438,"date":"2026-11-27","schema_version":2,"ticker":"QBE.AX"}
 {"close":7.579999923706055,"date":"2026-11-27","schema_version":2,"ticker":"QBTS"}
 {"close":0.289000004529953,"date":"2026-11-27","schema_version":2,"ticker":"QCLS"}
-{"close":179.27000427246094,"date":"2026-11-27","schema_version":2,"ticker":"QCOM"}
+{"close":178.28004455566406,"date":"2026-11-27","schema_version":2,"ticker":"QCOM"}
 {"close":98.68000030517578,"date":"2026-11-27","schema_version":2,"ticker":"QCRH"}
 {"close":8.3100004196167,"date":"2026-11-27","schema_version":2,"ticker":"QDEL"}
 {"close":12.100000381469727,"date":"2026-11-27","schema_version":2,"ticker":"QETA"}
@@ -132077,6 +132085,7 @@
 {"close":2.049999952316284,"date":"2026-11-27","schema_version":2,"ticker":"RBNE"}
 {"close":112.88999938964844,"date":"2026-11-27","schema_version":2,"ticker":"RBRK"}
 {"close":0.6299999952316284,"date":"2026-11-27","schema_version":2,"ticker":"RC"}
+{"close":7.139999866485596,"date":"2026-11-27","schema_version":2,"ticker":"RC-PC"}
 {"close":1.8799999952316284,"date":"2026-11-27","schema_version":2,"ticker":"RCAT"}
 {"close":57.369998931884766,"date":"2026-11-27","schema_version":2,"ticker":"RCBC"}
 {"close":17.44519805908203,"date":"2026-11-27","schema_version":2,"ticker":"RCD"}
@@ -132207,7 +132216,7 @@
 {"close":1.6200000047683716,"date":"2026-11-27","schema_version":2,"ticker":"RLX"}
 {"close":5.385000228881836,"date":"2026-11-27","schema_version":2,"ticker":"RLYB"}
 {"close":33.18000030517578,"date":"2026-11-27","schema_version":2,"ticker":"RM"}
-{"close":15.529999732971191,"date":"2026-11-27","schema_version":2,"ticker":"RMBI"}
+{"close":15.376237869262695,"date":"2026-11-27","schema_version":2,"ticker":"RMBI"}
 {"close":73.41000366210938,"date":"2026-11-27","schema_version":2,"ticker":"RMBS"}
 {"close":0.5299999713897705,"date":"2026-11-27","schema_version":2,"ticker":"RMCF"}
 {"close":2.059999942779541,"date":"2026-11-27","schema_version":2,"ticker":"RMCO"}
@@ -132329,7 +132338,7 @@
 {"close":21.309999465942383,"date":"2026-11-27","schema_version":2,"ticker":"RYN"}
 {"close":2.2300000190734863,"date":"2026-11-27","schema_version":2,"ticker":"RYOJ"}
 {"close":120.2300033569336,"date":"2026-11-27","schema_version":2,"ticker":"RYTM"}
-{"close":28.860000610351562,"date":"2026-11-27","schema_version":2,"ticker":"RYZ"}
+{"close":28.666915893554688,"date":"2026-11-27","schema_version":2,"ticker":"RYZ"}
 {"close":1.3700000047683716,"date":"2026-11-27","schema_version":2,"ticker":"RZAI"}
 {"close":25.1200008392334,"date":"2026-11-27","schema_version":2,"ticker":"RZC"}
 {"close":4.679999828338623,"date":"2026-11-27","schema_version":2,"ticker":"RZLT"}
@@ -132367,12 +132376,12 @@
 {"close":145.22999572753906,"date":"2026-11-27","schema_version":2,"ticker":"SANM"}
 {"close":213.64999389648438,"date":"2026-11-27","schema_version":2,"ticker":"SAP"}
 {"close":195.63999938964844,"date":"2026-11-27","schema_version":2,"ticker":"SAP.DE"}
-{"close":11.210000038146973,"date":"2026-11-27","schema_version":2,"ticker":"SAR"}
+{"close":10.947347640991211,"date":"2026-11-27","schema_version":2,"ticker":"SAR"}
 {"close":28.09000015258789,"date":"2026-11-27","schema_version":2,"ticker":"SARO"}
-{"close":91.84831237792969,"date":"2026-11-27","schema_version":2,"ticker":"SATA"}
+{"close":91.79756164550781,"date":"2026-11-27","schema_version":2,"ticker":"SATA"}
 {"close":2.6500000953674316,"date":"2026-11-27","schema_version":2,"ticker":"SATL"}
 {"close":0.029899999499320984,"date":"2026-11-27","schema_version":2,"ticker":"SATLW"}
-{"close":90.33610534667969,"date":"2026-11-27","schema_version":2,"ticker":"SATS"}
+{"close":90.27839660644531,"date":"2026-11-27","schema_version":2,"ticker":"SATS"}
 {"close":23.940000534057617,"date":"2026-11-27","schema_version":2,"ticker":"SAV"}
 {"close":24.350000381469727,"date":"2026-11-27","schema_version":2,"ticker":"SAX"}
 {"close":25.030000686645508,"date":"2026-11-27","schema_version":2,"ticker":"SAY"}
@@ -132626,7 +132635,7 @@
 {"close":5.190000057220459,"date":"2026-11-27","schema_version":2,"ticker":"SNAP"}
 {"close":4.519999980926514,"date":"2026-11-27","schema_version":2,"ticker":"SND"}
 {"close":35.560001373291016,"date":"2026-11-27","schema_version":2,"ticker":"SNDA"}
-{"close":84.2301025390625,"date":"2026-11-27","schema_version":2,"ticker":"SNDK"}
+{"close":85.36000061035156,"date":"2026-11-27","schema_version":2,"ticker":"SNDK"}
 {"close":1.3550000190734863,"date":"2026-11-27","schema_version":2,"ticker":"SNDL"}
 {"close":28.81999969482422,"date":"2026-11-27","schema_version":2,"ticker":"SNDR"}
 {"close":10.029999732971191,"date":"2026-11-27","schema_version":2,"ticker":"SNDX"}
@@ -132793,7 +132802,7 @@
 {"close":8.720000267028809,"date":"2026-11-27","schema_version":2,"ticker":"STO.AX"}
 {"close":36.869998931884766,"date":"2026-11-27","schema_version":2,"ticker":"STOK"}
 {"close":53.52000045776367,"date":"2026-11-27","schema_version":2,"ticker":"STRA"}
-{"close":98.7996826171875,"date":"2026-11-27","schema_version":2,"ticker":"STRC"}
+{"close":98.75969696044922,"date":"2026-11-27","schema_version":2,"ticker":"STRC"}
 {"close":63.5,"date":"2026-11-27","schema_version":2,"ticker":"STRD"}
 {"close":98.01000213623047,"date":"2026-11-27","schema_version":2,"ticker":"STRF"}
 {"close":61.529998779296875,"date":"2026-11-27","schema_version":2,"ticker":"STRK"}
@@ -132813,9 +132822,9 @@
 {"close":509.6600036621094,"date":"2026-11-27","schema_version":2,"ticker":"STX"}
 {"close":0.9100000262260437,"date":"2026-11-27","schema_version":2,"ticker":"STXS"}
 {"close":140.97999572753906,"date":"2026-11-27","schema_version":2,"ticker":"STZ"}
-{"close":64.80000305175781,"date":"2026-11-27","schema_version":2,"ticker":"SU"}
+{"close":64.35836029052734,"date":"2026-11-27","schema_version":2,"ticker":"SU"}
 {"close":220.1999969482422,"date":"2026-11-27","schema_version":2,"ticker":"SU.PA"}
-{"close":93.55000305175781,"date":"2026-11-27","schema_version":2,"ticker":"SU.TO"}
+{"close":92.91360473632812,"date":"2026-11-27","schema_version":2,"ticker":"SU.TO"}
 {"close":0.800000011920929,"date":"2026-11-27","schema_version":2,"ticker":"SUGP"}
 {"close":119.56999969482422,"date":"2026-11-27","schema_version":2,"ticker":"SUI"}
 {"close":0.6430000066757202,"date":"2026-11-27","schema_version":2,"ticker":"SUIG"}
@@ -133320,6 +133329,7 @@
 {"close":14.465999603271484,"date":"2026-11-27","schema_version":2,"ticker":"UZF"}
 {"close":1.0199999809265137,"date":"2026-11-27","schema_version":2,"ticker":"UZX"}
 {"close":429.55999755859375,"date":"2026-11-27","schema_version":2,"ticker":"V"}
+{"close":48.384788513183594,"date":"2026-11-27","schema_version":2,"ticker":"VABK"}
 {"close":108.70999908447266,"date":"2026-11-27","schema_version":2,"ticker":"VAC"}
 {"close":2.390000104904175,"date":"2026-11-27","schema_version":2,"ticker":"VAI"}
 {"close":77.87999725341797,"date":"2026-11-27","schema_version":2,"ticker":"VAL"}
@@ -133794,7 +133804,7 @@
 {"close":10.100000381469727,"date":"2026-11-27","schema_version":2,"ticker":"ZKP"}
 {"close":10.300000190734863,"date":"2026-11-27","schema_version":2,"ticker":"ZKPU"}
 {"close":23.709999084472656,"date":"2026-11-27","schema_version":2,"ticker":"ZLAB"}
-{"close":89.44000244140625,"date":"2026-11-27","schema_version":2,"ticker":"ZM"}
+{"close":89.1912841796875,"date":"2026-11-27","schema_version":2,"ticker":"ZM"}
 {"close":0.23999999463558197,"date":"2026-11-27","schema_version":2,"ticker":"ZNB"}
 {"close":1.659999966621399,"date":"2026-11-27","schema_version":2,"ticker":"ZNTL"}
 {"close":2.6600000858306885,"date":"2026-11-27","schema_version":2,"ticker":"ZOAR"}
@@ -134050,7 +134060,7 @@
 {"close":9.770000457763672,"date":"2026-11-30","schema_version":2,"ticker":"AEVA"}
 {"close":10.670000076293945,"date":"2026-11-30","schema_version":2,"ticker":"AEXA"}
 {"close":13.430000305175781,"date":"2026-11-30","schema_version":2,"ticker":"AEYE"}
-{"close":9.9399995803833,"date":"2026-11-30","schema_version":2,"ticker":"AFB"}
+{"close":9.87148380279541,"date":"2026-11-30","schema_version":2,"ticker":"AFB"}
 {"close":3.509999990463257,"date":"2026-11-30","schema_version":2,"ticker":"AFCG"}
 {"close":158.89999389648438,"date":"2026-11-30","schema_version":2,"ticker":"AFG"}
 {"close":19.09000015258789,"date":"2026-11-30","schema_version":2,"ticker":"AFGB"}
@@ -134070,7 +134080,7 @@
 {"close":108.5999984741211,"date":"2026-11-30","schema_version":2,"ticker":"AGCO"}
 {"close":11.010000228881836,"date":"2026-11-30","schema_version":2,"ticker":"AGD"}
 {"close":6.269999980926514,"date":"2026-11-30","schema_version":2,"ticker":"AGEN"}
-{"close":28.059999465942383,"date":"2026-11-30","schema_version":2,"ticker":"AGI"}
+{"close":28.020183563232422,"date":"2026-11-30","schema_version":2,"ticker":"AGI"}
 {"close":0.5400000214576721,"date":"2026-11-30","schema_version":2,"ticker":"AGIG"}
 {"close":32.08000183105469,"date":"2026-11-30","schema_version":2,"ticker":"AGIO"}
 {"close":87.63999938964844,"date":"2026-11-30","schema_version":2,"ticker":"AGL"}
@@ -134444,7 +134454,7 @@
 {"close":40.29999923706055,"date":"2026-11-30","schema_version":2,"ticker":"ATAT"}
 {"close":0.04899999871850014,"date":"2026-11-30","schema_version":2,"ticker":"ATCH"}
 {"close":1.3899999856948853,"date":"2026-11-30","schema_version":2,"ticker":"ATCX"}
-{"close":84.26000213623047,"date":"2026-11-30","schema_version":2,"ticker":"ATD.TO"}
+{"close":84.02555847167969,"date":"2026-11-30","schema_version":2,"ticker":"ATD.TO"}
 {"close":7.300000190734863,"date":"2026-11-30","schema_version":2,"ticker":"ATEC"}
 {"close":33.349998474121094,"date":"2026-11-30","schema_version":2,"ticker":"ATEN"}
 {"close":1.3899999856948853,"date":"2026-11-30","schema_version":2,"ticker":"ATER"}
@@ -134524,7 +134534,7 @@
 {"close":1.059999942779541,"date":"2026-11-30","schema_version":2,"ticker":"AVXL"}
 {"close":188.41171264648438,"date":"2026-11-30","schema_version":2,"ticker":"AVY"}
 {"close":5.300000190734863,"date":"2026-11-30","schema_version":2,"ticker":"AVZO"}
-{"close":9.550000190734863,"date":"2026-11-30","schema_version":2,"ticker":"AWF"}
+{"close":9.483512878417969,"date":"2026-11-30","schema_version":2,"ticker":"AWF"}
 {"close":182.75999450683594,"date":"2026-11-30","schema_version":2,"ticker":"AWI"}
 {"close":152.52999877929688,"date":"2026-11-30","schema_version":2,"ticker":"AWK"}
 {"close":10.390000343322754,"date":"2026-11-30","schema_version":2,"ticker":"AWP"}
@@ -134604,9 +134614,9 @@
 {"close":3.450000047683716,"date":"2026-11-30","schema_version":2,"ticker":"BBCI"}
 {"close":0.043699998408555984,"date":"2026-11-30","schema_version":2,"ticker":"BBCIW"}
 {"close":9.600000381469727,"date":"2026-11-30","schema_version":2,"ticker":"BBCP"}
-{"close":2.869999885559082,"date":"2026-11-30","schema_version":2,"ticker":"BBD"}
+{"close":2.8667385578155518,"date":"2026-11-30","schema_version":2,"ticker":"BBD"}
 {"close":8.249080657958984,"date":"2026-11-30","schema_version":2,"ticker":"BBDC"}
-{"close":2.5899999141693115,"date":"2026-11-30","schema_version":2,"ticker":"BBDO"}
+{"close":2.586916446685791,"date":"2026-11-30","schema_version":2,"ticker":"BBDO"}
 {"close":4.659999847412109,"date":"2026-11-30","schema_version":2,"ticker":"BBGI"}
 {"close":89.11000061035156,"date":"2026-11-30","schema_version":2,"ticker":"BBIO"}
 {"close":0.24500000476837158,"date":"2026-11-30","schema_version":2,"ticker":"BBLG"}
@@ -134998,7 +135008,7 @@
 {"close":6.599999904632568,"date":"2026-11-30","schema_version":2,"ticker":"BWG"}
 {"close":32.22999954223633,"date":"2026-11-30","schema_version":2,"ticker":"BWIN"}
 {"close":10.029999732971191,"date":"2026-11-30","schema_version":2,"ticker":"BWIV"}
-{"close":23.3700008392334,"date":"2026-11-30","schema_version":2,"ticker":"BWLP"}
+{"close":22.08048439025879,"date":"2026-11-30","schema_version":2,"ticker":"BWLP"}
 {"close":15.569999694824219,"date":"2026-11-30","schema_version":2,"ticker":"BWMX"}
 {"close":119.87999725341797,"date":"2026-11-30","schema_version":2,"ticker":"BWXT"}
 {"close":121.70999908447266,"date":"2026-11-30","schema_version":2,"ticker":"BX"}
@@ -135048,7 +135058,7 @@
 {"close":16.209999084472656,"date":"2026-11-30","schema_version":2,"ticker":"CALY"}
 {"close":4.0,"date":"2026-11-30","schema_version":2,"ticker":"CAMP"}
 {"close":102.29000091552734,"date":"2026-11-30","schema_version":2,"ticker":"CAMT"}
-{"close":0.12300000339746475,"date":"2026-11-30","schema_version":2,"ticker":"CAN"}
+{"close":3.065000057220459,"date":"2026-11-30","schema_version":2,"ticker":"CAN"}
 {"close":1.5499999523162842,"date":"2026-11-30","schema_version":2,"ticker":"CANF"}
 {"close":1.4500000476837158,"date":"2026-11-30","schema_version":2,"ticker":"CANG"}
 {"close":119.5,"date":"2026-11-30","schema_version":2,"ticker":"CAP.PA"}
@@ -135105,7 +135115,7 @@
 {"close":10.670000076293945,"date":"2026-11-30","schema_version":2,"ticker":"CCAQ"}
 {"close":10.5600004196167,"date":"2026-11-30","schema_version":2,"ticker":"CCAQU"}
 {"close":38.72999954223633,"date":"2026-11-30","schema_version":2,"ticker":"CCB"}
-{"close":49.91999816894531,"date":"2026-11-30","schema_version":2,"ticker":"CCBG"}
+{"close":49.63607406616211,"date":"2026-11-30","schema_version":2,"ticker":"CCBG"}
 {"close":7.690000057220459,"date":"2026-11-30","schema_version":2,"ticker":"CCC"}
 {"close":3.4100000858306885,"date":"2026-11-30","schema_version":2,"ticker":"CCCC"}
 {"close":9.850000381469727,"date":"2026-11-30","schema_version":2,"ticker":"CCCT"}
@@ -135116,7 +135126,7 @@
 {"close":116.48999786376953,"date":"2026-11-30","schema_version":2,"ticker":"CCEP"}
 {"close":12.40999984741211,"date":"2026-11-30","schema_version":2,"ticker":"CCG"}
 {"close":0.009999999776482582,"date":"2026-11-30","schema_version":2,"ticker":"CCGWW"}
-{"close":0.699999988079071,"date":"2026-11-30","schema_version":2,"ticker":"CCHH"}
+{"close":2.0999999046325684,"date":"2026-11-30","schema_version":2,"ticker":"CCHH"}
 {"close":85.06999969482422,"date":"2026-11-30","schema_version":2,"ticker":"CCI"}
 {"close":25.190000534057617,"date":"2026-11-30","schema_version":2,"ticker":"CCID"}
 {"close":1.3899999856948853,"date":"2026-11-30","schema_version":2,"ticker":"CCIF"}
@@ -135205,7 +135215,7 @@
 {"close":1.524999976158142,"date":"2026-11-30","schema_version":2,"ticker":"CGTL"}
 {"close":0.9599999785423279,"date":"2026-11-30","schema_version":2,"ticker":"CGTX"}
 {"close":10.949999809265137,"date":"2026-11-30","schema_version":2,"ticker":"CHA"}
-{"close":9.98000717163086,"date":"2026-11-30","schema_version":2,"ticker":"CHAD"}
+{"close":9.975016593933105,"date":"2026-11-30","schema_version":2,"ticker":"CHAD"}
 {"close":1.840000033378601,"date":"2026-11-30","schema_version":2,"ticker":"CHAI"}
 {"close":11.050000190734863,"date":"2026-11-30","schema_version":2,"ticker":"CHAR"}
 {"close":11.109999656677246,"date":"2026-11-30","schema_version":2,"ticker":"CHARU"}
@@ -135249,7 +135259,7 @@
 {"close":19.940000534057617,"date":"2026-11-30","schema_version":2,"ticker":"CHWY"}
 {"close":10.479999542236328,"date":"2026-11-30","schema_version":2,"ticker":"CHY"}
 {"close":33.65999984741211,"date":"2026-11-30","schema_version":2,"ticker":"CHYM"}
-{"close":271.2900085449219,"date":"2026-11-30","schema_version":2,"ticker":"CI"}
+{"close":269.7201843261719,"date":"2026-11-30","schema_version":2,"ticker":"CI"}
 {"close":3.25,"date":"2026-11-30","schema_version":2,"ticker":"CIA"}
 {"close":83.83000183105469,"date":"2026-11-30","schema_version":2,"ticker":"CIB"}
 {"close":24.549999237060547,"date":"2026-11-30","schema_version":2,"ticker":"CICB"}
@@ -135472,7 +135482,7 @@
 {"close":0.021011000499129295,"date":"2026-11-30","schema_version":2,"ticker":"CRGOW"}
 {"close":10.989999771118164,"date":"2026-11-30","schema_version":2,"ticker":"CRGY"}
 {"close":96.4800033569336,"date":"2026-11-30","schema_version":2,"ticker":"CRH"}
-{"close":35.72999954223633,"date":"2026-11-30","schema_version":2,"ticker":"CRI"}
+{"close":35.48567581176758,"date":"2026-11-30","schema_version":2,"ticker":"CRI"}
 {"close":3.9600000381469727,"date":"2026-11-30","schema_version":2,"ticker":"CRIS"}
 {"close":12.520000457763672,"date":"2026-11-30","schema_version":2,"ticker":"CRK"}
 {"close":346.6400146484375,"date":"2026-11-30","schema_version":2,"ticker":"CRL"}
@@ -135555,7 +135565,7 @@
 {"close":3.240000009536743,"date":"2026-11-30","schema_version":2,"ticker":"CULP"}
 {"close":1.440000057220459,"date":"2026-11-30","schema_version":2,"ticker":"CUPR"}
 {"close":28.780000686645508,"date":"2026-11-30","schema_version":2,"ticker":"CURB"}
-{"close":2.7699999809265137,"date":"2026-11-30","schema_version":2,"ticker":"CURI"}
+{"close":2.686507225036621,"date":"2026-11-30","schema_version":2,"ticker":"CURI"}
 {"close":2.0899999141693115,"date":"2026-11-30","schema_version":2,"ticker":"CURR"}
 {"close":2.390000104904175,"date":"2026-11-30","schema_version":2,"ticker":"CURV"}
 {"close":4.199999809265137,"date":"2026-11-30","schema_version":2,"ticker":"CURX"}
@@ -136013,7 +136023,7 @@
 {"close":3.25,"date":"2026-11-30","schema_version":2,"ticker":"EP"}
 {"close":39.27000045776367,"date":"2026-11-30","schema_version":2,"ticker":"EPAC"}
 {"close":164.05999755859375,"date":"2026-11-30","schema_version":2,"ticker":"EPAM"}
-{"close":28.6200008392334,"date":"2026-11-30","schema_version":2,"ticker":"EPC"}
+{"close":28.470626831054688,"date":"2026-11-30","schema_version":2,"ticker":"EPC"}
 {"close":36.4900016784668,"date":"2026-11-30","schema_version":2,"ticker":"EPD"}
 {"close":3.3299999237060547,"date":"2026-11-30","schema_version":2,"ticker":"EPM"}
 {"close":3.0950000286102295,"date":"2026-11-30","schema_version":2,"ticker":"EPOW"}
@@ -136317,7 +136327,7 @@
 {"close":35.619998931884766,"date":"2026-11-30","schema_version":2,"ticker":"FNLC"}
 {"close":17.229999542236328,"date":"2026-11-30","schema_version":2,"ticker":"FNRN"}
 {"close":5.800000190734863,"date":"2026-11-30","schema_version":2,"ticker":"FNUC"}
-{"close":258.69000244140625,"date":"2026-11-30","schema_version":2,"ticker":"FNV"}
+{"close":258.25213623046875,"date":"2026-11-30","schema_version":2,"ticker":"FNV"}
 {"close":8.819999694824219,"date":"2026-11-30","schema_version":2,"ticker":"FNWB"}
 {"close":41.84000015258789,"date":"2026-11-30","schema_version":2,"ticker":"FNWD"}
 {"close":9.510000228881836,"date":"2026-11-30","schema_version":2,"ticker":"FOA"}
@@ -136662,7 +136672,7 @@
 {"close":51.88999938964844,"date":"2026-11-30","schema_version":2,"ticker":"GRDN"}
 {"close":3.369999885559082,"date":"2026-11-30","schema_version":2,"ticker":"GRDX"}
 {"close":10.020000457763672,"date":"2026-11-30","schema_version":2,"ticker":"GRF"}
-{"close":8.579999923706055,"date":"2026-11-30","schema_version":2,"ticker":"GRFS"}
+{"close":8.368317604064941,"date":"2026-11-30","schema_version":2,"ticker":"GRFS"}
 {"close":1.2000000476837158,"date":"2026-11-30","schema_version":2,"ticker":"GRI"}
 {"close":3.630000114440918,"date":"2026-11-30","schema_version":2,"ticker":"GRML"}
 {"close":0.2879999876022339,"date":"2026-11-30","schema_version":2,"ticker":"GRMLW"}
@@ -136787,7 +136797,7 @@
 {"close":0.3310000002384186,"date":"2026-11-30","schema_version":2,"ticker":"HCTI"}
 {"close":0.7319999933242798,"date":"2026-11-30","schema_version":2,"ticker":"HCWB"}
 {"close":24.15999984741211,"date":"2026-11-30","schema_version":2,"ticker":"HCXY"}
-{"close":355.2900085449219,"date":"2026-11-30","schema_version":2,"ticker":"HD"}
+{"close":352.9668273925781,"date":"2026-11-30","schema_version":2,"ticker":"HD"}
 {"close":28.75,"date":"2026-11-30","schema_version":2,"ticker":"HDB"}
 {"close":874.2999877929688,"date":"2026-11-30","schema_version":2,"ticker":"HDFCBANK.NS"}
 {"close":9.199999809265137,"date":"2026-11-30","schema_version":2,"ticker":"HDL"}
@@ -136897,7 +136907,7 @@
 {"close":3.799999952316284,"date":"2026-11-30","schema_version":2,"ticker":"HQWWW"}
 {"close":94.62999725341797,"date":"2026-11-30","schema_version":2,"ticker":"HQY"}
 {"close":20.399999618530273,"date":"2026-11-30","schema_version":2,"ticker":"HR"}
-{"close":46.02000045776367,"date":"2026-11-30","schema_version":2,"ticker":"HRB"}
+{"close":45.54503631591797,"date":"2026-11-30","schema_version":2,"ticker":"HRB"}
 {"close":147.3000030517578,"date":"2026-11-30","schema_version":2,"ticker":"HRI"}
 {"close":22.270000457763672,"date":"2026-11-30","schema_version":2,"ticker":"HRL"}
 {"close":35.29999923706055,"date":"2026-11-30","schema_version":2,"ticker":"HRMY"}
@@ -137075,8 +137085,8 @@
 {"close":7.880000114440918,"date":"2026-11-30","schema_version":2,"ticker":"IMMX"}
 {"close":19.270000457763672,"date":"2026-11-30","schema_version":2,"ticker":"IMNM"}
 {"close":0.4000000059604645,"date":"2026-11-30","schema_version":2,"ticker":"IMNN"}
-{"close":121.58999633789062,"date":"2026-11-30","schema_version":2,"ticker":"IMO"}
-{"close":174.42999267578125,"date":"2026-11-30","schema_version":2,"ticker":"IMO.TO"}
+{"close":120.9977035522461,"date":"2026-11-30","schema_version":2,"ticker":"IMO"}
+{"close":173.58030700683594,"date":"2026-11-30","schema_version":2,"ticker":"IMO.TO"}
 {"close":44.290000915527344,"date":"2026-11-30","schema_version":2,"ticker":"IMOS"}
 {"close":3.9600000381469727,"date":"2026-11-30","schema_version":2,"ticker":"IMPP"}
 {"close":24.989999771118164,"date":"2026-11-30","schema_version":2,"ticker":"IMPPP"}
@@ -137145,7 +137155,7 @@
 {"close":1.9900000095367432,"date":"2026-11-30","schema_version":2,"ticker":"INVE"}
 {"close":27.600000381469727,"date":"2026-11-30","schema_version":2,"ticker":"INVH"}
 {"close":24.020000457763672,"date":"2026-11-30","schema_version":2,"ticker":"INVX"}
-{"close":0.12999999523162842,"date":"2026-11-30","schema_version":2,"ticker":"INVZ"}
+{"close":2.5999999046325684,"date":"2026-11-30","schema_version":2,"ticker":"INVZ"}
 {"close":57.939998626708984,"date":"2026-11-30","schema_version":2,"ticker":"IOND"}
 {"close":26.260000228881836,"date":"2026-11-30","schema_version":2,"ticker":"IONQ"}
 {"close":2.119999885559082,"date":"2026-11-30","schema_version":2,"ticker":"IONR"}
@@ -137236,7 +137246,7 @@
 {"close":2.7200000286102295,"date":"2026-11-30","schema_version":2,"ticker":"IXHL"}
 {"close":2.5399999618530273,"date":"2026-11-30","schema_version":2,"ticker":"IZEA"}
 {"close":0.6800000071525574,"date":"2026-11-30","schema_version":2,"ticker":"IZM"}
-{"close":144.66000366210938,"date":"2026-11-30","schema_version":2,"ticker":"J"}
+{"close":144.3171844482422,"date":"2026-11-30","schema_version":2,"ticker":"J"}
 {"close":15.130000114440918,"date":"2026-11-30","schema_version":2,"ticker":"JACK"}
 {"close":10.869999885559082,"date":"2026-11-30","schema_version":2,"ticker":"JACS"}
 {"close":10.859999656677246,"date":"2026-11-30","schema_version":2,"ticker":"JACS-UN"}
@@ -137315,7 +137325,7 @@
 {"close":4.940000057220459,"date":"2026-11-30","schema_version":2,"ticker":"JVA"}
 {"close":1.5499999523162842,"date":"2026-11-30","schema_version":2,"ticker":"JWEL"}
 {"close":13.350000381469727,"date":"2026-11-30","schema_version":2,"ticker":"JXG"}
-{"close":131.9600067138672,"date":"2026-11-30","schema_version":2,"ticker":"JXN"}
+{"close":131.0618438720703,"date":"2026-11-30","schema_version":2,"ticker":"JXN"}
 {"close":1.6200000047683716,"date":"2026-11-30","schema_version":2,"ticker":"JYD"}
 {"close":6.420000076293945,"date":"2026-11-30","schema_version":2,"ticker":"JYNT"}
 {"close":0.8700000047683716,"date":"2026-11-30","schema_version":2,"ticker":"JZ"}
@@ -137575,7 +137585,7 @@
 {"close":19.6299991607666,"date":"2026-11-30","schema_version":2,"ticker":"LIME"}
 {"close":3.2300000190734863,"date":"2026-11-30","schema_version":2,"ticker":"LIMN"}
 {"close":0.039900001138448715,"date":"2026-11-30","schema_version":2,"ticker":"LIMNW"}
-{"close":530.3400268554688,"date":"2026-11-30","schema_version":2,"ticker":"LIN"}
+{"close":528.7180786132812,"date":"2026-11-30","schema_version":2,"ticker":"LIN"}
 {"close":22.329999923706055,"date":"2026-11-30","schema_version":2,"ticker":"LINC"}
 {"close":40.560001373291016,"date":"2026-11-30","schema_version":2,"ticker":"LIND"}
 {"close":32.529998779296875,"date":"2026-11-30","schema_version":2,"ticker":"LINE"}
@@ -137707,7 +137717,7 @@
 {"close":14.800000190734863,"date":"2026-11-30","schema_version":2,"ticker":"LYTS"}
 {"close":183.7899932861328,"date":"2026-11-30","schema_version":2,"ticker":"LYV"}
 {"close":4.670000076293945,"date":"2026-11-30","schema_version":2,"ticker":"LZ"}
-{"close":29.31999969482422,"date":"2026-11-30","schema_version":2,"ticker":"LZB"}
+{"close":29.034313201904297,"date":"2026-11-30","schema_version":2,"ticker":"LZB"}
 {"close":3.7100000381469727,"date":"2026-11-30","schema_version":2,"ticker":"LZM"}
 {"close":0.7699999809265137,"date":"2026-11-30","schema_version":2,"ticker":"LZMH"}
 {"close":24.709999084472656,"date":"2026-11-30","schema_version":2,"ticker":"M"}
@@ -137787,6 +137797,7 @@
 {"close":105.79999542236328,"date":"2026-11-30","schema_version":2,"ticker":"MCRI"}
 {"close":0.421999990940094,"date":"2026-11-30","schema_version":2,"ticker":"MCRP"}
 {"close":26.270000457763672,"date":"2026-11-30","schema_version":2,"ticker":"MCS"}
+{"close":29.354999542236328,"date":"2026-11-30","schema_version":2,"ticker":"MCTA"}
 {"close":81.2300033569336,"date":"2026-11-30","schema_version":2,"ticker":"MCY"}
 {"close":29.8799991607666,"date":"2026-11-30","schema_version":2,"ticker":"MD"}
 {"close":29.760000228881836,"date":"2026-11-30","schema_version":2,"ticker":"MDA"}
@@ -137804,7 +137815,7 @@
 {"close":19.040000915527344,"date":"2026-11-30","schema_version":2,"ticker":"MDU"}
 {"close":13.800000190734863,"date":"2026-11-30","schema_version":2,"ticker":"MDWD"}
 {"close":3.2200000286102295,"date":"2026-11-30","schema_version":2,"ticker":"MDXG"}
-{"close":0.13300000131130219,"date":"2026-11-30","schema_version":2,"ticker":"MDXH"}
+{"close":2.6679999828338623,"date":"2026-11-30","schema_version":2,"ticker":"MDXH"}
 {"close":13.149999618530273,"date":"2026-11-30","schema_version":2,"ticker":"MEC"}
 {"close":11.710000038146973,"date":"2026-11-30","schema_version":2,"ticker":"MED"}
 {"close":601.22998046875,"date":"2026-11-30","schema_version":2,"ticker":"MEDP"}
@@ -138181,7 +138192,7 @@
 {"close":3.2899999618530273,"date":"2026-11-30","schema_version":2,"ticker":"NEPH"}
 {"close":2.7799999713897705,"date":"2026-11-30","schema_version":2,"ticker":"NERV"}
 {"close":86.81999969482422,"date":"2026-11-30","schema_version":2,"ticker":"NESN.SW"}
-{"close":20.030000686645508,"date":"2026-11-30","schema_version":2,"ticker":"NESR"}
+{"close":19.93059539794922,"date":"2026-11-30","schema_version":2,"ticker":"NESR"}
 {"close":331.75,"date":"2026-11-30","schema_version":2,"ticker":"NET"}
 {"close":713.469970703125,"date":"2026-11-30","schema_version":2,"ticker":"NEU"}
 {"close":2.619999885559082,"date":"2026-11-30","schema_version":2,"ticker":"NEUP"}
@@ -138342,9 +138353,9 @@
 {"close":11.949999809265137,"date":"2026-11-30","schema_version":2,"ticker":"NSYS"}
 {"close":169.1999969482422,"date":"2026-11-30","schema_version":2,"ticker":"NTAP"}
 {"close":54.7599983215332,"date":"2026-11-30","schema_version":2,"ticker":"NTB"}
-{"close":2.0950000286102295,"date":"2026-11-30","schema_version":2,"ticker":"NTCL"}
+{"close":2.0199999809265137,"date":"2026-11-30","schema_version":2,"ticker":"NTCL"}
 {"close":33.709999084472656,"date":"2026-11-30","schema_version":2,"ticker":"NTCT"}
-{"close":105.61000061035156,"date":"2026-11-30","schema_version":2,"ticker":"NTES"}
+{"close":105.02177429199219,"date":"2026-11-30","schema_version":2,"ticker":"NTES"}
 {"close":19.8799991607666,"date":"2026-11-30","schema_version":2,"ticker":"NTGR"}
 {"close":3.1600000858306885,"date":"2026-11-30","schema_version":2,"ticker":"NTHI"}
 {"close":7.53000020980835,"date":"2026-11-30","schema_version":2,"ticker":"NTIC"}
@@ -138426,7 +138437,7 @@
 {"close":15.140000343322754,"date":"2026-11-30","schema_version":2,"ticker":"NXRT"}
 {"close":213.63999938964844,"date":"2026-11-30","schema_version":2,"ticker":"NXST"}
 {"close":73.23999786376953,"date":"2026-11-30","schema_version":2,"ticker":"NXT"}
-{"close":15860.0,"date":"2026-11-30","schema_version":2,"ticker":"NXT.L"}
+{"close":15859.0234375,"date":"2026-11-30","schema_version":2,"ticker":"NXT.L"}
 {"close":7.050000190734863,"date":"2026-11-30","schema_version":2,"ticker":"NXTC"}
 {"close":1.9700000286102295,"date":"2026-11-30","schema_version":2,"ticker":"NXTS"}
 {"close":5.25,"date":"2026-11-30","schema_version":2,"ticker":"NXTT"}
@@ -138752,7 +138763,7 @@
 {"close":20.299999237060547,"date":"2026-11-30","schema_version":2,"ticker":"PDX"}
 {"close":3.319999933242798,"date":"2026-11-30","schema_version":2,"ticker":"PDYN"}
 {"close":21.100000381469727,"date":"2026-11-30","schema_version":2,"ticker":"PEB"}
-{"close":41.09000015258789,"date":"2026-11-30","schema_version":2,"ticker":"PEBK"}
+{"close":40.8733024597168,"date":"2026-11-30","schema_version":2,"ticker":"PEBK"}
 {"close":37.119998931884766,"date":"2026-11-30","schema_version":2,"ticker":"PEBO"}
 {"close":10.069999694824219,"date":"2026-11-30","schema_version":2,"ticker":"PECE"}
 {"close":10.510000228881836,"date":"2026-11-30","schema_version":2,"ticker":"PECEU"}
@@ -138827,7 +138838,7 @@
 {"close":16.84000015258789,"date":"2026-11-30","schema_version":2,"ticker":"PINE"}
 {"close":20.06999969482422,"date":"2026-11-30","schema_version":2,"ticker":"PINS"}
 {"close":61.880001068115234,"date":"2026-11-30","schema_version":2,"ticker":"PIPR"}
-{"close":144.52999877929688,"date":"2026-11-30","schema_version":2,"ticker":"PJT"}
+{"close":144.2778778076172,"date":"2026-11-30","schema_version":2,"ticker":"PJT"}
 {"close":15.84000015258789,"date":"2026-11-30","schema_version":2,"ticker":"PK"}
 {"close":31.260000228881836,"date":"2026-11-30","schema_version":2,"ticker":"PKBK"}
 {"close":24.31999969482422,"date":"2026-11-30","schema_version":2,"ticker":"PKE"}
@@ -139039,7 +139050,7 @@
 {"close":27.600000381469727,"date":"2026-11-30","schema_version":2,"ticker":"QBE.AX"}
 {"close":8.119999885559082,"date":"2026-11-30","schema_version":2,"ticker":"QBTS"}
 {"close":0.3050000071525574,"date":"2026-11-30","schema_version":2,"ticker":"QCLS"}
-{"close":170.72999572753906,"date":"2026-11-30","schema_version":2,"ticker":"QCOM"}
+{"close":169.7871856689453,"date":"2026-11-30","schema_version":2,"ticker":"QCOM"}
 {"close":96.30000305175781,"date":"2026-11-30","schema_version":2,"ticker":"QCRH"}
 {"close":8.630000114440918,"date":"2026-11-30","schema_version":2,"ticker":"QDEL"}
 {"close":12.100000381469727,"date":"2026-11-30","schema_version":2,"ticker":"QETA"}
@@ -139115,6 +139126,7 @@
 {"close":1.9299999475479126,"date":"2026-11-30","schema_version":2,"ticker":"RBNE"}
 {"close":116.7300033569336,"date":"2026-11-30","schema_version":2,"ticker":"RBRK"}
 {"close":0.5400000214576721,"date":"2026-11-30","schema_version":2,"ticker":"RC"}
+{"close":6.650000095367432,"date":"2026-11-30","schema_version":2,"ticker":"RC-PC"}
 {"close":2.319999933242798,"date":"2026-11-30","schema_version":2,"ticker":"RCAT"}
 {"close":57.09000015258789,"date":"2026-11-30","schema_version":2,"ticker":"RCBC"}
 {"close":17.086999893188477,"date":"2026-11-30","schema_version":2,"ticker":"RCD"}
@@ -139248,7 +139260,7 @@
 {"close":1.600000023841858,"date":"2026-11-30","schema_version":2,"ticker":"RLX"}
 {"close":5.300000190734863,"date":"2026-11-30","schema_version":2,"ticker":"RLYB"}
 {"close":32.70000076293945,"date":"2026-11-30","schema_version":2,"ticker":"RM"}
-{"close":15.260000228881836,"date":"2026-11-30","schema_version":2,"ticker":"RMBI"}
+{"close":15.108911514282227,"date":"2026-11-30","schema_version":2,"ticker":"RMBI"}
 {"close":76.1500015258789,"date":"2026-11-30","schema_version":2,"ticker":"RMBS"}
 {"close":0.5899999737739563,"date":"2026-11-30","schema_version":2,"ticker":"RMCF"}
 {"close":2.0199999809265137,"date":"2026-11-30","schema_version":2,"ticker":"RMCO"}
@@ -139369,7 +139381,7 @@
 {"close":20.950000762939453,"date":"2026-11-30","schema_version":2,"ticker":"RYN"}
 {"close":2.1500000953674316,"date":"2026-11-30","schema_version":2,"ticker":"RYOJ"}
 {"close":117.80000305175781,"date":"2026-11-30","schema_version":2,"ticker":"RYTM"}
-{"close":28.93000030517578,"date":"2026-11-30","schema_version":2,"ticker":"RYZ"}
+{"close":28.736448287963867,"date":"2026-11-30","schema_version":2,"ticker":"RYZ"}
 {"close":1.1699999570846558,"date":"2026-11-30","schema_version":2,"ticker":"RZAI"}
 {"close":25.360000610351562,"date":"2026-11-30","schema_version":2,"ticker":"RZC"}
 {"close":4.659999847412109,"date":"2026-11-30","schema_version":2,"ticker":"RZLT"}
@@ -139409,12 +139421,12 @@
 {"close":151.4499969482422,"date":"2026-11-30","schema_version":2,"ticker":"SANM"}
 {"close":207.13999938964844,"date":"2026-11-30","schema_version":2,"ticker":"SAP"}
 {"close":192.36000061035156,"date":"2026-11-30","schema_version":2,"ticker":"SAP.DE"}
-{"close":11.050000190734863,"date":"2026-11-30","schema_version":2,"ticker":"SAR"}
+{"close":10.791096687316895,"date":"2026-11-30","schema_version":2,"ticker":"SAR"}
 {"close":27.93000030517578,"date":"2026-11-30","schema_version":2,"ticker":"SARO"}
-{"close":90.1601791381836,"date":"2026-11-30","schema_version":2,"ticker":"SATA"}
+{"close":90.11035919189453,"date":"2026-11-30","schema_version":2,"ticker":"SATA"}
 {"close":2.7699999809265137,"date":"2026-11-30","schema_version":2,"ticker":"SATL"}
 {"close":0.026000000536441803,"date":"2026-11-30","schema_version":2,"ticker":"SATLW"}
-{"close":86.80767059326172,"date":"2026-11-30","schema_version":2,"ticker":"SATS"}
+{"close":86.75221252441406,"date":"2026-11-30","schema_version":2,"ticker":"SATS"}
 {"close":23.649999618530273,"date":"2026-11-30","schema_version":2,"ticker":"SAV"}
 {"close":24.209999084472656,"date":"2026-11-30","schema_version":2,"ticker":"SAX"}
 {"close":25.030000686645508,"date":"2026-11-30","schema_version":2,"ticker":"SAY"}
@@ -139671,7 +139683,7 @@
 {"close":5.349999904632568,"date":"2026-11-30","schema_version":2,"ticker":"SNAP"}
 {"close":4.539999961853027,"date":"2026-11-30","schema_version":2,"ticker":"SND"}
 {"close":34.900001525878906,"date":"2026-11-30","schema_version":2,"ticker":"SNDA"}
-{"close":90.59500122070312,"date":"2026-11-30","schema_version":2,"ticker":"SNDK"}
+{"close":89.83000183105469,"date":"2026-11-30","schema_version":2,"ticker":"SNDK"}
 {"close":1.3600000143051147,"date":"2026-11-30","schema_version":2,"ticker":"SNDL"}
 {"close":28.84000015258789,"date":"2026-11-30","schema_version":2,"ticker":"SNDR"}
 {"close":10.0,"date":"2026-11-30","schema_version":2,"ticker":"SNDX"}
@@ -139839,7 +139851,7 @@
 {"close":8.649999618530273,"date":"2026-11-30","schema_version":2,"ticker":"STO.AX"}
 {"close":37.11000061035156,"date":"2026-11-30","schema_version":2,"ticker":"STOK"}
 {"close":50.790000915527344,"date":"2026-11-30","schema_version":2,"ticker":"STRA"}
-{"close":97.88024139404297,"date":"2026-11-30","schema_version":2,"ticker":"STRC"}
+{"close":97.84062194824219,"date":"2026-11-30","schema_version":2,"ticker":"STRC"}
 {"close":62.79999923706055,"date":"2026-11-30","schema_version":2,"ticker":"STRD"}
 {"close":97.58000183105469,"date":"2026-11-30","schema_version":2,"ticker":"STRF"}
 {"close":61.88999938964844,"date":"2026-11-30","schema_version":2,"ticker":"STRK"}
@@ -139859,9 +139871,9 @@
 {"close":563.5900268554688,"date":"2026-11-30","schema_version":2,"ticker":"STX"}
 {"close":0.9599999785423279,"date":"2026-11-30","schema_version":2,"ticker":"STXS"}
 {"close":139.36000061035156,"date":"2026-11-30","schema_version":2,"ticker":"STZ"}
-{"close":65.73999786376953,"date":"2026-11-30","schema_version":2,"ticker":"SU"}
+{"close":65.29194641113281,"date":"2026-11-30","schema_version":2,"ticker":"SU"}
 {"close":225.35000610351562,"date":"2026-11-30","schema_version":2,"ticker":"SU.PA"}
-{"close":94.23999786376953,"date":"2026-11-30","schema_version":2,"ticker":"SU.TO"}
+{"close":93.59890747070312,"date":"2026-11-30","schema_version":2,"ticker":"SU.TO"}
 {"close":0.7649999856948853,"date":"2026-11-30","schema_version":2,"ticker":"SUGP"}
 {"close":119.01000213623047,"date":"2026-11-30","schema_version":2,"ticker":"SUI"}
 {"close":0.6629999876022339,"date":"2026-11-30","schema_version":2,"ticker":"SUIG"}
@@ -140369,7 +140381,7 @@
 {"close":14.90999984741211,"date":"2026-11-30","schema_version":2,"ticker":"UZF"}
 {"close":1.0199999809265137,"date":"2026-11-30","schema_version":2,"ticker":"UZX"}
 {"close":428.75,"date":"2026-11-30","schema_version":2,"ticker":"V"}
-{"close":48.279998779296875,"date":"2026-11-30","schema_version":2,"ticker":"VABK"}
+{"close":47.72999954223633,"date":"2026-11-30","schema_version":2,"ticker":"VABK"}
 {"close":108.91999816894531,"date":"2026-11-30","schema_version":2,"ticker":"VAC"}
 {"close":2.4000000953674316,"date":"2026-11-30","schema_version":2,"ticker":"VAI"}
 {"close":78.13999938964844,"date":"2026-11-30","schema_version":2,"ticker":"VAL"}
@@ -140848,7 +140860,7 @@
 {"close":10.399999618530273,"date":"2026-11-30","schema_version":2,"ticker":"ZKPU"}
 {"close":0.1551000028848648,"date":"2026-11-30","schema_version":2,"ticker":"ZKPW"}
 {"close":23.75,"date":"2026-11-30","schema_version":2,"ticker":"ZLAB"}
-{"close":87.98999786376953,"date":"2026-11-30","schema_version":2,"ticker":"ZM"}
+{"close":87.74530792236328,"date":"2026-11-30","schema_version":2,"ticker":"ZM"}
 {"close":0.2199999988079071,"date":"2026-11-30","schema_version":2,"ticker":"ZNB"}
 {"close":1.6699999570846558,"date":"2026-11-30","schema_version":2,"ticker":"ZNTL"}
 {"close":2.680000066757202,"date":"2026-11-30","schema_version":2,"ticker":"ZOAR"}
