@@ -4,7 +4,7 @@
   "distinct_dates": 63,
   "distinct_tickers": 1393,
   "label_positive_rate": 0.306,
-  "fwd_ret_mean": -0.0763,
+  "fwd_ret_mean": -0.0762,
   "feature_missing_pct": {
     "ret_5d": 0.0,
     "ret_21d": 0.0,
