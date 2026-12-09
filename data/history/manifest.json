@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-09T01:56:17.679243+00:00",
+  "updated_at": "2026-12-09T21:49:35.626038+00:00",
   "features": {
-    "rows": 20752,
+    "rows": 20823,
     "dates": 104,
     "first_date": "2026-07-20",
     "last_date": "2026-12-09",
-    "distinct_tickers": 1917
+    "distinct_tickers": 1922
   },
   "prices": {
-    "rows": 732646,
+    "rows": 739549,
     "dates": 119,
     "first_date": "2026-06-25",
     "last_date": "2026-12-09",

@@ -1,9 +1,9 @@
 # Model Predictions
 
-_Status: **not validated** — 11397 labeled examples across 63 labeled dates._
+_Status: **not validated** — 11614 labeled examples across 64 labeled dates._
 
-- Peer-relative target: out-of-sample rows span only 1.3 independent forward window(s) (14 dates over 19d, need ≥2.0) — one observation, not a measurement
-- Big-move target: out-of-sample rows span only 1.3 independent forward window(s) (14 dates over 19d, need ≥2.0) — one observation, not a measurement
+- Peer-relative target: out-of-sample rows span only 1.32 independent forward window(s) (15 dates over 20d, need ≥2.0) — one observation, not a measurement
+- Big-move target: out-of-sample rows span only 1.32 independent forward window(s) (15 dates over 20d, need ≥2.0) — one observation, not a measurement
 
 No ranked list is published. The model can fit these rows, but nothing here demonstrates the fit generalises, and a confident number with no out-of-sample evidence behind it is worse than no number at all. Predictions resume automatically once the out-of-sample evidence spans enough independent forward windows and clears chance.
 
