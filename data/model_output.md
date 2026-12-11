@@ -1,6 +1,6 @@
 # Model Predictions
 
-_Status: **not validated** — 11827 labeled examples across 65 labeled dates._
+_Status: **not validated** — 11829 labeled examples across 65 labeled dates._
 
 - Peer-relative target: out-of-sample rows span only 1.33 independent forward window(s) (16 dates over 21d, need ≥2.0) — one observation, not a measurement
 - Big-move target: out-of-sample rows span only 1.33 independent forward window(s) (16 dates over 21d, need ≥2.0) — one observation, not a measurement
