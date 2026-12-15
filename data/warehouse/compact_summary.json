@@ -1,7 +1,7 @@
 {
-  "feature_rows": 21539,
-  "price_rows": 753648,
-  "jsonl_bytes": 109212496,
-  "parquet_bytes": 13963454,
+  "feature_rows": 21757,
+  "price_rows": 758995,
+  "jsonl_bytes": 110138933,
+  "parquet_bytes": 14058311,
   "compression_ratio": 7.8
 }
