@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-15T02:44:08.010767+00:00",
+  "updated_at": "2026-12-16T02:48:08.041481+00:00",
   "features": {
-    "rows": 21757,
-    "dates": 108,
+    "rows": 21974,
+    "dates": 109,
     "first_date": "2026-07-20",
-    "last_date": "2026-12-15",
-    "distinct_tickers": 1943
+    "last_date": "2026-12-16",
+    "distinct_tickers": 1947
   },
   "prices": {
-    "rows": 758995,
-    "dates": 123,
+    "rows": 762485,
+    "dates": 124,
     "first_date": "2026-06-25",
-    "last_date": "2026-12-15",
+    "last_date": "2026-12-16",
     "distinct_tickers": 7509
   }
 }
