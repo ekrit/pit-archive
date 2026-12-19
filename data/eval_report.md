@@ -1,8 +1,8 @@
 # Signal Evaluation — what actually works
 
-_Generated: 2026-12-18T20:21:31.357495+00:00 · mode: from-store · horizon: 63d_
+_Generated: 2026-12-19T10:29:02.635301+00:00 · mode: from-store · horizon: 63d_
 
-> 22481 feature snapshots across 111 dates → 12891 labeled examples at 63d horizon (pos rate 0.2994, 1489 tickers).
+> 22698 feature snapshots across 112 dates → 12891 labeled examples at 63d horizon (pos rate 0.2994, 1489 tickers).
 
 > ⚠️ Positive in-sample IC is easy to find by luck. Trust a signal only when the mean IC is **consistent across independent forward windows** (|t-stat| ≥ 2, which requires n_eff ≥ 2) AND the walk-forward out-of-sample numbers below hold up. While the archive is shorter than a couple of horizons, every t-stat reads `—` by design: a large |IC| with n_eff < 1 is a single overlapping observation, not a finding. Everything here is research, not advice.
 

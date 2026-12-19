@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T13:28:06.707164+00:00",
+  "updated_at": "2026-12-19T10:28:24.449567+00:00",
   "features": {
-    "rows": 22481,
-    "dates": 111,
+    "rows": 22698,
+    "dates": 112,
     "first_date": "2026-07-20",
     "last_date": "2026-12-18",
     "distinct_tickers": 1952
